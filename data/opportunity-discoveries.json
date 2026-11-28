@@ -2,12 +2,28 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-11-27T15:28:28.554080+00:00",
+    "lastAttempt": "2026-11-28T14:27:09.375868+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
     "status": "ok",
     "items": [
+      {
+        "id": "b155ceb7839e6c2ebc8e",
+        "title": "Tender: Supply and Delivery of Enterprise Rack Server",
+        "url": "https://selibeng.com/tender-supply-and-delivery-of-enterprise-rack-server/",
+        "source": "Selibeng",
+        "published": "Sat, 28 Nov 2026 07:33:00 +0000",
+        "deadline": null
+      },
+      {
+        "id": "829928aa022aaae2a7a6",
+        "title": "Tender – Deployment of Computer Labs to Identified High Schools in the Northern Districts",
+        "url": "https://selibeng.com/tender-deployment-of-computer-labs-to-identified-high-schools-in-the-northern-districts/",
+        "source": "Selibeng",
+        "published": "Sat, 28 Nov 2026 06:35:00 +0000",
+        "deadline": null
+      },
       {
         "id": "7acf103aa523cf143781",
         "title": "Tender: Supply of Orthotics, Prosthetics and Associated Devices",
@@ -351,29 +367,37 @@
         "source": "Selibeng",
         "published": "Thu, 29 Oct 2026 11:13:39 +0000",
         "deadline": null
-      },
-      {
-        "id": "3d2af60a0e2114591f2a",
-        "title": "Consultancy to Develop SADC Integrated Border Management Strategy",
-        "url": "https://selibeng.com/consultancy-to-develop-sadc-integrated-border-management-strategy/",
-        "source": "Selibeng",
-        "published": "Thu, 29 Oct 2026 09:58:00 +0000",
-        "deadline": null
-      },
-      {
-        "id": "cffe6661c5bdba3a7f2a",
-        "title": "Tender – Supply and Delivery of School Furniture for 45 Primary Schools",
-        "url": "https://selibeng.com/tender-supply-and-delivery-of-school-furniture-for-45-primary-schools/",
-        "source": "Selibeng",
-        "published": "Thu, 29 Oct 2026 09:30:48 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-11-28T03:45:07.679000+00:00",
-    "updatedAt": "2026-11-28T03:45:07.679000+00:00"
+    "lastAttempt": "2026-11-28T14:27:09.375868+00:00",
+    "updatedAt": "2026-11-28T14:27:09.375868+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "f1021c3a24903c02daef",
+        "title": "Primary School Teacher at Jordyn Wentworth Academy",
+        "url": "https://selibeng.com/primary-school-teacher-at-jordyn-wentworth-academy/",
+        "source": "Selibeng",
+        "published": "Fri, 27 Nov 2026 17:09:48 +0000",
+        "deadline": null
+      },
+      {
+        "id": "80edff28ce2b3e31355a",
+        "title": "ECCD / Preschool Teacher at Jordyn Wentworth Academy",
+        "url": "https://selibeng.com/eccd-preschool-teacher-at-jordyn-wentworth-academy/",
+        "source": "Selibeng",
+        "published": "Fri, 27 Nov 2026 17:07:51 +0000",
+        "deadline": null
+      },
+      {
+        "id": "5ac6d7f36986e094c62a",
+        "title": "Sign Language Teacher at Jordyn Wentworth Academy",
+        "url": "https://selibeng.com/sign-language-teacher-at-jordyn-wentworth-academy/",
+        "source": "Selibeng",
+        "published": "Fri, 27 Nov 2026 17:05:48 +0000",
+        "deadline": null
+      },
       {
         "id": "4dd76f8ed52230a59540",
         "title": "Monitoring and Evaluation Manager at IEC",
@@ -709,34 +733,10 @@
         "source": "Selibeng",
         "published": "Mon, 23 Nov 2026 13:10:52 +0000",
         "deadline": null
-      },
-      {
-        "id": "a17622c65fd45889869d",
-        "title": "Primary School Teacher x2 at Toddlers Town School",
-        "url": "https://selibeng.com/primary-school-teacher-x2-at-toddlers-town-school/",
-        "source": "Selibeng",
-        "published": "Mon, 23 Nov 2026 12:31:20 +0000",
-        "deadline": null
-      },
-      {
-        "id": "9a8f810164d20a43a03c",
-        "title": "Marketing Manager at Calisto’s Portuguese Restaurant",
-        "url": "https://selibeng.com/marketing-manager-at-calistos-portuguese-restaurant/",
-        "source": "Selibeng",
-        "published": "Mon, 23 Nov 2026 12:30:38 +0000",
-        "deadline": null
-      },
-      {
-        "id": "f00b398ef2455bf81248",
-        "title": "Tender Assistant at UNIK Construction",
-        "url": "https://selibeng.com/tender-assistant-at-unik-construction/",
-        "source": "Selibeng",
-        "published": "Mon, 23 Nov 2026 07:09:42 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-11-27T15:28:28.554080+00:00",
-    "updatedAt": "2026-11-27T15:28:28.554080+00:00",
+    "lastAttempt": "2026-11-28T14:27:09.375868+00:00",
+    "updatedAt": "2026-11-28T14:27:09.375868+00:00",
     "status": "ok"
   }
 }
