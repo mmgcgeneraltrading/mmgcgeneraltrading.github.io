@@ -2,7 +2,7 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-11-28T14:27:09.375868+00:00",
+    "lastAttempt": "2026-11-29T14:28:52.561779+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
@@ -369,11 +369,67 @@
         "deadline": null
       }
     ],
-    "lastAttempt": "2026-11-29T02:51:39.302651+00:00",
-    "updatedAt": "2026-11-29T02:51:39.302651+00:00"
+    "lastAttempt": "2026-11-29T14:28:52.561779+00:00",
+    "updatedAt": "2026-11-29T14:28:52.561779+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "0135f886af40ec32cc28",
+        "title": "Network Operations Engineer – Lesotho",
+        "url": "https://selibeng.com/network-operations-engineer-lesotho/",
+        "source": "Selibeng",
+        "published": "Sun, 29 Nov 2026 04:59:18 +0000",
+        "deadline": null
+      },
+      {
+        "id": "4e1cd5533a217078598b",
+        "title": "Finance Officer at SUN JV",
+        "url": "https://selibeng.com/finance-officer-at-sun-jv/",
+        "source": "Selibeng",
+        "published": "Sun, 29 Nov 2026 04:48:33 +0000",
+        "deadline": null
+      },
+      {
+        "id": "6703a74e37676978a96d",
+        "title": "Signal Man at SUN JV",
+        "url": "https://selibeng.com/signal-man-at-sun-jv/",
+        "source": "Selibeng",
+        "published": "Sun, 29 Nov 2026 04:47:21 +0000",
+        "deadline": null
+      },
+      {
+        "id": "df9e59c2cc5d826fdd71",
+        "title": "Tower Crane Operator at SUN JV",
+        "url": "https://selibeng.com/tower-crane-operator-at-sun-jv/",
+        "source": "Selibeng",
+        "published": "Sun, 29 Nov 2026 04:46:19 +0000",
+        "deadline": null
+      },
+      {
+        "id": "6e5de75b5424909712b5",
+        "title": "Waitresses x10 at Mokorotlong Cuisine & Lounge",
+        "url": "https://selibeng.com/waitresses-x10-at-mokorotlong-cuisine-lounge-2/",
+        "source": "Selibeng",
+        "published": "Sat, 28 Nov 2026 21:05:19 +0000",
+        "deadline": null
+      },
+      {
+        "id": "1584e3231767d7d6d681",
+        "title": "Receptionists x2 at Mokorotlong Cuisine & Lounge",
+        "url": "https://selibeng.com/receptionists-x2-at-mokorotlong-cuisine-lounge-2/",
+        "source": "Selibeng",
+        "published": "Sat, 28 Nov 2026 21:04:42 +0000",
+        "deadline": null
+      },
+      {
+        "id": "0733e32149b39e39bcb9",
+        "title": "Cashiers x2 at Mokorotlong Cuisine & Lounge",
+        "url": "https://selibeng.com/cashiers-x2-at-mokorotlong-cuisine-lounge-2/",
+        "source": "Selibeng",
+        "published": "Sat, 28 Nov 2026 21:03:49 +0000",
+        "deadline": null
+      },
       {
         "id": "f1021c3a24903c02daef",
         "title": "Primary School Teacher at Jordyn Wentworth Academy",
@@ -677,66 +733,10 @@
         "source": "Selibeng",
         "published": "Tue, 24 Nov 2026 14:09:12 +0000",
         "deadline": null
-      },
-      {
-        "id": "da13ee0a83ae5b636592",
-        "title": "News Presenters at PC FM",
-        "url": "https://selibeng.com/news-presenters-at-pc-fm/",
-        "source": "Selibeng",
-        "published": "Tue, 24 Nov 2026 13:28:19 +0000",
-        "deadline": null
-      },
-      {
-        "id": "8aa7c0e0cdaf7c4c9dcc",
-        "title": "Assistant Administration and Finance Officer (AAFO) at Ministry of Agriculture, Food Security and Nutrition",
-        "url": "https://selibeng.com/assistant-administration-and-finance-officer-aafo-at-ministry-of-agriculture-food-security-and-nutrition/",
-        "source": "Selibeng",
-        "published": "Tue, 24 Nov 2026 11:15:00 +0000",
-        "deadline": null
-      },
-      {
-        "id": "b6428c84be076f6ac01f",
-        "title": "Principal at Mafube English Medium High School",
-        "url": "https://selibeng.com/principal-at-mafube-english-medium-high-school/",
-        "source": "Selibeng",
-        "published": "Tue, 24 Nov 2026 08:21:32 +0000",
-        "deadline": null
-      },
-      {
-        "id": "02aaddf17a3d6f430641",
-        "title": "Deputy Principal at Floating Zoo Academy",
-        "url": "https://selibeng.com/deputy-principal-at-floating-zoo-academy/",
-        "source": "Selibeng",
-        "published": "Tue, 24 Nov 2026 07:59:29 +0000",
-        "deadline": null
-      },
-      {
-        "id": "b2856a12941d45478981",
-        "title": "Pharmacist Intern at Cosmetics World & Pharmacy",
-        "url": "https://selibeng.com/pharmacist-intern-at-cosmetics-world-pharmacy/",
-        "source": "Selibeng",
-        "published": "Tue, 24 Nov 2026 07:58:38 +0000",
-        "deadline": null
-      },
-      {
-        "id": "6dc8a172c529390476f1",
-        "title": "Administrative Secretary at Bacha Re Bacha Youth Forum (BRB)",
-        "url": "https://selibeng.com/administrative-secretary-at-bacha-re-bacha-youth-forum-brb/",
-        "source": "Selibeng",
-        "published": "Mon, 23 Nov 2026 17:14:41 +0000",
-        "deadline": null
-      },
-      {
-        "id": "1dd8704b2d843bdcf7ec",
-        "title": "Sign Writer & Welder at Excel High Academy Mafeteng",
-        "url": "https://selibeng.com/sign-writer-welder-at-excel-high-academy-mafeteng/",
-        "source": "Selibeng",
-        "published": "Mon, 23 Nov 2026 13:10:52 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-11-28T14:27:09.375868+00:00",
-    "updatedAt": "2026-11-28T14:27:09.375868+00:00",
+    "lastAttempt": "2026-11-29T14:28:52.561779+00:00",
+    "updatedAt": "2026-11-29T14:28:52.561779+00:00",
     "status": "ok"
   }
 }
