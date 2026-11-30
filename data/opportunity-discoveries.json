@@ -2,12 +2,20 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-11-29T14:28:52.561779+00:00",
+    "lastAttempt": "2026-11-30T17:18:54.768317+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
     "status": "ok",
     "items": [
+      {
+        "id": "242f3211911424c2f44e",
+        "title": "Consultant Supporting Talent – Africa CDC",
+        "url": "https://selibeng.com/consultant-supporting-talent-africa-cdc/",
+        "source": "Selibeng",
+        "published": "Mon, 30 Nov 2026 07:54:12 +0000",
+        "deadline": null
+      },
       {
         "id": "b155ceb7839e6c2ebc8e",
         "title": "Tender: Supply and Delivery of Enterprise Rack Server",
@@ -359,21 +367,29 @@
         "source": "Selibeng",
         "published": "Thu, 29 Oct 2026 12:39:58 +0000",
         "deadline": null
-      },
-      {
-        "id": "9eb2216cc157904d2054",
-        "title": "Editor for Papers on Investing in Children Consultant",
-        "url": "https://selibeng.com/editor-for-papers-on-investing-in-children-consultant/",
-        "source": "Selibeng",
-        "published": "Thu, 29 Oct 2026 11:13:39 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-11-30T03:10:01.963660+00:00",
-    "updatedAt": "2026-11-30T03:10:01.963660+00:00"
+    "lastAttempt": "2026-11-30T17:18:54.768317+00:00",
+    "updatedAt": "2026-11-30T17:18:54.768317+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "4201c9d80826eaaa75a7",
+        "title": "Specialist Billing at Vodacom Lesotho",
+        "url": "https://selibeng.com/specialist-billing-at-vodacom-lesotho/",
+        "source": "Selibeng",
+        "published": "Mon, 30 Nov 2026 14:10:51 +0000",
+        "deadline": null
+      },
+      {
+        "id": "3c330e9b13dc0ad1416f",
+        "title": "EC/14 Drivers",
+        "url": "https://selibeng.com/ec-14-drivers/",
+        "source": "Selibeng",
+        "published": "Mon, 30 Nov 2026 09:29:12 +0000",
+        "deadline": null
+      },
       {
         "id": "0135f886af40ec32cc28",
         "title": "Network Operations Engineer – Lesotho",
@@ -717,26 +733,10 @@
         "source": "Selibeng",
         "published": "Tue, 24 Nov 2026 16:10:25 +0000",
         "deadline": null
-      },
-      {
-        "id": "599349a306ae302f7271",
-        "title": "Pre-School Teacher at Bophelong Junior Primary School",
-        "url": "https://selibeng.com/pre-school-teacher-at-bophelong-junior-primary-school/",
-        "source": "Selibeng",
-        "published": "Tue, 24 Nov 2026 16:03:07 +0000",
-        "deadline": null
-      },
-      {
-        "id": "c791a8ba476dc414fcbd",
-        "title": "Housekeeping Staff x3",
-        "url": "https://selibeng.com/housekeeping-staff-x3/",
-        "source": "Selibeng",
-        "published": "Tue, 24 Nov 2026 14:09:12 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-11-29T14:28:52.561779+00:00",
-    "updatedAt": "2026-11-29T14:28:52.561779+00:00",
+    "lastAttempt": "2026-11-30T17:18:54.768317+00:00",
+    "updatedAt": "2026-11-30T17:18:54.768317+00:00",
     "status": "ok"
   }
 }
