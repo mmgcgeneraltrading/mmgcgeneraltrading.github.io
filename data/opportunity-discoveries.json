@@ -2,12 +2,20 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-11-30T17:18:54.768317+00:00",
+    "lastAttempt": "2026-12-02T00:11:33.588329+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
     "status": "ok",
     "items": [
+      {
+        "id": "9d8e4b0192c2fdf123a2",
+        "title": "RFQ: Business Counselling Talks for MSMEs",
+        "url": "https://selibeng.com/rfq-business-counselling-talks-for-msmes/",
+        "source": "Selibeng",
+        "published": "Tue, 01 Dec 2026 14:07:29 +0000",
+        "deadline": null
+      },
       {
         "id": "56cd0aa521af195e9e08",
         "title": "REOI for Land Rights Consultancy",
@@ -359,21 +367,133 @@
         "source": "Selibeng",
         "published": "Fri, 30 Oct 2026 09:29:28 +0000",
         "deadline": null
-      },
-      {
-        "id": "f17ecd1bc6ebd953dea9",
-        "title": "Supply and Delivery of Goods for the Connector Roads Programme",
-        "url": "https://selibeng.com/supply-and-delivery-of-goods-for-the-connector-roads-programme/",
-        "source": "Selibeng",
-        "published": "Thu, 29 Oct 2026 13:09:43 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-01T10:26:36.845081+00:00",
-    "updatedAt": "2026-12-01T10:26:36.845081+00:00"
+    "lastAttempt": "2026-12-02T00:11:33.588329+00:00",
+    "updatedAt": "2026-12-02T00:11:33.588329+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "e97d0973f13cc76781b4",
+        "title": "Monitoring and Evaluation Coordinator at National Reforms Transitional Office (NRTO)",
+        "url": "https://selibeng.com/monitoring-and-evaluation-coordinator-at-national-reforms-transitional-office-nrto/",
+        "source": "Selibeng",
+        "published": "Tue, 01 Dec 2026 18:18:56 +0000",
+        "deadline": null
+      },
+      {
+        "id": "c6891c62ed4f10ffa36e",
+        "title": "Finance Manager at National Reforms Transitional Office (NRTO)",
+        "url": "https://selibeng.com/finance-manager-at-national-reforms-transitional-office-nrto/",
+        "source": "Selibeng",
+        "published": "Tue, 01 Dec 2026 18:17:59 +0000",
+        "deadline": null
+      },
+      {
+        "id": "c3323087cb9d6d668051",
+        "title": "Legal Draftsman at National Reforms Transitional Office (NRTO)",
+        "url": "https://selibeng.com/legal-draftsman-at-national-reforms-transitional-office-nrto/",
+        "source": "Selibeng",
+        "published": "Tue, 01 Dec 2026 18:17:22 +0000",
+        "deadline": null
+      },
+      {
+        "id": "569b87df82549e3a757a",
+        "title": "Reforms Clerk at National Reforms Transitional Office (NRTO)",
+        "url": "https://selibeng.com/reforms-clerk-at-national-reforms-transitional-office-nrto/",
+        "source": "Selibeng",
+        "published": "Tue, 01 Dec 2026 18:16:56 +0000",
+        "deadline": null
+      },
+      {
+        "id": "b6cc7f9b8093ed55e8a6",
+        "title": "Senior Resident Engineer at Knight Piésold Southern Africa",
+        "url": "https://selibeng.com/senior-resident-engineer-at-knight-piesold-southern-africa/",
+        "source": "Selibeng",
+        "published": "Tue, 01 Dec 2026 17:54:00 +0000",
+        "deadline": null
+      },
+      {
+        "id": "aafbaa678583aae4f3d8",
+        "title": "Events Manager – Lesotho",
+        "url": "https://selibeng.com/events-manager-lesotho/",
+        "source": "Selibeng",
+        "published": "Tue, 01 Dec 2026 17:51:37 +0000",
+        "deadline": null
+      },
+      {
+        "id": "907e0c64216ee4b3b357",
+        "title": "Marketing Representative – Lesotho",
+        "url": "https://selibeng.com/marketing-representative-lesotho/",
+        "source": "Selibeng",
+        "published": "Tue, 01 Dec 2026 17:50:16 +0000",
+        "deadline": null
+      },
+      {
+        "id": "b378a2ad6a81bbff0314",
+        "title": "Forklift Operator",
+        "url": "https://selibeng.com/forklift-operator-4/",
+        "source": "Selibeng",
+        "published": "Tue, 01 Dec 2026 17:50:12 +0000",
+        "deadline": null
+      },
+      {
+        "id": "416f36d29252fc6253bb",
+        "title": "Business Development Analyst at Alliance Insurance Company",
+        "url": "https://selibeng.com/business-development-analyst-at-alliance-insurance-company/",
+        "source": "Selibeng",
+        "published": "Tue, 01 Dec 2026 13:46:53 +0000",
+        "deadline": null
+      },
+      {
+        "id": "6b831bb32fc6427aa36f",
+        "title": "Professional Counsellor at Little Flower Health Center",
+        "url": "https://selibeng.com/professional-counsellor-at-little-flower-health-center/",
+        "source": "Selibeng",
+        "published": "Tue, 01 Dec 2026 12:42:40 +0000",
+        "deadline": null
+      },
+      {
+        "id": "a2e70d901ca1da08e96d",
+        "title": "Heavy Duty Mechanic at Goowill Auto Clinic",
+        "url": "https://selibeng.com/heavy-duty-mechanic-at-goowill-auto-clinic/",
+        "source": "Selibeng",
+        "published": "Tue, 01 Dec 2026 12:36:38 +0000",
+        "deadline": null
+      },
+      {
+        "id": "f89aa5bf0154c65d9cf7",
+        "title": "Teacher x6 at Likileng International School",
+        "url": "https://selibeng.com/teacher-x6-at-likileng-international-school/",
+        "source": "Selibeng",
+        "published": "Tue, 01 Dec 2026 11:45:20 +0000",
+        "deadline": null
+      },
+      {
+        "id": "12ee7b248dbfdd89b951",
+        "title": "Human Resources and Administration Manager at LOIC",
+        "url": "https://selibeng.com/human-resources-and-administration-manager-at-loic/",
+        "source": "Selibeng",
+        "published": "Tue, 01 Dec 2026 11:32:19 +0000",
+        "deadline": null
+      },
+      {
+        "id": "568ae108c10873355f02",
+        "title": "Waitron at The Balcony Sunsets",
+        "url": "https://selibeng.com/waitron-at-the-balcony-sunsets/",
+        "source": "Selibeng",
+        "published": "Tue, 01 Dec 2026 06:42:36 +0000",
+        "deadline": null
+      },
+      {
+        "id": "10a040875ed5a5a8eccb",
+        "title": "Branch Manager – Qacha’s Nek at Metropolitan",
+        "url": "https://selibeng.com/branch-manager-qachas-nek-at-metropolitan/",
+        "source": "Selibeng",
+        "published": "Mon, 30 Nov 2026 19:06:00 +0000",
+        "deadline": null
+      },
       {
         "id": "4201c9d80826eaaa75a7",
         "title": "Specialist Billing at Vodacom Lesotho",
@@ -613,130 +733,10 @@
         "source": "Selibeng",
         "published": "Thu, 26 Nov 2026 07:21:28 +0000",
         "deadline": null
-      },
-      {
-        "id": "5d2bca82804c5b915a17",
-        "title": "Enumerators / Data Collectors x30 at LENEPWHA",
-        "url": "https://selibeng.com/travel-assistant-at-unido/",
-        "source": "Selibeng",
-        "published": "Wed, 25 Nov 2026 15:04:00 +0000",
-        "deadline": null
-      },
-      {
-        "id": "929644cdf7c61c179a08",
-        "title": "Assistant Research Coordinator at LENEPWHA",
-        "url": "https://selibeng.com/agribusiness-support-assistant-at-unido/",
-        "source": "Selibeng",
-        "published": "Wed, 25 Nov 2026 14:07:00 +0000",
-        "deadline": null
-      },
-      {
-        "id": "404c72b551725df23c00",
-        "title": "Customer Service Advisor (Part-Time) at Incredible Connection",
-        "url": "https://selibeng.com/customer-service-advisor-part-time-at-incredible-connection-2/",
-        "source": "Selibeng",
-        "published": "Wed, 25 Nov 2026 13:17:46 +0000",
-        "deadline": null
-      },
-      {
-        "id": "225b2b88f182ab2cdb58",
-        "title": "Marketing Trainee",
-        "url": "https://selibeng.com/marketing-trainee-2/",
-        "source": "Selibeng",
-        "published": "Wed, 25 Nov 2026 13:04:27 +0000",
-        "deadline": null
-      },
-      {
-        "id": "ceaf16186239b8f3080f",
-        "title": "Procurement Officer at IDM Lesotho",
-        "url": "https://selibeng.com/procurement-officer-at-idm-lesotho/",
-        "source": "Selibeng",
-        "published": "Wed, 25 Nov 2026 10:45:34 +0000",
-        "deadline": null
-      },
-      {
-        "id": "624e4b9c124d3f0b3f26",
-        "title": "Finance Manager at IDM Lesotho",
-        "url": "https://selibeng.com/finance-manager-at-idm-lesotho/",
-        "source": "Selibeng",
-        "published": "Wed, 25 Nov 2026 09:56:00 +0000",
-        "deadline": null
-      },
-      {
-        "id": "49564991bda6d7f06142",
-        "title": "Senior Consultant – Business Development Unit at IDM Lesotho",
-        "url": "https://selibeng.com/senior-consultant-business-development-unit-at-idm-lesotho/",
-        "source": "Selibeng",
-        "published": "Wed, 25 Nov 2026 07:09:00 +0000",
-        "deadline": null
-      },
-      {
-        "id": "37e14e218c16d0a4dbee",
-        "title": "Chef at Refiloe Guest House",
-        "url": "https://selibeng.com/chef-at-refiloe-guest-house/",
-        "source": "Selibeng",
-        "published": "Wed, 25 Nov 2026 06:38:16 +0000",
-        "deadline": null
-      },
-      {
-        "id": "0dd53addc736ae532a86",
-        "title": "Teaching Positions at Lefa Lerotholi Tutorials",
-        "url": "https://selibeng.com/teaching-positions-at-lefa-lerotholi-tutorials/",
-        "source": "Selibeng",
-        "published": "Wed, 25 Nov 2026 06:34:00 +0000",
-        "deadline": null
-      },
-      {
-        "id": "e35cff114b7a2f910778",
-        "title": "Barbers at The Hair Studio",
-        "url": "https://selibeng.com/barbers-at-the-hair-studio/",
-        "source": "Selibeng",
-        "published": "Wed, 25 Nov 2026 06:27:57 +0000",
-        "deadline": null
-      },
-      {
-        "id": "8f0636a7bf698ff5da3f",
-        "title": "Deputy Rector – Academic Services at IDM Lesotho",
-        "url": "https://selibeng.com/deputy-rector-academic-services-at-idm-lesotho/",
-        "source": "Selibeng",
-        "published": "Wed, 25 Nov 2026 06:26:54 +0000",
-        "deadline": null
-      },
-      {
-        "id": "eba8a2dc07d1c185c6d9",
-        "title": "District Technical Advisor at EGPAF",
-        "url": "https://selibeng.com/district-technical-advisor-at-egpaf-2/",
-        "source": "Selibeng",
-        "published": "Wed, 25 Nov 2026 06:20:27 +0000",
-        "deadline": null
-      },
-      {
-        "id": "9b66e749c0494b90630e",
-        "title": "Senior Human Resources Officer at IDM Lesotho",
-        "url": "https://selibeng.com/senior-human-resources-officer-at-idm-lesotho/",
-        "source": "Selibeng",
-        "published": "Wed, 25 Nov 2026 06:13:00 +0000",
-        "deadline": null
-      },
-      {
-        "id": "b0f0c263f388c91095b0",
-        "title": "Sales and Marketing Officer at TRM Fluid Control",
-        "url": "https://selibeng.com/sales-and-marketing-officer-at-trm-fluid-control/",
-        "source": "Selibeng",
-        "published": "Tue, 24 Nov 2026 16:18:03 +0000",
-        "deadline": null
-      },
-      {
-        "id": "421d586d49d125a83561",
-        "title": "Primary School Teacher at Bophelong Junior Primary School",
-        "url": "https://selibeng.com/primary-school-teacher-at-bophelong-junior-primary-school/",
-        "source": "Selibeng",
-        "published": "Tue, 24 Nov 2026 16:10:25 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-11-30T17:18:54.768317+00:00",
-    "updatedAt": "2026-11-30T17:18:54.768317+00:00",
+    "lastAttempt": "2026-12-02T00:11:33.588329+00:00",
+    "updatedAt": "2026-12-02T00:11:33.588329+00:00",
     "status": "ok"
   }
 }
