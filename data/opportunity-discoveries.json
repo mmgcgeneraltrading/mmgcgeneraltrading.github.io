@@ -9,6 +9,14 @@
     "status": "ok",
     "items": [
       {
+        "id": "cc68c4644662d48118a5",
+        "title": "Consultancy to Develop the SADC Model Law on Critical Minerals and Mining",
+        "url": "https://selibeng.com/consultancy-to-develop-the-sadc-model-law-on-critical-minerals-and-mining/",
+        "source": "Selibeng",
+        "published": "Thu, 03 Dec 2026 07:53:36 +0000",
+        "deadline": null
+      },
+      {
         "id": "e78258149224e0ed4a87",
         "title": "RFQ: Giant Puppet Perfomances and Flea Market Mobilization",
         "url": "https://selibeng.com/rfq-giant-puppet-perfomances-and-flea-market-mobilization/",
@@ -359,18 +367,10 @@
         "source": "Selibeng",
         "published": "Sat, 31 Oct 2026 06:33:00 +0000",
         "deadline": null
-      },
-      {
-        "id": "0cfebe2c87c8376d204e",
-        "title": "Consultancy Services to Conduct the End of Phase VI Evaluation of the MEFMI Phase VI Strategy (2022 – 2026)",
-        "url": "https://selibeng.com/consultancy-services-to-conduct-the-end-of-phase-vi-evaluation-of-the-mefmi-phase-vi-strategy-2022-2026/",
-        "source": "Selibeng",
-        "published": "Fri, 30 Oct 2026 13:51:00 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-03T05:28:28.184683+00:00",
-    "updatedAt": "2026-12-03T05:28:28.184683+00:00"
+    "lastAttempt": "2026-12-03T21:22:21.848889+00:00",
+    "updatedAt": "2026-12-03T21:22:21.848889+00:00"
   },
   "local_jobs": {
     "items": [
