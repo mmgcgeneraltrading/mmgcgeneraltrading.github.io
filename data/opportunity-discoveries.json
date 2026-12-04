@@ -2,7 +2,7 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-03T05:28:28.184683+00:00",
+    "lastAttempt": "2026-12-04T06:15:54.976765+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
@@ -369,11 +369,91 @@
         "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-03T21:22:21.848889+00:00",
-    "updatedAt": "2026-12-03T21:22:21.848889+00:00"
+    "lastAttempt": "2026-12-04T06:15:54.976765+00:00",
+    "updatedAt": "2026-12-04T06:15:54.976765+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "3ed9ca6050c5e3e61593",
+        "title": "Human Resource Manager at LTDC",
+        "url": "https://selibeng.com/human-resource-manager-at-ltdc/",
+        "source": "Selibeng",
+        "published": "Fri, 04 Dec 2026 05:43:00 +0000",
+        "deadline": null
+      },
+      {
+        "id": "a3761e5debbf310811cf",
+        "title": "Environmental Manager at UNIK Construction",
+        "url": "https://selibeng.com/environmental-manager-at-unik-construction/",
+        "source": "Selibeng",
+        "published": "Thu, 03 Dec 2026 13:50:45 +0000",
+        "deadline": null
+      },
+      {
+        "id": "62cc66eb3cde8f884876",
+        "title": "Health and Safety Officer at UNIK Construction",
+        "url": "https://selibeng.com/health-and-safety-officer-at-unik-construction/",
+        "source": "Selibeng",
+        "published": "Thu, 03 Dec 2026 13:26:43 +0000",
+        "deadline": null
+      },
+      {
+        "id": "05a03c73758bab7150b3",
+        "title": "Finance Assistant Officer at TAIYO",
+        "url": "https://selibeng.com/finance-assistant-officer-at-taiyo/",
+        "source": "Selibeng",
+        "published": "Thu, 03 Dec 2026 12:45:22 +0000",
+        "deadline": null
+      },
+      {
+        "id": "e466f034472cc7fe5074",
+        "title": "Programmes Officer at TAIYO",
+        "url": "https://selibeng.com/programmes-officer-at-taiyo/",
+        "source": "Selibeng",
+        "published": "Thu, 03 Dec 2026 12:44:51 +0000",
+        "deadline": null
+      },
+      {
+        "id": "6a694db0e9619d931a81",
+        "title": "Programmes Assistants at TAIYO",
+        "url": "https://selibeng.com/programmes-assistants-at-taiyo/",
+        "source": "Selibeng",
+        "published": "Thu, 03 Dec 2026 12:44:46 +0000",
+        "deadline": null
+      },
+      {
+        "id": "de4465c1fa597314bc80",
+        "title": "Accountant at TD Holdings",
+        "url": "https://selibeng.com/accountant-at-td-holdings/",
+        "source": "Selibeng",
+        "published": "Thu, 03 Dec 2026 10:43:48 +0000",
+        "deadline": null
+      },
+      {
+        "id": "cade45133be474c2d136",
+        "title": "Sales Representative – Maputsoe",
+        "url": "https://selibeng.com/sales-representative-maputsoe/",
+        "source": "Selibeng",
+        "published": "Thu, 03 Dec 2026 10:40:11 +0000",
+        "deadline": null
+      },
+      {
+        "id": "322614c709d0694a39a6",
+        "title": "Medical Officer at Maseru Private Hospital",
+        "url": "https://selibeng.com/medical-officer-at-maseru-private-hospital-2/",
+        "source": "Selibeng",
+        "published": "Thu, 03 Dec 2026 08:59:35 +0000",
+        "deadline": null
+      },
+      {
+        "id": "2bc990b6ad3ecd56abed",
+        "title": "Performance and Compliance Officer (PCM) x2 at Leruo Institute of Learning",
+        "url": "https://selibeng.com/performance-and-compliance-officer-pcm-x2-at-leruo-institute-of-learning/",
+        "source": "Selibeng",
+        "published": "Thu, 03 Dec 2026 08:55:37 +0000",
+        "deadline": null
+      },
       {
         "id": "f270e0f369f6b9235f5d",
         "title": "Human Resources Manager at Ministry of Environment and Forestry",
@@ -653,90 +733,10 @@
         "source": "Selibeng",
         "published": "Mon, 30 Nov 2026 09:29:12 +0000",
         "deadline": null
-      },
-      {
-        "id": "0135f886af40ec32cc28",
-        "title": "Network Operations Engineer – Lesotho",
-        "url": "https://selibeng.com/network-operations-engineer-lesotho/",
-        "source": "Selibeng",
-        "published": "Sun, 29 Nov 2026 04:59:18 +0000",
-        "deadline": null
-      },
-      {
-        "id": "4e1cd5533a217078598b",
-        "title": "Finance Officer at SUN JV",
-        "url": "https://selibeng.com/finance-officer-at-sun-jv/",
-        "source": "Selibeng",
-        "published": "Sun, 29 Nov 2026 04:48:33 +0000",
-        "deadline": null
-      },
-      {
-        "id": "6703a74e37676978a96d",
-        "title": "Signal Man at SUN JV",
-        "url": "https://selibeng.com/signal-man-at-sun-jv/",
-        "source": "Selibeng",
-        "published": "Sun, 29 Nov 2026 04:47:21 +0000",
-        "deadline": null
-      },
-      {
-        "id": "df9e59c2cc5d826fdd71",
-        "title": "Tower Crane Operator at SUN JV",
-        "url": "https://selibeng.com/tower-crane-operator-at-sun-jv/",
-        "source": "Selibeng",
-        "published": "Sun, 29 Nov 2026 04:46:19 +0000",
-        "deadline": null
-      },
-      {
-        "id": "6e5de75b5424909712b5",
-        "title": "Waitresses x10 at Mokorotlong Cuisine & Lounge",
-        "url": "https://selibeng.com/waitresses-x10-at-mokorotlong-cuisine-lounge-2/",
-        "source": "Selibeng",
-        "published": "Sat, 28 Nov 2026 21:05:19 +0000",
-        "deadline": null
-      },
-      {
-        "id": "1584e3231767d7d6d681",
-        "title": "Receptionists x2 at Mokorotlong Cuisine & Lounge",
-        "url": "https://selibeng.com/receptionists-x2-at-mokorotlong-cuisine-lounge-2/",
-        "source": "Selibeng",
-        "published": "Sat, 28 Nov 2026 21:04:42 +0000",
-        "deadline": null
-      },
-      {
-        "id": "0733e32149b39e39bcb9",
-        "title": "Cashiers x2 at Mokorotlong Cuisine & Lounge",
-        "url": "https://selibeng.com/cashiers-x2-at-mokorotlong-cuisine-lounge-2/",
-        "source": "Selibeng",
-        "published": "Sat, 28 Nov 2026 21:03:49 +0000",
-        "deadline": null
-      },
-      {
-        "id": "f1021c3a24903c02daef",
-        "title": "Primary School Teacher at Jordyn Wentworth Academy",
-        "url": "https://selibeng.com/primary-school-teacher-at-jordyn-wentworth-academy/",
-        "source": "Selibeng",
-        "published": "Fri, 27 Nov 2026 17:09:48 +0000",
-        "deadline": null
-      },
-      {
-        "id": "80edff28ce2b3e31355a",
-        "title": "ECCD / Preschool Teacher at Jordyn Wentworth Academy",
-        "url": "https://selibeng.com/eccd-preschool-teacher-at-jordyn-wentworth-academy/",
-        "source": "Selibeng",
-        "published": "Fri, 27 Nov 2026 17:07:51 +0000",
-        "deadline": null
-      },
-      {
-        "id": "5ac6d7f36986e094c62a",
-        "title": "Sign Language Teacher at Jordyn Wentworth Academy",
-        "url": "https://selibeng.com/sign-language-teacher-at-jordyn-wentworth-academy/",
-        "source": "Selibeng",
-        "published": "Fri, 27 Nov 2026 17:05:48 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-03T05:28:28.184683+00:00",
-    "updatedAt": "2026-12-03T05:28:28.184683+00:00",
+    "lastAttempt": "2026-12-04T06:15:54.976765+00:00",
+    "updatedAt": "2026-12-04T06:15:54.976765+00:00",
     "status": "ok"
   }
 }
