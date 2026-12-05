@@ -2,7 +2,7 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-04T06:15:54.976765+00:00",
+    "lastAttempt": "2026-12-05T14:38:26.937464+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
@@ -369,11 +369,243 @@
         "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-05T03:23:23.675289+00:00",
-    "updatedAt": "2026-12-05T03:23:23.675289+00:00"
+    "lastAttempt": "2026-12-05T14:38:26.937464+00:00",
+    "updatedAt": "2026-12-05T14:38:26.937464+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "305b7f1466200ad583e2",
+        "title": "Chief Extension Officer at Ministry of Agriculture, Food Security and Nutrition",
+        "url": "https://selibeng.com/chief-extension-officer-at-ministry-of-agriculture-food-security-and-nutrition/",
+        "source": "Selibeng",
+        "published": "Sat, 05 Dec 2026 14:18:21 +0000",
+        "deadline": null
+      },
+      {
+        "id": "e5f88b9648374034edc5",
+        "title": "Deputy Principal Secretary at Ministry of Agriculture, Food Security and Nutrition",
+        "url": "https://selibeng.com/deputy-principal-secretary-at-ministry-of-agriculture-food-security-and-nutrition/",
+        "source": "Selibeng",
+        "published": "Sat, 05 Dec 2026 14:18:09 +0000",
+        "deadline": null
+      },
+      {
+        "id": "2605515fae462169815c",
+        "title": "Enumerator at Ministry of Agriculture, Food Security and Nutrition",
+        "url": "https://selibeng.com/enumerator-at-ministry-of-agriculture-food-security-and-nutrition/",
+        "source": "Selibeng",
+        "published": "Sat, 05 Dec 2026 14:17:48 +0000",
+        "deadline": null
+      },
+      {
+        "id": "5411f48bdfc60d22b0fc",
+        "title": "Area Technical Officer (Livestock) at Ministry of Agriculture, Food Security and Nutrition",
+        "url": "https://selibeng.com/area-technical-officer-livestock-at-ministry-of-agriculture-food-security-and-nutrition/",
+        "source": "Selibeng",
+        "published": "Sat, 05 Dec 2026 14:17:04 +0000",
+        "deadline": null
+      },
+      {
+        "id": "7d66ad28116a090e0f37",
+        "title": "Area Technical Officer (Mechanization) at Ministry of Agriculture, Food Security and Nutrition",
+        "url": "https://selibeng.com/area-technical-officer-mechanization-at-ministry-of-agriculture-food-security-and-nutrition/",
+        "source": "Selibeng",
+        "published": "Sat, 05 Dec 2026 10:38:54 +0000",
+        "deadline": null
+      },
+      {
+        "id": "18b1257578731a0df4b8",
+        "title": "Clerical Assistant at Ministry of Agriculture, Food Security and Nutrition",
+        "url": "https://selibeng.com/clerical-assistant-at-ministry-of-agriculture-food-security-and-nutrition/",
+        "source": "Selibeng",
+        "published": "Sat, 05 Dec 2026 10:13:22 +0000",
+        "deadline": null
+      },
+      {
+        "id": "2a4a30ab7201b15b137f",
+        "title": "Data Terminal Operator at Ministry of Agriculture, Food Security and Nutrition",
+        "url": "https://selibeng.com/data-terminal-operator-at-ministry-of-agriculture-food-security-and-nutrition/",
+        "source": "Selibeng",
+        "published": "Sat, 05 Dec 2026 10:13:04 +0000",
+        "deadline": null
+      },
+      {
+        "id": "dcae39f066cce25f414c",
+        "title": "Agricultural Assistant x2 at Ministry of Agriculture, Food Security and Nutrition",
+        "url": "https://selibeng.com/agricultural-assistant-x2-at-ministry-of-agriculture-food-security-and-nutrition/",
+        "source": "Selibeng",
+        "published": "Sat, 05 Dec 2026 10:12:45 +0000",
+        "deadline": null
+      },
+      {
+        "id": "42e1af1afbb520b4bd82",
+        "title": "District Field Recorder at Ministry of Agriculture, Food Security and Nutrition",
+        "url": "https://selibeng.com/district-field-recorder-at-ministry-of-agriculture-food-security-and-nutrition/",
+        "source": "Selibeng",
+        "published": "Sat, 05 Dec 2026 08:13:13 +0000",
+        "deadline": null
+      },
+      {
+        "id": "2f6da74aeb57c45b4eb4",
+        "title": "Senior Marketing Officer x2 at Ministry of Agriculture, Food Security and Nutrition",
+        "url": "https://selibeng.com/senior-marketing-officer-x2-at-ministry-of-agriculture-food-security-and-nutrition/",
+        "source": "Selibeng",
+        "published": "Sat, 05 Dec 2026 08:04:23 +0000",
+        "deadline": null
+      },
+      {
+        "id": "25f82543d6f1f2838750",
+        "title": "District Agricultural Officer at Ministry of Agriculture, Food Security and Nutrition",
+        "url": "https://selibeng.com/district-agricultural-officer-at-ministry-of-agriculture-food-security-and-nutrition/",
+        "source": "Selibeng",
+        "published": "Sat, 05 Dec 2026 08:03:18 +0000",
+        "deadline": null
+      },
+      {
+        "id": "525662005ae7808519ba",
+        "title": "Area Technical Officer (Crops) at Ministry of Agriculture, Food Security and Nutrition",
+        "url": "https://selibeng.com/area-technical-officer-crops-at-ministry-of-agriculture-food-security-and-nutrition/",
+        "source": "Selibeng",
+        "published": "Sat, 05 Dec 2026 08:01:54 +0000",
+        "deadline": null
+      },
+      {
+        "id": "dc4ce3f907cc65df4c93",
+        "title": "District Veterinary Officer at Ministry of Agriculture, Food Security and Nutrition",
+        "url": "https://selibeng.com/district-veterinary-officer-at-ministry-of-agriculture-food-security-and-nutrition/",
+        "source": "Selibeng",
+        "published": "Sat, 05 Dec 2026 08:00:23 +0000",
+        "deadline": null
+      },
+      {
+        "id": "f46e6724077bbddfa348",
+        "title": "Marketing Assistant at Ministry of Agriculture, Food Security and Nutrition",
+        "url": "https://selibeng.com/marketing-assistant-at-ministry-of-agriculture-food-security-and-nutrition/",
+        "source": "Selibeng",
+        "published": "Sat, 05 Dec 2026 07:57:48 +0000",
+        "deadline": null
+      },
+      {
+        "id": "d58f20de0b0d7ac3bc94",
+        "title": "Senior Librarian at Ministry of Agriculture, Food Security and Nutrition",
+        "url": "https://selibeng.com/senior-librarian-at-ministry-of-agriculture-food-security-and-nutrition/",
+        "source": "Selibeng",
+        "published": "Sat, 05 Dec 2026 07:56:39 +0000",
+        "deadline": null
+      },
+      {
+        "id": "1db4a0f6de62fbc51909",
+        "title": "Area Technical Officer (Nutrition) at Ministry of Agriculture, Food Security and Nutrition",
+        "url": "https://selibeng.com/area-technical-officer-nutrition-at-ministry-of-agriculture-food-security-and-nutrition/",
+        "source": "Selibeng",
+        "published": "Sat, 05 Dec 2026 07:53:39 +0000",
+        "deadline": null
+      },
+      {
+        "id": "3e20fb5fa63f250cfb2e",
+        "title": "Counter Representative – Hlotse at Metropolitan",
+        "url": "https://selibeng.com/counter-representative-hlotse-at-metropolitan/",
+        "source": "Selibeng",
+        "published": "Fri, 04 Dec 2026 14:26:09 +0000",
+        "deadline": null
+      },
+      {
+        "id": "4329109a5e01485b29e6",
+        "title": "Sesotho Teacher at Thekiso Tutorial Center",
+        "url": "https://selibeng.com/sesotho-teacher-at-thekiso-tutorial-center/",
+        "source": "Selibeng",
+        "published": "Fri, 04 Dec 2026 14:21:57 +0000",
+        "deadline": null
+      },
+      {
+        "id": "cf7fdbe3ba17443faf81",
+        "title": "Teachers at God’s Will English Medium High School",
+        "url": "https://selibeng.com/teachers-at-gods-will-english-medium-high-school/",
+        "source": "Selibeng",
+        "published": "Fri, 04 Dec 2026 13:59:04 +0000",
+        "deadline": null
+      },
+      {
+        "id": "5d7c96760851f19e666c",
+        "title": "Pre-School Teacher at Harmony Heights Academy",
+        "url": "https://selibeng.com/pre-school-teacher-at-harmony-heights-academy/",
+        "source": "Selibeng",
+        "published": "Fri, 04 Dec 2026 13:56:01 +0000",
+        "deadline": null
+      },
+      {
+        "id": "5eb9ccc22b00ccf8bd02",
+        "title": "The Assistant Accountant – Currency Processing x2 at Central Bank of Lesotho",
+        "url": "https://selibeng.com/the-assistant-accountant-currency-processing-x2-at-central-bank-of-lesotho/",
+        "source": "Selibeng",
+        "published": "Fri, 04 Dec 2026 11:37:14 +0000",
+        "deadline": null
+      },
+      {
+        "id": "05e3030ae079c0e589d7",
+        "title": "Treasury Manager at LEC",
+        "url": "https://selibeng.com/treasury-manager-at-lec/",
+        "source": "Selibeng",
+        "published": "Fri, 04 Dec 2026 11:34:23 +0000",
+        "deadline": null
+      },
+      {
+        "id": "bb40e3c062d070e72d2e",
+        "title": "Cultivation Assistants at Botanical Oils",
+        "url": "https://selibeng.com/cultivation-assistants-botanical/",
+        "source": "Selibeng",
+        "published": "Fri, 04 Dec 2026 08:39:52 +0000",
+        "deadline": null
+      },
+      {
+        "id": "b75e98678cd221e615d1",
+        "title": "WASH Manager at World Vision",
+        "url": "https://selibeng.com/wash-manager-at-world-vision/",
+        "source": "Selibeng",
+        "published": "Fri, 04 Dec 2026 08:17:45 +0000",
+        "deadline": null
+      },
+      {
+        "id": "4af8e89582aa12ef3b67",
+        "title": "Teaching Vacancies at Hilltop International School",
+        "url": "https://selibeng.com/teaching-vacancies-at-hilltop-international-school/",
+        "source": "Selibeng",
+        "published": "Fri, 04 Dec 2026 07:02:44 +0000",
+        "deadline": null
+      },
+      {
+        "id": "b2423b57c60b9c4b7dc6",
+        "title": "Nail Tech at Beauty Lady Shop",
+        "url": "https://selibeng.com/nail-tech-at-beauty-lady-shop/",
+        "source": "Selibeng",
+        "published": "Fri, 04 Dec 2026 06:57:58 +0000",
+        "deadline": null
+      },
+      {
+        "id": "70593fc5a306cf275d84",
+        "title": "Finance and Credit Officer at Eagle Financial Services",
+        "url": "https://selibeng.com/finance-and-credit-officer-at-eagle-financial-services/",
+        "source": "Selibeng",
+        "published": "Fri, 04 Dec 2026 06:54:00 +0000",
+        "deadline": null
+      },
+      {
+        "id": "e86613a69c2beb9aa7fa",
+        "title": "Chief Executive Officer at LTDC",
+        "url": "https://selibeng.com/chief-executive-officer-at-ltdc-2/",
+        "source": "Selibeng",
+        "published": "Fri, 04 Dec 2026 06:33:41 +0000",
+        "deadline": null
+      },
+      {
+        "id": "64d44746712e9e187bae",
+        "title": "Tourism Levy Manager at LTDC",
+        "url": "https://selibeng.com/tourism-levy-manager-at-ltdc/",
+        "source": "Selibeng",
+        "published": "Fri, 04 Dec 2026 06:33:37 +0000",
+        "deadline": null
+      },
       {
         "id": "3ed9ca6050c5e3e61593",
         "title": "Human Resource Manager at LTDC",
@@ -501,242 +733,10 @@
         "source": "Selibeng",
         "published": "Wed, 02 Dec 2026 18:24:04 +0000",
         "deadline": null
-      },
-      {
-        "id": "7b85a3f94035b6107ccf",
-        "title": "Environment Officer (Outreach) at Ministry of Environment and Forestry",
-        "url": "https://selibeng.com/environment-officer-outreach-at-ministry-of-environment-and-forestry/",
-        "source": "Selibeng",
-        "published": "Wed, 02 Dec 2026 18:14:01 +0000",
-        "deadline": null
-      },
-      {
-        "id": "37144b5c45399d16c88d",
-        "title": "Forester at Ministry of Environment and Forestry",
-        "url": "https://selibeng.com/forester-at-ministry-of-environment-and-forestry/",
-        "source": "Selibeng",
-        "published": "Wed, 02 Dec 2026 18:13:41 +0000",
-        "deadline": null
-      },
-      {
-        "id": "958f6f2dafe8186848bd",
-        "title": "Senior District Range Management Officer at Ministry of Environment and Forestry",
-        "url": "https://selibeng.com/senior-district-range-management-officer-at-ministry-of-environment-and-forestry/",
-        "source": "Selibeng",
-        "published": "Wed, 02 Dec 2026 18:13:11 +0000",
-        "deadline": null
-      },
-      {
-        "id": "0bcf51fcb95ad413aea8",
-        "title": "Forest Ranger at Ministry of Environment and Forestry",
-        "url": "https://selibeng.com/forest-ranger-at-ministry-of-environment-and-forestry/",
-        "source": "Selibeng",
-        "published": "Wed, 02 Dec 2026 18:11:55 +0000",
-        "deadline": null
-      },
-      {
-        "id": "fb3c5cc3a659ae427e9b",
-        "title": "mHealth Informatics Advisor at BCMCF Lesotho",
-        "url": "https://selibeng.com/mhealth-informatics-advisor-bcmcfl/",
-        "source": "Selibeng",
-        "published": "Wed, 02 Dec 2026 15:22:51 +0000",
-        "deadline": null
-      },
-      {
-        "id": "d1a88dd8d083cd0c3e1f",
-        "title": "ICT Technician / ICT Support Specialist at CypherTeQ",
-        "url": "https://selibeng.com/ict-technician-ict-support-specialist-at-cypherteq/",
-        "source": "Selibeng",
-        "published": "Wed, 02 Dec 2026 13:48:14 +0000",
-        "deadline": null
-      },
-      {
-        "id": "6eb9715d7c53ca45c69d",
-        "title": "Branch Manager – Maputsoe at Metropolitan",
-        "url": "https://selibeng.com/branch-manager-maputsoe-at-metropolitan/",
-        "source": "Selibeng",
-        "published": "Wed, 02 Dec 2026 13:07:38 +0000",
-        "deadline": null
-      },
-      {
-        "id": "9eefe4aa1d5a6278ed13",
-        "title": "Branch Manager – Thaba-Tseka at Metropolitan",
-        "url": "https://selibeng.com/branch-manager-thaba-tseka-at-metropolitan/",
-        "source": "Selibeng",
-        "published": "Wed, 02 Dec 2026 10:29:51 +0000",
-        "deadline": null
-      },
-      {
-        "id": "1ea1938d5fe15eb5b19b",
-        "title": "Marketing Officer at Global Consultancy",
-        "url": "https://selibeng.com/marketing-officer-at-global-consultancy-2/",
-        "source": "Selibeng",
-        "published": "Wed, 02 Dec 2026 08:21:00 +0000",
-        "deadline": null
-      },
-      {
-        "id": "eeee89d2f703bcd65145",
-        "title": "Handyman at Print Corp",
-        "url": "https://selibeng.com/handyman-at-print-corp/",
-        "source": "Selibeng",
-        "published": "Wed, 02 Dec 2026 07:19:00 +0000",
-        "deadline": null
-      },
-      {
-        "id": "f689ee7e22ac2e164f06",
-        "title": "Salesperson at Smart Choice",
-        "url": "https://selibeng.com/salesperson-at-smart-choice/",
-        "source": "Selibeng",
-        "published": "Wed, 02 Dec 2026 05:17:31 +0000",
-        "deadline": null
-      },
-      {
-        "id": "744dfb274055f3152383",
-        "title": "Shop Assistant at Step & Stitch",
-        "url": "https://selibeng.com/shop-assistant-at-step-stitch/",
-        "source": "Selibeng",
-        "published": "Wed, 02 Dec 2026 05:16:41 +0000",
-        "deadline": null
-      },
-      {
-        "id": "e97d0973f13cc76781b4",
-        "title": "Monitoring and Evaluation Coordinator at National Reforms Transitional Office (NRTO)",
-        "url": "https://selibeng.com/monitoring-and-evaluation-coordinator-at-national-reforms-transitional-office-nrto/",
-        "source": "Selibeng",
-        "published": "Tue, 01 Dec 2026 18:18:56 +0000",
-        "deadline": null
-      },
-      {
-        "id": "c6891c62ed4f10ffa36e",
-        "title": "Finance Manager at National Reforms Transitional Office (NRTO)",
-        "url": "https://selibeng.com/finance-manager-at-national-reforms-transitional-office-nrto/",
-        "source": "Selibeng",
-        "published": "Tue, 01 Dec 2026 18:17:59 +0000",
-        "deadline": null
-      },
-      {
-        "id": "c3323087cb9d6d668051",
-        "title": "Legal Draftsman at National Reforms Transitional Office (NRTO)",
-        "url": "https://selibeng.com/legal-draftsman-at-national-reforms-transitional-office-nrto/",
-        "source": "Selibeng",
-        "published": "Tue, 01 Dec 2026 18:17:22 +0000",
-        "deadline": null
-      },
-      {
-        "id": "569b87df82549e3a757a",
-        "title": "Reforms Clerk at National Reforms Transitional Office (NRTO)",
-        "url": "https://selibeng.com/reforms-clerk-at-national-reforms-transitional-office-nrto/",
-        "source": "Selibeng",
-        "published": "Tue, 01 Dec 2026 18:16:56 +0000",
-        "deadline": null
-      },
-      {
-        "id": "b6cc7f9b8093ed55e8a6",
-        "title": "Senior Resident Engineer at Knight Piésold Southern Africa",
-        "url": "https://selibeng.com/senior-resident-engineer-at-knight-piesold-southern-africa/",
-        "source": "Selibeng",
-        "published": "Tue, 01 Dec 2026 17:54:00 +0000",
-        "deadline": null
-      },
-      {
-        "id": "aafbaa678583aae4f3d8",
-        "title": "Events Manager – Lesotho",
-        "url": "https://selibeng.com/events-manager-lesotho/",
-        "source": "Selibeng",
-        "published": "Tue, 01 Dec 2026 17:51:37 +0000",
-        "deadline": null
-      },
-      {
-        "id": "907e0c64216ee4b3b357",
-        "title": "Marketing Representative – Lesotho",
-        "url": "https://selibeng.com/marketing-representative-lesotho/",
-        "source": "Selibeng",
-        "published": "Tue, 01 Dec 2026 17:50:16 +0000",
-        "deadline": null
-      },
-      {
-        "id": "b378a2ad6a81bbff0314",
-        "title": "Forklift Operator",
-        "url": "https://selibeng.com/forklift-operator-4/",
-        "source": "Selibeng",
-        "published": "Tue, 01 Dec 2026 17:50:12 +0000",
-        "deadline": null
-      },
-      {
-        "id": "416f36d29252fc6253bb",
-        "title": "Business Development Analyst at Alliance Insurance Company",
-        "url": "https://selibeng.com/business-development-analyst-at-alliance-insurance-company/",
-        "source": "Selibeng",
-        "published": "Tue, 01 Dec 2026 13:46:53 +0000",
-        "deadline": null
-      },
-      {
-        "id": "6b831bb32fc6427aa36f",
-        "title": "Professional Counsellor at Little Flower Health Center",
-        "url": "https://selibeng.com/professional-counsellor-at-little-flower-health-center/",
-        "source": "Selibeng",
-        "published": "Tue, 01 Dec 2026 12:42:40 +0000",
-        "deadline": null
-      },
-      {
-        "id": "a2e70d901ca1da08e96d",
-        "title": "Heavy Duty Mechanic at Goowill Auto Clinic",
-        "url": "https://selibeng.com/heavy-duty-mechanic-at-goowill-auto-clinic/",
-        "source": "Selibeng",
-        "published": "Tue, 01 Dec 2026 12:36:38 +0000",
-        "deadline": null
-      },
-      {
-        "id": "f89aa5bf0154c65d9cf7",
-        "title": "Teacher x6 at Likileng International School",
-        "url": "https://selibeng.com/teacher-x6-at-likileng-international-school/",
-        "source": "Selibeng",
-        "published": "Tue, 01 Dec 2026 11:45:20 +0000",
-        "deadline": null
-      },
-      {
-        "id": "12ee7b248dbfdd89b951",
-        "title": "Human Resources and Administration Manager at LOIC",
-        "url": "https://selibeng.com/human-resources-and-administration-manager-at-loic/",
-        "source": "Selibeng",
-        "published": "Tue, 01 Dec 2026 11:32:19 +0000",
-        "deadline": null
-      },
-      {
-        "id": "568ae108c10873355f02",
-        "title": "Waitron at The Balcony Sunsets",
-        "url": "https://selibeng.com/waitron-at-the-balcony-sunsets/",
-        "source": "Selibeng",
-        "published": "Tue, 01 Dec 2026 06:42:36 +0000",
-        "deadline": null
-      },
-      {
-        "id": "10a040875ed5a5a8eccb",
-        "title": "Branch Manager – Qacha’s Nek at Metropolitan",
-        "url": "https://selibeng.com/branch-manager-qachas-nek-at-metropolitan/",
-        "source": "Selibeng",
-        "published": "Mon, 30 Nov 2026 19:06:00 +0000",
-        "deadline": null
-      },
-      {
-        "id": "4201c9d80826eaaa75a7",
-        "title": "Specialist Billing at Vodacom Lesotho",
-        "url": "https://selibeng.com/specialist-billing-at-vodacom-lesotho/",
-        "source": "Selibeng",
-        "published": "Mon, 30 Nov 2026 14:10:51 +0000",
-        "deadline": null
-      },
-      {
-        "id": "3c330e9b13dc0ad1416f",
-        "title": "EC/14 Drivers",
-        "url": "https://selibeng.com/ec-14-drivers/",
-        "source": "Selibeng",
-        "published": "Mon, 30 Nov 2026 09:29:12 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-04T06:15:54.976765+00:00",
-    "updatedAt": "2026-12-04T06:15:54.976765+00:00",
+    "lastAttempt": "2026-12-05T14:38:26.937464+00:00",
+    "updatedAt": "2026-12-05T14:38:26.937464+00:00",
     "status": "ok"
   }
 }
