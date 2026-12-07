@@ -2,7 +2,7 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-06T14:38:03.348322+00:00",
+    "lastAttempt": "2026-12-07T17:26:26.972639+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
@@ -369,11 +369,115 @@
         "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-07T03:03:01.037516+00:00",
-    "updatedAt": "2026-12-07T03:03:01.037516+00:00"
+    "lastAttempt": "2026-12-07T17:26:26.972639+00:00",
+    "updatedAt": "2026-12-07T17:26:26.972639+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "2c09d082dd264ea1d076",
+        "title": "Insurance Agents at Khetsi Insurance Brokers",
+        "url": "https://selibeng.com/insurance-agents/",
+        "source": "Selibeng",
+        "published": "Mon, 07 Dec 2026 17:08:23 +0000",
+        "deadline": null
+      },
+      {
+        "id": "a032c6e57a50147db60e",
+        "title": "Key Populations Nurse (Berea) at Care for Basotho",
+        "url": "https://selibeng.com/kp-nurse-berea-cba/",
+        "source": "Selibeng",
+        "published": "Mon, 07 Dec 2026 13:58:09 +0000",
+        "deadline": null
+      },
+      {
+        "id": "c5f7cba0b06bc65a59cf",
+        "title": "Head Chef at Moathameleng Resort",
+        "url": "https://selibeng.com/head-chef-at-moathameleng-resort-2/",
+        "source": "Selibeng",
+        "published": "Mon, 07 Dec 2026 12:37:54 +0000",
+        "deadline": null
+      },
+      {
+        "id": "8d5e6c55f3a74beb0f8b",
+        "title": "Barber at House of Mbongo Barber Shop",
+        "url": "https://selibeng.com/barber-at-house-of-mbongo-barber-shop/",
+        "source": "Selibeng",
+        "published": "Mon, 07 Dec 2026 10:25:04 +0000",
+        "deadline": null
+      },
+      {
+        "id": "ea47c5dce9df5924ac78",
+        "title": "ICT Teacher (Internship) at Hleoheng High School",
+        "url": "https://selibeng.com/ict-teacher-internship-at-hleoheng-high-school/",
+        "source": "Selibeng",
+        "published": "Mon, 07 Dec 2026 10:12:48 +0000",
+        "deadline": null
+      },
+      {
+        "id": "2a2bd1ab528f83f239db",
+        "title": "Registered Nurse Midwife x2 at Maluti Adventist Hospital",
+        "url": "https://selibeng.com/registered-nurse-midwife-x2-at-maluti-adventist-hospital/",
+        "source": "Selibeng",
+        "published": "Mon, 07 Dec 2026 09:48:16 +0000",
+        "deadline": null
+      },
+      {
+        "id": "788cc846e818638564c9",
+        "title": "Nursing Assistants x2 at Maluti Adventist Hospital",
+        "url": "https://selibeng.com/nursing-assistants-x2-at-maluti-adventist-hospital/",
+        "source": "Selibeng",
+        "published": "Mon, 07 Dec 2026 09:48:08 +0000",
+        "deadline": null
+      },
+      {
+        "id": "a579de236942431bce86",
+        "title": "Assistant Accountant at CHAL",
+        "url": "https://selibeng.com/assistant-accountant-at-chal/",
+        "source": "Selibeng",
+        "published": "Mon, 07 Dec 2026 08:53:50 +0000",
+        "deadline": null
+      },
+      {
+        "id": "1e71476fe1c74412d784",
+        "title": "General Manager at Lenka Hardware, Medical and Industrial Suppliers",
+        "url": "https://selibeng.com/general-manager-at-lenka-hardware-medical-and-industrial-suppliers/",
+        "source": "Selibeng",
+        "published": "Mon, 07 Dec 2026 08:49:04 +0000",
+        "deadline": null
+      },
+      {
+        "id": "bcb4869a8ef19220876b",
+        "title": "Accountant at Wisdom Harbor Preparatory School",
+        "url": "https://selibeng.com/accountant-at-wisdom-harbor-preparatory-school/",
+        "source": "Selibeng",
+        "published": "Mon, 07 Dec 2026 06:51:31 +0000",
+        "deadline": null
+      },
+      {
+        "id": "b88083517e57b3e1f44a",
+        "title": "French Teacher at Wisdom Harbor Preparatory School",
+        "url": "https://selibeng.com/french-teacher-at-wisdom-harbor-preparatory-school/",
+        "source": "Selibeng",
+        "published": "Mon, 07 Dec 2026 06:51:11 +0000",
+        "deadline": null
+      },
+      {
+        "id": "3bea2a5f91680e37c780",
+        "title": "Biology and Chemistry Teacher at Foloko Rising Christian Academy",
+        "url": "https://selibeng.com/biology-and-chemistry-teacher-at-foloko-rising-christian-academy/",
+        "source": "Selibeng",
+        "published": "Mon, 07 Dec 2026 06:38:03 +0000",
+        "deadline": null
+      },
+      {
+        "id": "513300e3f9dc7048f2c5",
+        "title": "Primary School Teacher at Perfecta’s English Medium Boarding School",
+        "url": "https://selibeng.com/primary-school-teacher-at-perfectas-english-medium-boarding-school/",
+        "source": "Selibeng",
+        "published": "Sun, 06 Dec 2026 18:57:31 +0000",
+        "deadline": null
+      },
       {
         "id": "1a701510b8a25886b9fa",
         "title": "Deputy Executive Director at The Southern and Eastern Africa Consortium for Monitoring Educational Quality (SEACMEQ)",
@@ -629,114 +733,10 @@
         "source": "Selibeng",
         "published": "Fri, 04 Dec 2026 08:17:45 +0000",
         "deadline": null
-      },
-      {
-        "id": "4af8e89582aa12ef3b67",
-        "title": "Teaching Vacancies at Hilltop International School",
-        "url": "https://selibeng.com/teaching-vacancies-at-hilltop-international-school/",
-        "source": "Selibeng",
-        "published": "Fri, 04 Dec 2026 07:02:44 +0000",
-        "deadline": null
-      },
-      {
-        "id": "b2423b57c60b9c4b7dc6",
-        "title": "Nail Tech at Beauty Lady Shop",
-        "url": "https://selibeng.com/nail-tech-at-beauty-lady-shop/",
-        "source": "Selibeng",
-        "published": "Fri, 04 Dec 2026 06:57:58 +0000",
-        "deadline": null
-      },
-      {
-        "id": "70593fc5a306cf275d84",
-        "title": "Finance and Credit Officer at Eagle Financial Services",
-        "url": "https://selibeng.com/finance-and-credit-officer-at-eagle-financial-services/",
-        "source": "Selibeng",
-        "published": "Fri, 04 Dec 2026 06:54:00 +0000",
-        "deadline": null
-      },
-      {
-        "id": "e86613a69c2beb9aa7fa",
-        "title": "Chief Executive Officer at LTDC",
-        "url": "https://selibeng.com/chief-executive-officer-at-ltdc-2/",
-        "source": "Selibeng",
-        "published": "Fri, 04 Dec 2026 06:33:41 +0000",
-        "deadline": null
-      },
-      {
-        "id": "64d44746712e9e187bae",
-        "title": "Tourism Levy Manager at LTDC",
-        "url": "https://selibeng.com/tourism-levy-manager-at-ltdc/",
-        "source": "Selibeng",
-        "published": "Fri, 04 Dec 2026 06:33:37 +0000",
-        "deadline": null
-      },
-      {
-        "id": "3ed9ca6050c5e3e61593",
-        "title": "Human Resource Manager at LTDC",
-        "url": "https://selibeng.com/human-resource-manager-at-ltdc/",
-        "source": "Selibeng",
-        "published": "Fri, 04 Dec 2026 05:43:00 +0000",
-        "deadline": null
-      },
-      {
-        "id": "a3761e5debbf310811cf",
-        "title": "Environmental Manager at UNIK Construction",
-        "url": "https://selibeng.com/environmental-manager-at-unik-construction/",
-        "source": "Selibeng",
-        "published": "Thu, 03 Dec 2026 13:50:45 +0000",
-        "deadline": null
-      },
-      {
-        "id": "62cc66eb3cde8f884876",
-        "title": "Health and Safety Officer at UNIK Construction",
-        "url": "https://selibeng.com/health-and-safety-officer-at-unik-construction/",
-        "source": "Selibeng",
-        "published": "Thu, 03 Dec 2026 13:26:43 +0000",
-        "deadline": null
-      },
-      {
-        "id": "05a03c73758bab7150b3",
-        "title": "Finance Assistant Officer at TAIYO",
-        "url": "https://selibeng.com/finance-assistant-officer-at-taiyo/",
-        "source": "Selibeng",
-        "published": "Thu, 03 Dec 2026 12:45:22 +0000",
-        "deadline": null
-      },
-      {
-        "id": "e466f034472cc7fe5074",
-        "title": "Programmes Officer at TAIYO",
-        "url": "https://selibeng.com/programmes-officer-at-taiyo/",
-        "source": "Selibeng",
-        "published": "Thu, 03 Dec 2026 12:44:51 +0000",
-        "deadline": null
-      },
-      {
-        "id": "6a694db0e9619d931a81",
-        "title": "Programmes Assistants at TAIYO",
-        "url": "https://selibeng.com/programmes-assistants-at-taiyo/",
-        "source": "Selibeng",
-        "published": "Thu, 03 Dec 2026 12:44:46 +0000",
-        "deadline": null
-      },
-      {
-        "id": "de4465c1fa597314bc80",
-        "title": "Accountant at TD Holdings",
-        "url": "https://selibeng.com/accountant-at-td-holdings/",
-        "source": "Selibeng",
-        "published": "Thu, 03 Dec 2026 10:43:48 +0000",
-        "deadline": null
-      },
-      {
-        "id": "cade45133be474c2d136",
-        "title": "Sales Representative – Maputsoe",
-        "url": "https://selibeng.com/sales-representative-maputsoe/",
-        "source": "Selibeng",
-        "published": "Thu, 03 Dec 2026 10:40:11 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-06T14:38:03.348322+00:00",
-    "updatedAt": "2026-12-06T14:38:03.348322+00:00",
+    "lastAttempt": "2026-12-07T17:26:26.972639+00:00",
+    "updatedAt": "2026-12-07T17:26:26.972639+00:00",
     "status": "ok"
   }
 }
