@@ -2,12 +2,20 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-07T17:26:26.972639+00:00",
+    "lastAttempt": "2026-12-08T17:01:38.474083+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
     "status": "ok",
     "items": [
+      {
+        "id": "f6c94cf276f2f06bbaea",
+        "title": "Invitation For Bids: Provision of Catering Services",
+        "url": "https://selibeng.com/invitation-for-bids-provision-of-catering-services/",
+        "source": "Selibeng",
+        "published": "Tue, 08 Dec 2026 09:33:09 +0000",
+        "deadline": null
+      },
       {
         "id": "cc68c4644662d48118a5",
         "title": "Consultancy to Develop the SADC Model Law on Critical Minerals and Mining",
@@ -359,21 +367,125 @@
         "source": "Selibeng",
         "published": "Sat, 31 Oct 2026 07:54:00 +0000",
         "deadline": null
-      },
-      {
-        "id": "457331386dada946ee0b",
-        "title": "Consultancy to Undertake Capacity Building Arising from Identified (MHEWS) Gaps and Needs from Member States",
-        "url": "https://selibeng.com/consultancy-to-undertake-capacity-building-arising-from-identified-mhews-gaps-and-needs-from-member-states/",
-        "source": "Selibeng",
-        "published": "Sat, 31 Oct 2026 06:33:00 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-08T07:26:15.512655+00:00",
-    "updatedAt": "2026-12-08T07:26:15.512655+00:00"
+    "lastAttempt": "2026-12-08T17:01:38.474083+00:00",
+    "updatedAt": "2026-12-08T17:01:38.474083+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "4170a2a2bb4d24c864e5",
+        "title": "IT Instructor at IT-Center",
+        "url": "https://selibeng.com/it-instructor-at-it-center/",
+        "source": "Selibeng",
+        "published": "Tue, 08 Dec 2026 13:16:44 +0000",
+        "deadline": null
+      },
+      {
+        "id": "cc4696e8dc87f96b41e4",
+        "title": "Driver at Lesotho Funeral Services",
+        "url": "https://selibeng.com/driver-at-lesotho-funeral-services/",
+        "source": "Selibeng",
+        "published": "Tue, 08 Dec 2026 12:53:59 +0000",
+        "deadline": null
+      },
+      {
+        "id": "d717267a994bb3b7db82",
+        "title": "Teller at Lesotho Funeral Services",
+        "url": "https://selibeng.com/teller-at-lesotho-funeral-services/",
+        "source": "Selibeng",
+        "published": "Tue, 08 Dec 2026 12:52:38 +0000",
+        "deadline": null
+      },
+      {
+        "id": "b1a8a08857fd59657786",
+        "title": "IT Officer at BCMCFL – Lesotho",
+        "url": "https://selibeng.com/it-officer-at-bcmcfl/",
+        "source": "Selibeng",
+        "published": "Tue, 08 Dec 2026 11:44:43 +0000",
+        "deadline": null
+      },
+      {
+        "id": "822d854db322723e3e5e",
+        "title": "Senior Procurement Officer at  BCMCFL – Lesotho",
+        "url": "https://selibeng.com/senior-procurement-officer-at-bcmcfl-2/",
+        "source": "Selibeng",
+        "published": "Tue, 08 Dec 2026 11:21:36 +0000",
+        "deadline": null
+      },
+      {
+        "id": "f3833954df8ff3cf52bd",
+        "title": "Security Guards at Escort Security Services",
+        "url": "https://selibeng.com/security-guards-at-escort-security-services/",
+        "source": "Selibeng",
+        "published": "Tue, 08 Dec 2026 09:52:24 +0000",
+        "deadline": null
+      },
+      {
+        "id": "7f1a7c94910d7d8d701e",
+        "title": "Agents – Lesotho Sports Raffle",
+        "url": "https://selibeng.com/agents-lesotho-sports-raffle/",
+        "source": "Selibeng",
+        "published": "Tue, 08 Dec 2026 09:36:34 +0000",
+        "deadline": null
+      },
+      {
+        "id": "8c9c04d30cd9c3169d52",
+        "title": "Inspector General at Ministry of the Public Service",
+        "url": "https://selibeng.com/inspector-general-at-ministry-of-the-public-service/",
+        "source": "Selibeng",
+        "published": "Tue, 08 Dec 2026 08:08:11 +0000",
+        "deadline": null
+      },
+      {
+        "id": "7aeff4294a0372d8183e",
+        "title": "Director General at Lesotho National Broadcasting Service (LNBS)",
+        "url": "https://selibeng.com/director-general-at-lesotho-national-broadcasting-service-lnbs/",
+        "source": "Selibeng",
+        "published": "Tue, 08 Dec 2026 08:07:57 +0000",
+        "deadline": null
+      },
+      {
+        "id": "f3bc9b7c9cba227acc46",
+        "title": "Reporter at Ultimate Radio",
+        "url": "https://selibeng.com/reporter-at-ultimate-radio/",
+        "source": "Selibeng",
+        "published": "Tue, 08 Dec 2026 08:07:37 +0000",
+        "deadline": null
+      },
+      {
+        "id": "1d67e36ef1f794976a3e",
+        "title": "Health and Safety Officer at Botho University",
+        "url": "https://selibeng.com/health-and-safety-officer-at-botho-university/",
+        "source": "Selibeng",
+        "published": "Mon, 07 Dec 2026 19:19:13 +0000",
+        "deadline": null
+      },
+      {
+        "id": "56c115525a366e4665f1",
+        "title": "Officer – Library, Teaching, Excellence and Research at Botho University",
+        "url": "https://selibeng.com/officer-library-teaching-excellence-and-research-at-botho-university/",
+        "source": "Selibeng",
+        "published": "Mon, 07 Dec 2026 19:18:18 +0000",
+        "deadline": null
+      },
+      {
+        "id": "e9bc66b57570a467ab8b",
+        "title": "Outside Sales Representative – Lesotho",
+        "url": "https://selibeng.com/outside-sales-representative-lesotho/",
+        "source": "Selibeng",
+        "published": "Mon, 07 Dec 2026 19:15:21 +0000",
+        "deadline": null
+      },
+      {
+        "id": "dbecb5710060520b4128",
+        "title": "Production Manager – Lesotho",
+        "url": "https://selibeng.com/production-manager-lesotho-2/",
+        "source": "Selibeng",
+        "published": "Mon, 07 Dec 2026 19:15:14 +0000",
+        "deadline": null
+      },
       {
         "id": "2c09d082dd264ea1d076",
         "title": "Insurance Agents at Khetsi Insurance Brokers",
@@ -621,122 +733,10 @@
         "source": "Selibeng",
         "published": "Sat, 05 Dec 2026 08:04:23 +0000",
         "deadline": null
-      },
-      {
-        "id": "25f82543d6f1f2838750",
-        "title": "District Agricultural Officer at Ministry of Agriculture, Food Security and Nutrition",
-        "url": "https://selibeng.com/district-agricultural-officer-at-ministry-of-agriculture-food-security-and-nutrition/",
-        "source": "Selibeng",
-        "published": "Sat, 05 Dec 2026 08:03:18 +0000",
-        "deadline": null
-      },
-      {
-        "id": "525662005ae7808519ba",
-        "title": "Area Technical Officer (Crops) at Ministry of Agriculture, Food Security and Nutrition",
-        "url": "https://selibeng.com/area-technical-officer-crops-at-ministry-of-agriculture-food-security-and-nutrition/",
-        "source": "Selibeng",
-        "published": "Sat, 05 Dec 2026 08:01:54 +0000",
-        "deadline": null
-      },
-      {
-        "id": "dc4ce3f907cc65df4c93",
-        "title": "District Veterinary Officer at Ministry of Agriculture, Food Security and Nutrition",
-        "url": "https://selibeng.com/district-veterinary-officer-at-ministry-of-agriculture-food-security-and-nutrition/",
-        "source": "Selibeng",
-        "published": "Sat, 05 Dec 2026 08:00:23 +0000",
-        "deadline": null
-      },
-      {
-        "id": "f46e6724077bbddfa348",
-        "title": "Marketing Assistant at Ministry of Agriculture, Food Security and Nutrition",
-        "url": "https://selibeng.com/marketing-assistant-at-ministry-of-agriculture-food-security-and-nutrition/",
-        "source": "Selibeng",
-        "published": "Sat, 05 Dec 2026 07:57:48 +0000",
-        "deadline": null
-      },
-      {
-        "id": "d58f20de0b0d7ac3bc94",
-        "title": "Senior Librarian at Ministry of Agriculture, Food Security and Nutrition",
-        "url": "https://selibeng.com/senior-librarian-at-ministry-of-agriculture-food-security-and-nutrition/",
-        "source": "Selibeng",
-        "published": "Sat, 05 Dec 2026 07:56:39 +0000",
-        "deadline": null
-      },
-      {
-        "id": "1db4a0f6de62fbc51909",
-        "title": "Area Technical Officer (Nutrition) at Ministry of Agriculture, Food Security and Nutrition",
-        "url": "https://selibeng.com/area-technical-officer-nutrition-at-ministry-of-agriculture-food-security-and-nutrition/",
-        "source": "Selibeng",
-        "published": "Sat, 05 Dec 2026 07:53:39 +0000",
-        "deadline": null
-      },
-      {
-        "id": "3e20fb5fa63f250cfb2e",
-        "title": "Counter Representative – Hlotse at Metropolitan",
-        "url": "https://selibeng.com/counter-representative-hlotse-at-metropolitan/",
-        "source": "Selibeng",
-        "published": "Fri, 04 Dec 2026 14:26:09 +0000",
-        "deadline": null
-      },
-      {
-        "id": "4329109a5e01485b29e6",
-        "title": "Sesotho Teacher at Thekiso Tutorial Center",
-        "url": "https://selibeng.com/sesotho-teacher-at-thekiso-tutorial-center/",
-        "source": "Selibeng",
-        "published": "Fri, 04 Dec 2026 14:21:57 +0000",
-        "deadline": null
-      },
-      {
-        "id": "cf7fdbe3ba17443faf81",
-        "title": "Teachers at God’s Will English Medium High School",
-        "url": "https://selibeng.com/teachers-at-gods-will-english-medium-high-school/",
-        "source": "Selibeng",
-        "published": "Fri, 04 Dec 2026 13:59:04 +0000",
-        "deadline": null
-      },
-      {
-        "id": "5d7c96760851f19e666c",
-        "title": "Pre-School Teacher at Harmony Heights Academy",
-        "url": "https://selibeng.com/pre-school-teacher-at-harmony-heights-academy/",
-        "source": "Selibeng",
-        "published": "Fri, 04 Dec 2026 13:56:01 +0000",
-        "deadline": null
-      },
-      {
-        "id": "5eb9ccc22b00ccf8bd02",
-        "title": "The Assistant Accountant – Currency Processing x2 at Central Bank of Lesotho",
-        "url": "https://selibeng.com/the-assistant-accountant-currency-processing-x2-at-central-bank-of-lesotho/",
-        "source": "Selibeng",
-        "published": "Fri, 04 Dec 2026 11:37:14 +0000",
-        "deadline": null
-      },
-      {
-        "id": "05e3030ae079c0e589d7",
-        "title": "Treasury Manager at LEC",
-        "url": "https://selibeng.com/treasury-manager-at-lec/",
-        "source": "Selibeng",
-        "published": "Fri, 04 Dec 2026 11:34:23 +0000",
-        "deadline": null
-      },
-      {
-        "id": "bb40e3c062d070e72d2e",
-        "title": "Cultivation Assistants at Botanical Oils",
-        "url": "https://selibeng.com/cultivation-assistants-botanical/",
-        "source": "Selibeng",
-        "published": "Fri, 04 Dec 2026 08:39:52 +0000",
-        "deadline": null
-      },
-      {
-        "id": "b75e98678cd221e615d1",
-        "title": "WASH Manager at World Vision",
-        "url": "https://selibeng.com/wash-manager-at-world-vision/",
-        "source": "Selibeng",
-        "published": "Fri, 04 Dec 2026 08:17:45 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-07T17:26:26.972639+00:00",
-    "updatedAt": "2026-12-07T17:26:26.972639+00:00",
+    "lastAttempt": "2026-12-08T17:01:38.474083+00:00",
+    "updatedAt": "2026-12-08T17:01:38.474083+00:00",
     "status": "ok"
   }
 }
