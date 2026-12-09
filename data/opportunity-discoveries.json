@@ -2,12 +2,20 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-08T17:01:38.474083+00:00",
+    "lastAttempt": "2026-12-09T19:17:53.864604+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
     "status": "ok",
     "items": [
+      {
+        "id": "202cba6a715c4d3e7cdc",
+        "title": "Consulting Firm to Prepare the NEPAD-IPPF 2027–2031 Strategic Business Plan",
+        "url": "https://selibeng.com/consulting-firm-to-prepare-the-nepad-ippf-2027-2031-strategic-business-plan/",
+        "source": "Selibeng",
+        "published": "Wed, 09 Dec 2026 18:17:51 +0000",
+        "deadline": null
+      },
       {
         "id": "f6c94cf276f2f06bbaea",
         "title": "Invitation For Bids: Provision of Catering Services",
@@ -359,21 +367,85 @@
         "source": "Selibeng",
         "published": "Mon, 02 Nov 2026 10:08:34 +0000",
         "deadline": null
-      },
-      {
-        "id": "80a45e5afefc5b23ea6a",
-        "title": "Expression of Interest (EOI) – Qualified Service Providers",
-        "url": "https://selibeng.com/expression-of-interest-eoi-qualified-service-providers/",
-        "source": "Selibeng",
-        "published": "Sat, 31 Oct 2026 07:54:00 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-09T06:29:32.274959+00:00",
-    "updatedAt": "2026-12-09T06:29:32.274959+00:00"
+    "lastAttempt": "2026-12-09T19:17:53.864604+00:00",
+    "updatedAt": "2026-12-09T19:17:53.864604+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "66499208843adfd89035",
+        "title": "Statistician (Temporary) x17 at The Judiciary",
+        "url": "https://selibeng.com/statistician-temporary-x17-at-the-judiciary/",
+        "source": "Selibeng",
+        "published": "Wed, 09 Dec 2026 19:13:22 +0000",
+        "deadline": null
+      },
+      {
+        "id": "9a0e83f85a746c0a8b4c",
+        "title": "Registrars Clerk (Temporary) x28 at The Judiciary",
+        "url": "https://selibeng.com/registrars-clerk-temporary-x28-at-the-judiciary/",
+        "source": "Selibeng",
+        "published": "Wed, 09 Dec 2026 19:12:43 +0000",
+        "deadline": null
+      },
+      {
+        "id": "cb3899cb5a865d3f9f73",
+        "title": "Finance and Administration Manager at Youth Home Lesotho (YHL)",
+        "url": "https://selibeng.com/finance-and-administration-manager-at-youth-home-lesotho-yhl-2/",
+        "source": "Selibeng",
+        "published": "Wed, 09 Dec 2026 14:16:51 +0000",
+        "deadline": null
+      },
+      {
+        "id": "089854fbbcac8e30a7fc",
+        "title": "Salespeople at Smart Choice",
+        "url": "https://selibeng.com/salespeople-at-smart-choice/",
+        "source": "Selibeng",
+        "published": "Wed, 09 Dec 2026 07:10:23 +0000",
+        "deadline": null
+      },
+      {
+        "id": "deff063cb49a454ddadb",
+        "title": "Cashier at Mabodiba Herbal & Cosmetics",
+        "url": "https://selibeng.com/cashier-at-mabodiba-herbal-cosmetics/",
+        "source": "Selibeng",
+        "published": "Tue, 08 Dec 2026 18:38:09 +0000",
+        "deadline": null
+      },
+      {
+        "id": "8fc9d8343d318624d466",
+        "title": "Sales Assistant at Eden Foods",
+        "url": "https://selibeng.com/sales-assistant-at-eden-foods/",
+        "source": "Selibeng",
+        "published": "Tue, 08 Dec 2026 18:28:04 +0000",
+        "deadline": null
+      },
+      {
+        "id": "e361aa1ef8593138c286",
+        "title": "Chef at Midnight Sun",
+        "url": "https://selibeng.com/chef-at-midnight-sun-2/",
+        "source": "Selibeng",
+        "published": "Tue, 08 Dec 2026 17:44:52 +0000",
+        "deadline": null
+      },
+      {
+        "id": "3f64dc57e5c3ae958377",
+        "title": "Groundsman (Landscaping) at Khutsong Lodge",
+        "url": "https://selibeng.com/groundsman-landscaping-at-khutsong-lodge/",
+        "source": "Selibeng",
+        "published": "Tue, 08 Dec 2026 17:38:11 +0000",
+        "deadline": null
+      },
+      {
+        "id": "9ec08ef5fb484fa7d940",
+        "title": "Plumber at Khutsong Lodge",
+        "url": "https://selibeng.com/plumber-at-khutsong-lodge/",
+        "source": "Selibeng",
+        "published": "Tue, 08 Dec 2026 17:37:39 +0000",
+        "deadline": null
+      },
       {
         "id": "4170a2a2bb4d24c864e5",
         "title": "IT Instructor at IT-Center",
@@ -661,82 +733,10 @@
         "source": "Selibeng",
         "published": "Sat, 05 Dec 2026 14:18:21 +0000",
         "deadline": null
-      },
-      {
-        "id": "e5f88b9648374034edc5",
-        "title": "Deputy Principal Secretary at Ministry of Agriculture, Food Security and Nutrition",
-        "url": "https://selibeng.com/deputy-principal-secretary-at-ministry-of-agriculture-food-security-and-nutrition/",
-        "source": "Selibeng",
-        "published": "Sat, 05 Dec 2026 14:18:09 +0000",
-        "deadline": null
-      },
-      {
-        "id": "2605515fae462169815c",
-        "title": "Enumerator at Ministry of Agriculture, Food Security and Nutrition",
-        "url": "https://selibeng.com/enumerator-at-ministry-of-agriculture-food-security-and-nutrition/",
-        "source": "Selibeng",
-        "published": "Sat, 05 Dec 2026 14:17:48 +0000",
-        "deadline": null
-      },
-      {
-        "id": "5411f48bdfc60d22b0fc",
-        "title": "Area Technical Officer (Livestock) at Ministry of Agriculture, Food Security and Nutrition",
-        "url": "https://selibeng.com/area-technical-officer-livestock-at-ministry-of-agriculture-food-security-and-nutrition/",
-        "source": "Selibeng",
-        "published": "Sat, 05 Dec 2026 14:17:04 +0000",
-        "deadline": null
-      },
-      {
-        "id": "7d66ad28116a090e0f37",
-        "title": "Area Technical Officer (Mechanization) at Ministry of Agriculture, Food Security and Nutrition",
-        "url": "https://selibeng.com/area-technical-officer-mechanization-at-ministry-of-agriculture-food-security-and-nutrition/",
-        "source": "Selibeng",
-        "published": "Sat, 05 Dec 2026 10:38:54 +0000",
-        "deadline": null
-      },
-      {
-        "id": "18b1257578731a0df4b8",
-        "title": "Clerical Assistant at Ministry of Agriculture, Food Security and Nutrition",
-        "url": "https://selibeng.com/clerical-assistant-at-ministry-of-agriculture-food-security-and-nutrition/",
-        "source": "Selibeng",
-        "published": "Sat, 05 Dec 2026 10:13:22 +0000",
-        "deadline": null
-      },
-      {
-        "id": "2a4a30ab7201b15b137f",
-        "title": "Data Terminal Operator at Ministry of Agriculture, Food Security and Nutrition",
-        "url": "https://selibeng.com/data-terminal-operator-at-ministry-of-agriculture-food-security-and-nutrition/",
-        "source": "Selibeng",
-        "published": "Sat, 05 Dec 2026 10:13:04 +0000",
-        "deadline": null
-      },
-      {
-        "id": "dcae39f066cce25f414c",
-        "title": "Agricultural Assistant x2 at Ministry of Agriculture, Food Security and Nutrition",
-        "url": "https://selibeng.com/agricultural-assistant-x2-at-ministry-of-agriculture-food-security-and-nutrition/",
-        "source": "Selibeng",
-        "published": "Sat, 05 Dec 2026 10:12:45 +0000",
-        "deadline": null
-      },
-      {
-        "id": "42e1af1afbb520b4bd82",
-        "title": "District Field Recorder at Ministry of Agriculture, Food Security and Nutrition",
-        "url": "https://selibeng.com/district-field-recorder-at-ministry-of-agriculture-food-security-and-nutrition/",
-        "source": "Selibeng",
-        "published": "Sat, 05 Dec 2026 08:13:13 +0000",
-        "deadline": null
-      },
-      {
-        "id": "2f6da74aeb57c45b4eb4",
-        "title": "Senior Marketing Officer x2 at Ministry of Agriculture, Food Security and Nutrition",
-        "url": "https://selibeng.com/senior-marketing-officer-x2-at-ministry-of-agriculture-food-security-and-nutrition/",
-        "source": "Selibeng",
-        "published": "Sat, 05 Dec 2026 08:04:23 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-08T17:01:38.474083+00:00",
-    "updatedAt": "2026-12-08T17:01:38.474083+00:00",
+    "lastAttempt": "2026-12-09T19:17:53.864604+00:00",
+    "updatedAt": "2026-12-09T19:17:53.864604+00:00",
     "status": "ok"
   }
 }
