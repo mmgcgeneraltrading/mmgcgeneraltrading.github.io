@@ -2,7 +2,7 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-09T19:17:53.864604+00:00",
+    "lastAttempt": "2026-12-10T21:13:03.326225+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
@@ -369,11 +369,75 @@
         "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-10T10:11:44.424082+00:00",
-    "updatedAt": "2026-12-10T10:11:44.424082+00:00"
+    "lastAttempt": "2026-12-10T21:13:03.326225+00:00",
+    "updatedAt": "2026-12-10T21:13:03.326225+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "87fa3c86cb7beb67d8a3",
+        "title": "Team Leader – North at TransAfrica Life Lesotho",
+        "url": "https://selibeng.com/team-leader-north-at-transafrica-life-lesotho/",
+        "source": "Selibeng",
+        "published": "Thu, 10 Dec 2026 19:16:02 +0000",
+        "deadline": null
+      },
+      {
+        "id": "7a7b2a236c00c55175ac",
+        "title": "Teachers at Maseru International Junior School",
+        "url": "https://selibeng.com/teachers-at-maseru-international-junior-school-2/",
+        "source": "Selibeng",
+        "published": "Thu, 10 Dec 2026 19:15:07 +0000",
+        "deadline": null
+      },
+      {
+        "id": "f4ff3137637d42f87bd1",
+        "title": "Management Accounting Supervisor at Lesotho Flour Mills",
+        "url": "https://selibeng.com/management-accounting-supervisor-at-lesotho-flour-mills/",
+        "source": "Selibeng",
+        "published": "Thu, 10 Dec 2026 13:13:03 +0000",
+        "deadline": null
+      },
+      {
+        "id": "1a532983aa1b954218fa",
+        "title": "Security Guards at Sky Mark Protections and Solutions Security",
+        "url": "https://selibeng.com/security-guards-at-sky-mark-protections-and-solutions-security/",
+        "source": "Selibeng",
+        "published": "Thu, 10 Dec 2026 12:57:19 +0000",
+        "deadline": null
+      },
+      {
+        "id": "13196e5a2bcbe44397d2",
+        "title": "Site Laboratory Manager – Lesotho",
+        "url": "https://selibeng.com/site-laboratory-manager-lesotho-2/",
+        "source": "Selibeng",
+        "published": "Thu, 10 Dec 2026 12:00:19 +0000",
+        "deadline": null
+      },
+      {
+        "id": "fb3c0953eb1862fdca39",
+        "title": "School Teacher at UEMS-High School",
+        "url": "https://selibeng.com/school-teacher-at-uems-high-school/",
+        "source": "Selibeng",
+        "published": "Thu, 10 Dec 2026 09:20:09 +0000",
+        "deadline": null
+      },
+      {
+        "id": "e11682b9ab6d9b6de222",
+        "title": "Contract Engineer at Lima-Thaha JV",
+        "url": "https://selibeng.com/contract-engineer-at-lima-thaha-jv/",
+        "source": "Selibeng",
+        "published": "Thu, 10 Dec 2026 07:04:06 +0000",
+        "deadline": null
+      },
+      {
+        "id": "1f1216926a8eeba56d94",
+        "title": "Sewing Operators at Urban Ink Apparel & Design",
+        "url": "https://selibeng.com/sewing-operators-at-urban-ink-apparel-design/",
+        "source": "Selibeng",
+        "published": "Thu, 10 Dec 2026 07:03:15 +0000",
+        "deadline": null
+      },
       {
         "id": "66499208843adfd89035",
         "title": "Statistician (Temporary) x17 at The Judiciary",
@@ -669,74 +733,10 @@
         "source": "Selibeng",
         "published": "Sun, 06 Dec 2026 11:53:00 +0000",
         "deadline": null
-      },
-      {
-        "id": "26ab6943951f2484efda",
-        "title": "Call For Applications: Expert Dialogue Facilitators",
-        "url": "https://selibeng.com/call-for-applications-expert-dialogue-facilitators/",
-        "source": "Selibeng",
-        "published": "Sun, 06 Dec 2026 09:02:00 +0000",
-        "deadline": null
-      },
-      {
-        "id": "5bd611ef91f1e35b2a79",
-        "title": "Classroom Teacher – Biology and Chemistry at St. Paul’s High School",
-        "url": "https://selibeng.com/classroom-teacher-biology-and-chemistry-at-st-pauls-high-school/",
-        "source": "Selibeng",
-        "published": "Sun, 06 Dec 2026 08:36:00 +0000",
-        "deadline": null
-      },
-      {
-        "id": "2b66522ff11385d8ec05",
-        "title": "Beauty Therapist at Bountiful Health & Beauty Spa",
-        "url": "https://selibeng.com/beauty-therapist-at-bountiful-health-beauty-spa/",
-        "source": "Selibeng",
-        "published": "Sun, 06 Dec 2026 07:42:00 +0000",
-        "deadline": null
-      },
-      {
-        "id": "899a566328ae47d65586",
-        "title": "Massage Therapists x3 at Bountiful Health & Beauty Spa",
-        "url": "https://selibeng.com/massage-therapists-x3-at-bountiful-health-beauty-spa/",
-        "source": "Selibeng",
-        "published": "Sun, 06 Dec 2026 06:42:00 +0000",
-        "deadline": null
-      },
-      {
-        "id": "d4a1a8fa8d7dcb538a70",
-        "title": "Teaching Positions at Mount-Hero Private Academy",
-        "url": "https://selibeng.com/teaching-positions-at-mount-hero-private-academy/",
-        "source": "Selibeng",
-        "published": "Sat, 05 Dec 2026 18:57:23 +0000",
-        "deadline": null
-      },
-      {
-        "id": "4cc21ceb321b4448909d",
-        "title": "Assistant Lodge Manager at Ramabanta Trading Post",
-        "url": "https://selibeng.com/assistant-lodge-manager-at-ramabanta-trading-post/",
-        "source": "Selibeng",
-        "published": "Sat, 05 Dec 2026 14:49:55 +0000",
-        "deadline": null
-      },
-      {
-        "id": "835aecfb8df316a77fa4",
-        "title": "Primary School Teacher at Harmony Heights Academy",
-        "url": "https://selibeng.com/primary-school-teacher-at-harmony-heights-academy/",
-        "source": "Selibeng",
-        "published": "Sat, 05 Dec 2026 14:40:13 +0000",
-        "deadline": null
-      },
-      {
-        "id": "305b7f1466200ad583e2",
-        "title": "Chief Extension Officer at Ministry of Agriculture, Food Security and Nutrition",
-        "url": "https://selibeng.com/chief-extension-officer-at-ministry-of-agriculture-food-security-and-nutrition/",
-        "source": "Selibeng",
-        "published": "Sat, 05 Dec 2026 14:18:21 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-09T19:17:53.864604+00:00",
-    "updatedAt": "2026-12-09T19:17:53.864604+00:00",
+    "lastAttempt": "2026-12-10T21:13:03.326225+00:00",
+    "updatedAt": "2026-12-10T21:13:03.326225+00:00",
     "status": "ok"
   }
 }
