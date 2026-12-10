@@ -9,6 +9,38 @@
     "status": "ok",
     "items": [
       {
+        "id": "acef62af5aecb062dc3b",
+        "title": "EOI: Building and Hardware Materials, Catering, Accomodation and Vehicle Hire Services",
+        "url": "https://selibeng.com/eoi-building-and-hardware-materials-catering-accomodation-and-vehicle-hire-services/",
+        "source": "Selibeng",
+        "published": "Thu, 10 Dec 2026 08:33:24 +0000",
+        "deadline": null
+      },
+      {
+        "id": "0d7a5e4c0a3b19128be3",
+        "title": "RFQ: T’sosane Dumpsite Fumigation and Rat Baiting",
+        "url": "https://selibeng.com/rfq-tsosane-dumpsite-fumigation-and-rat-baiting/",
+        "source": "Selibeng",
+        "published": "Thu, 10 Dec 2026 07:11:26 +0000",
+        "deadline": null
+      },
+      {
+        "id": "a60a229235e98fb3a055",
+        "title": "RFQ: Supply and Installation of Sign-Boards – 2026/27",
+        "url": "https://selibeng.com/rfq-supply-and-installation-of-sign-boards-2026-27/",
+        "source": "Selibeng",
+        "published": "Wed, 09 Dec 2026 19:28:47 +0000",
+        "deadline": null
+      },
+      {
+        "id": "5da3139dee931ce0c509",
+        "title": "RFQ: Provision of Brush-Cutting Services along Roadsides within the City of Maseru and Maseru City Council Parks",
+        "url": "https://selibeng.com/rfq-provision-of-brush-cutting-services-along-roadsides-within-the-city-of-maseru-and-maseru-city-council-parks/",
+        "source": "Selibeng",
+        "published": "Wed, 09 Dec 2026 19:22:44 +0000",
+        "deadline": null
+      },
+      {
         "id": "202cba6a715c4d3e7cdc",
         "title": "Consulting Firm to Prepare the NEPAD-IPPF 2027–2031 Strategic Business Plan",
         "url": "https://selibeng.com/consulting-firm-to-prepare-the-nepad-ippf-2027-2031-strategic-business-plan/",
@@ -335,42 +367,10 @@
         "source": "Selibeng",
         "published": "Tue, 03 Nov 2026 07:02:55 +0000",
         "deadline": null
-      },
-      {
-        "id": "48a64a2d852e53d3f667",
-        "title": "Tender: Provision of Pest Control Services",
-        "url": "https://selibeng.com/tender-provision-of-pest-control-services-2/",
-        "source": "Selibeng",
-        "published": "Mon, 02 Nov 2026 15:05:06 +0000",
-        "deadline": null
-      },
-      {
-        "id": "1b763a28687115c2c5f2",
-        "title": "RFQ: Technical Editor & Graphic Designer",
-        "url": "https://selibeng.com/rfq-technical-editor-graphic-designer/",
-        "source": "Selibeng",
-        "published": "Mon, 02 Nov 2026 14:29:08 +0000",
-        "deadline": null
-      },
-      {
-        "id": "7e7eb71d7794409e2fb9",
-        "title": "Invitation for Bids: Minor Works at Mohale’s Hoek High-Volume Health Facilities",
-        "url": "https://selibeng.com/invitation-for-bids-minor-works-at-mohales-hoek-high-volume-health-facilities/",
-        "source": "Selibeng",
-        "published": "Mon, 02 Nov 2026 10:14:15 +0000",
-        "deadline": null
-      },
-      {
-        "id": "76aa227a155db476ffb5",
-        "title": "Invitation to Bidders: Procurement and Rehabilitation of Seven Footbridges",
-        "url": "https://selibeng.com/invitation-to-bidders-procurement-and-rehabilitation-of-seven-footbridges/",
-        "source": "Selibeng",
-        "published": "Mon, 02 Nov 2026 10:08:34 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-09T19:17:53.864604+00:00",
-    "updatedAt": "2026-12-09T19:17:53.864604+00:00"
+    "lastAttempt": "2026-12-10T10:11:44.424082+00:00",
+    "updatedAt": "2026-12-10T10:11:44.424082+00:00"
   },
   "local_jobs": {
     "items": [
