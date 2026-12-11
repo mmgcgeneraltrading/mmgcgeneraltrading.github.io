@@ -9,6 +9,14 @@
     "status": "ok",
     "items": [
       {
+        "id": "4643740cbb772280bf23",
+        "title": "Call For Registrations: Sebabatso/STEAM Conference 2026 Exhibitions",
+        "url": "https://selibeng.com/call-registrations-sebabatso-steam-conference-2026-exhibitions/",
+        "source": "Selibeng",
+        "published": "Fri, 11 Dec 2026 06:37:44 +0000",
+        "deadline": null
+      },
+      {
         "id": "acef62af5aecb062dc3b",
         "title": "EOI: Building and Hardware Materials, Catering, Accomodation and Vehicle Hire Services",
         "url": "https://selibeng.com/eoi-building-and-hardware-materials-catering-accomodation-and-vehicle-hire-services/",
@@ -359,18 +367,10 @@
         "source": "Selibeng",
         "published": "Tue, 03 Nov 2026 09:47:16 +0000",
         "deadline": null
-      },
-      {
-        "id": "3a56dbf2055e66ab87c5",
-        "title": "Provision of External Audit Services to CCARDESA Secretariat",
-        "url": "https://selibeng.com/provision-of-external-audit-services-to-ccardesa-secretariat/",
-        "source": "Selibeng",
-        "published": "Tue, 03 Nov 2026 07:02:55 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-10T21:13:03.326225+00:00",
-    "updatedAt": "2026-12-10T21:13:03.326225+00:00"
+    "lastAttempt": "2026-12-11T11:25:23.676463+00:00",
+    "updatedAt": "2026-12-11T11:25:23.676463+00:00"
   },
   "local_jobs": {
     "items": [
