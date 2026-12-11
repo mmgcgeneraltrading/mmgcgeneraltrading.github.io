@@ -2,7 +2,7 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-10T21:13:03.326225+00:00",
+    "lastAttempt": "2026-12-11T22:16:59.534678+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
@@ -369,11 +369,155 @@
         "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-11T11:25:23.676463+00:00",
-    "updatedAt": "2026-12-11T11:25:23.676463+00:00"
+    "lastAttempt": "2026-12-11T22:16:59.534678+00:00",
+    "updatedAt": "2026-12-11T22:16:59.534678+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "387fd8c084cfba0286cd",
+        "title": "Graduate Trainee – Legal & Governance at Standard Lesotho Bank",
+        "url": "https://selibeng.com/graduate-trainee-legal-governance-at-standard-lesotho-bank/",
+        "source": "Selibeng",
+        "published": "Fri, 11 Dec 2026 18:49:48 +0000",
+        "deadline": null
+      },
+      {
+        "id": "e9b2baf734ace5d9ed17",
+        "title": "Graduate Trainee – Internal Audit at Standard Lesotho Bank",
+        "url": "https://selibeng.com/graduate-trainee-internal-audit-at-standard-lesotho-bank/",
+        "source": "Selibeng",
+        "published": "Fri, 11 Dec 2026 18:48:11 +0000",
+        "deadline": null
+      },
+      {
+        "id": "8bc24e08a4e402c642b8",
+        "title": "Graduate Trainee – Agricultural Economics/Finance at Standard Lesotho Bank",
+        "url": "https://selibeng.com/graduate-trainee-agricultural-economics-finance-at-standard-lesotho-bank/",
+        "source": "Selibeng",
+        "published": "Fri, 11 Dec 2026 18:46:14 +0000",
+        "deadline": null
+      },
+      {
+        "id": "9914c11ddb6dc690d467",
+        "title": "Graduate Trainee – Payments Data Analytics at Standard Lesotho Bank",
+        "url": "https://selibeng.com/graduate-trainee-payments-data-analytics-at-standard-lesotho-bank/",
+        "source": "Selibeng",
+        "published": "Fri, 11 Dec 2026 18:44:51 +0000",
+        "deadline": null
+      },
+      {
+        "id": "81849c569addae9bf5e0",
+        "title": "Graduate Trainee | Economics: Africa China Banking at Standard Lesotho Bank",
+        "url": "https://selibeng.com/graduate-trainee-economics-africa-china-banking-at-standard-lesotho-bank/",
+        "source": "Selibeng",
+        "published": "Fri, 11 Dec 2026 18:43:40 +0000",
+        "deadline": null
+      },
+      {
+        "id": "d2216368dcc9d3632d11",
+        "title": "Graduate Trainee – Digital Platforms Analyst at Standard Lesotho Bank",
+        "url": "https://selibeng.com/graduate-trainee-digital-platforms-analyst-at-standard-lesotho-bank/",
+        "source": "Selibeng",
+        "published": "Fri, 11 Dec 2026 18:41:54 +0000",
+        "deadline": null
+      },
+      {
+        "id": "a5329db499c9d36e4cd3",
+        "title": "Cooks at Pitsi Takeaway",
+        "url": "https://selibeng.com/cooks-at-pitsi-takeaway/",
+        "source": "Selibeng",
+        "published": "Fri, 11 Dec 2026 14:05:06 +0000",
+        "deadline": null
+      },
+      {
+        "id": "9706666ef797559aee1b",
+        "title": "Chief Financial Officer at Thusong Financial Services",
+        "url": "https://selibeng.com/chief-financial-officer-at-thusong-financial-services/",
+        "source": "Selibeng",
+        "published": "Fri, 11 Dec 2026 13:12:00 +0000",
+        "deadline": null
+      },
+      {
+        "id": "112fc08a05469af71a2b",
+        "title": "Community & Linkage-to-Care Nurse at Partners In Health",
+        "url": "https://selibeng.com/community-linkage-to-care-nurse-at-partners-in-health/",
+        "source": "Selibeng",
+        "published": "Fri, 11 Dec 2026 12:41:00 +0000",
+        "deadline": null
+      },
+      {
+        "id": "92b8ffd92b9ae9f46b6c",
+        "title": "IT Officer x2 at Partners In Health",
+        "url": "https://selibeng.com/it-officer-x2-at-partners-in-health/",
+        "source": "Selibeng",
+        "published": "Fri, 11 Dec 2026 10:37:51 +0000",
+        "deadline": null
+      },
+      {
+        "id": "df3aaef9900e267977f5",
+        "title": "Administrative Officer at Partners In Health",
+        "url": "https://selibeng.com/administrative-officer-at-partners-in-health/",
+        "source": "Selibeng",
+        "published": "Fri, 11 Dec 2026 10:37:42 +0000",
+        "deadline": null
+      },
+      {
+        "id": "f2a6fbf154b4de448140",
+        "title": "Medical Officer at Partners In Health",
+        "url": "https://selibeng.com/medical-officer-at-partners-in-health-2/",
+        "source": "Selibeng",
+        "published": "Fri, 11 Dec 2026 09:38:09 +0000",
+        "deadline": null
+      },
+      {
+        "id": "459071d502fb6cf3a187",
+        "title": "IT Technician at Partners In Health",
+        "url": "https://selibeng.com/it-technician-at-partners-in-health/",
+        "source": "Selibeng",
+        "published": "Fri, 11 Dec 2026 09:37:13 +0000",
+        "deadline": null
+      },
+      {
+        "id": "7185b5086676b6907393",
+        "title": "Monitoring and Evaluation (M&E) Coordinator at Partners In Health",
+        "url": "https://selibeng.com/monitoring-and-evaluation-me-coordinator-at-partners-in-health/",
+        "source": "Selibeng",
+        "published": "Fri, 11 Dec 2026 09:37:03 +0000",
+        "deadline": null
+      },
+      {
+        "id": "55e105bc706ba06dda7f",
+        "title": "Social Worker at Partners In Health",
+        "url": "https://selibeng.com/social-worker-at-partners-in-health/",
+        "source": "Selibeng",
+        "published": "Fri, 11 Dec 2026 07:56:28 +0000",
+        "deadline": null
+      },
+      {
+        "id": "e0c9cc60e1ca57ae3447",
+        "title": "Safeguarding Specialist at Partners In Health",
+        "url": "https://selibeng.com/safeguarding-specialist-at-partners-in-health/",
+        "source": "Selibeng",
+        "published": "Fri, 11 Dec 2026 07:55:51 +0000",
+        "deadline": null
+      },
+      {
+        "id": "284dfa83611806c99032",
+        "title": "People and Culture Officer at Letshego Lesotho",
+        "url": "https://selibeng.com/people-and-culture-officer-at-letshego-lesotho-2/",
+        "source": "Selibeng",
+        "published": "Fri, 11 Dec 2026 05:50:38 +0000",
+        "deadline": null
+      },
+      {
+        "id": "b526c96f898a1c7d06be",
+        "title": "Janitorial Positions at Osmus Cleaning and Supplies",
+        "url": "https://selibeng.com/janitorial-positions-at-osmus-cleaning-and-supplies/",
+        "source": "Selibeng",
+        "published": "Fri, 11 Dec 2026 05:49:36 +0000",
+        "deadline": null
+      },
       {
         "id": "87fa3c86cb7beb67d8a3",
         "title": "Team Leader – North at TransAfrica Life Lesotho",
@@ -589,154 +733,10 @@
         "source": "Selibeng",
         "published": "Tue, 08 Dec 2026 08:07:37 +0000",
         "deadline": null
-      },
-      {
-        "id": "1d67e36ef1f794976a3e",
-        "title": "Health and Safety Officer at Botho University",
-        "url": "https://selibeng.com/health-and-safety-officer-at-botho-university/",
-        "source": "Selibeng",
-        "published": "Mon, 07 Dec 2026 19:19:13 +0000",
-        "deadline": null
-      },
-      {
-        "id": "56c115525a366e4665f1",
-        "title": "Officer – Library, Teaching, Excellence and Research at Botho University",
-        "url": "https://selibeng.com/officer-library-teaching-excellence-and-research-at-botho-university/",
-        "source": "Selibeng",
-        "published": "Mon, 07 Dec 2026 19:18:18 +0000",
-        "deadline": null
-      },
-      {
-        "id": "e9bc66b57570a467ab8b",
-        "title": "Outside Sales Representative – Lesotho",
-        "url": "https://selibeng.com/outside-sales-representative-lesotho/",
-        "source": "Selibeng",
-        "published": "Mon, 07 Dec 2026 19:15:21 +0000",
-        "deadline": null
-      },
-      {
-        "id": "dbecb5710060520b4128",
-        "title": "Production Manager – Lesotho",
-        "url": "https://selibeng.com/production-manager-lesotho-2/",
-        "source": "Selibeng",
-        "published": "Mon, 07 Dec 2026 19:15:14 +0000",
-        "deadline": null
-      },
-      {
-        "id": "2c09d082dd264ea1d076",
-        "title": "Insurance Agents at Khetsi Insurance Brokers",
-        "url": "https://selibeng.com/insurance-agents/",
-        "source": "Selibeng",
-        "published": "Mon, 07 Dec 2026 17:08:23 +0000",
-        "deadline": null
-      },
-      {
-        "id": "a032c6e57a50147db60e",
-        "title": "Key Populations Nurse (Berea) at Care for Basotho",
-        "url": "https://selibeng.com/kp-nurse-berea-cba/",
-        "source": "Selibeng",
-        "published": "Mon, 07 Dec 2026 13:58:09 +0000",
-        "deadline": null
-      },
-      {
-        "id": "c5f7cba0b06bc65a59cf",
-        "title": "Head Chef at Moathameleng Resort",
-        "url": "https://selibeng.com/head-chef-at-moathameleng-resort-2/",
-        "source": "Selibeng",
-        "published": "Mon, 07 Dec 2026 12:37:54 +0000",
-        "deadline": null
-      },
-      {
-        "id": "8d5e6c55f3a74beb0f8b",
-        "title": "Barber at House of Mbongo Barber Shop",
-        "url": "https://selibeng.com/barber-at-house-of-mbongo-barber-shop/",
-        "source": "Selibeng",
-        "published": "Mon, 07 Dec 2026 10:25:04 +0000",
-        "deadline": null
-      },
-      {
-        "id": "ea47c5dce9df5924ac78",
-        "title": "ICT Teacher (Internship) at Hleoheng High School",
-        "url": "https://selibeng.com/ict-teacher-internship-at-hleoheng-high-school/",
-        "source": "Selibeng",
-        "published": "Mon, 07 Dec 2026 10:12:48 +0000",
-        "deadline": null
-      },
-      {
-        "id": "2a2bd1ab528f83f239db",
-        "title": "Registered Nurse Midwife x2 at Maluti Adventist Hospital",
-        "url": "https://selibeng.com/registered-nurse-midwife-x2-at-maluti-adventist-hospital/",
-        "source": "Selibeng",
-        "published": "Mon, 07 Dec 2026 09:48:16 +0000",
-        "deadline": null
-      },
-      {
-        "id": "788cc846e818638564c9",
-        "title": "Nursing Assistants x2 at Maluti Adventist Hospital",
-        "url": "https://selibeng.com/nursing-assistants-x2-at-maluti-adventist-hospital/",
-        "source": "Selibeng",
-        "published": "Mon, 07 Dec 2026 09:48:08 +0000",
-        "deadline": null
-      },
-      {
-        "id": "a579de236942431bce86",
-        "title": "Assistant Accountant at CHAL",
-        "url": "https://selibeng.com/assistant-accountant-at-chal/",
-        "source": "Selibeng",
-        "published": "Mon, 07 Dec 2026 08:53:50 +0000",
-        "deadline": null
-      },
-      {
-        "id": "1e71476fe1c74412d784",
-        "title": "General Manager at Lenka Hardware, Medical and Industrial Suppliers",
-        "url": "https://selibeng.com/general-manager-at-lenka-hardware-medical-and-industrial-suppliers/",
-        "source": "Selibeng",
-        "published": "Mon, 07 Dec 2026 08:49:04 +0000",
-        "deadline": null
-      },
-      {
-        "id": "bcb4869a8ef19220876b",
-        "title": "Accountant at Wisdom Harbor Preparatory School",
-        "url": "https://selibeng.com/accountant-at-wisdom-harbor-preparatory-school/",
-        "source": "Selibeng",
-        "published": "Mon, 07 Dec 2026 06:51:31 +0000",
-        "deadline": null
-      },
-      {
-        "id": "b88083517e57b3e1f44a",
-        "title": "French Teacher at Wisdom Harbor Preparatory School",
-        "url": "https://selibeng.com/french-teacher-at-wisdom-harbor-preparatory-school/",
-        "source": "Selibeng",
-        "published": "Mon, 07 Dec 2026 06:51:11 +0000",
-        "deadline": null
-      },
-      {
-        "id": "3bea2a5f91680e37c780",
-        "title": "Biology and Chemistry Teacher at Foloko Rising Christian Academy",
-        "url": "https://selibeng.com/biology-and-chemistry-teacher-at-foloko-rising-christian-academy/",
-        "source": "Selibeng",
-        "published": "Mon, 07 Dec 2026 06:38:03 +0000",
-        "deadline": null
-      },
-      {
-        "id": "513300e3f9dc7048f2c5",
-        "title": "Primary School Teacher at Perfecta’s English Medium Boarding School",
-        "url": "https://selibeng.com/primary-school-teacher-at-perfectas-english-medium-boarding-school/",
-        "source": "Selibeng",
-        "published": "Sun, 06 Dec 2026 18:57:31 +0000",
-        "deadline": null
-      },
-      {
-        "id": "1a701510b8a25886b9fa",
-        "title": "Deputy Executive Director at The Southern and Eastern Africa Consortium for Monitoring Educational Quality (SEACMEQ)",
-        "url": "https://selibeng.com/deputy-executive-director-at-the-southern-and-eastern-africa-consortium-for-monitoring-educational-quality-seacmeq/",
-        "source": "Selibeng",
-        "published": "Sun, 06 Dec 2026 11:53:00 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-10T21:13:03.326225+00:00",
-    "updatedAt": "2026-12-10T21:13:03.326225+00:00",
+    "lastAttempt": "2026-12-11T22:16:59.534678+00:00",
+    "updatedAt": "2026-12-11T22:16:59.534678+00:00",
     "status": "ok"
   }
 }
