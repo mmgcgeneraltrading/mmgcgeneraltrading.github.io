@@ -2,7 +2,7 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-11T22:16:59.534678+00:00",
+    "lastAttempt": "2026-12-12T20:58:23.711290+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
@@ -369,11 +369,43 @@
         "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-12T11:43:33.824403+00:00",
-    "updatedAt": "2026-12-12T11:43:33.824403+00:00"
+    "lastAttempt": "2026-12-12T20:58:23.711290+00:00",
+    "updatedAt": "2026-12-12T20:58:23.711290+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "a394e273d28f840546e0",
+        "title": "Operations Officer at Mews Transport",
+        "url": "https://selibeng.com/operations-officer-at-mews-transport/",
+        "source": "Selibeng",
+        "published": "Sat, 12 Dec 2026 20:30:11 +0000",
+        "deadline": null
+      },
+      {
+        "id": "fb9675a834a210c4a529",
+        "title": "Procurement and Supply Chain Officer at KKM JV",
+        "url": "https://selibeng.com/procurement-and-supply-chain-officer-at-kkm-jv/",
+        "source": "Selibeng",
+        "published": "Sat, 12 Dec 2026 09:43:28 +0000",
+        "deadline": null
+      },
+      {
+        "id": "ba7e3fa7c5400cf29f62",
+        "title": "Materials and Equipment Manager at KKM JV",
+        "url": "https://selibeng.com/materials-and-equipment-manager-at-kkm-jv/",
+        "source": "Selibeng",
+        "published": "Sat, 12 Dec 2026 09:42:39 +0000",
+        "deadline": null
+      },
+      {
+        "id": "0d26b6041e90f0f5dcda",
+        "title": "Deputy Administration Manager at KKM JV",
+        "url": "https://selibeng.com/deputy-administration-manager-at-kkm-jv/",
+        "source": "Selibeng",
+        "published": "Sat, 12 Dec 2026 09:41:55 +0000",
+        "deadline": null
+      },
       {
         "id": "387fd8c084cfba0286cd",
         "title": "Graduate Trainee – Legal & Governance at Standard Lesotho Bank",
@@ -701,42 +733,10 @@
         "source": "Selibeng",
         "published": "Tue, 08 Dec 2026 09:52:24 +0000",
         "deadline": null
-      },
-      {
-        "id": "7f1a7c94910d7d8d701e",
-        "title": "Agents – Lesotho Sports Raffle",
-        "url": "https://selibeng.com/agents-lesotho-sports-raffle/",
-        "source": "Selibeng",
-        "published": "Tue, 08 Dec 2026 09:36:34 +0000",
-        "deadline": null
-      },
-      {
-        "id": "8c9c04d30cd9c3169d52",
-        "title": "Inspector General at Ministry of the Public Service",
-        "url": "https://selibeng.com/inspector-general-at-ministry-of-the-public-service/",
-        "source": "Selibeng",
-        "published": "Tue, 08 Dec 2026 08:08:11 +0000",
-        "deadline": null
-      },
-      {
-        "id": "7aeff4294a0372d8183e",
-        "title": "Director General at Lesotho National Broadcasting Service (LNBS)",
-        "url": "https://selibeng.com/director-general-at-lesotho-national-broadcasting-service-lnbs/",
-        "source": "Selibeng",
-        "published": "Tue, 08 Dec 2026 08:07:57 +0000",
-        "deadline": null
-      },
-      {
-        "id": "f3bc9b7c9cba227acc46",
-        "title": "Reporter at Ultimate Radio",
-        "url": "https://selibeng.com/reporter-at-ultimate-radio/",
-        "source": "Selibeng",
-        "published": "Tue, 08 Dec 2026 08:07:37 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-11T22:16:59.534678+00:00",
-    "updatedAt": "2026-12-11T22:16:59.534678+00:00",
+    "lastAttempt": "2026-12-12T20:58:23.711290+00:00",
+    "updatedAt": "2026-12-12T20:58:23.711290+00:00",
     "status": "ok"
   }
 }
