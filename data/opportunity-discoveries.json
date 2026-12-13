@@ -2,12 +2,20 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-12T20:58:23.711290+00:00",
+    "lastAttempt": "2026-12-13T20:14:15.882189+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
     "status": "ok",
     "items": [
+      {
+        "id": "202fe532a5c5909f96e6",
+        "title": "Independent Short-Term Assignment – Surveillance Landscape Analysis, Lesotho",
+        "url": "https://selibeng.com/independent-short-term-assignment-surveillance-landscape-analysis-lesotho/",
+        "source": "Selibeng",
+        "published": "Sun, 13 Dec 2026 10:59:00 +0000",
+        "deadline": null
+      },
       {
         "id": "13140aba8bc6c9108409",
         "title": "Tender For Design, Supply, Installation and Maintenance of a Toll System",
@@ -359,21 +367,61 @@
         "source": "Selibeng",
         "published": "Tue, 03 Nov 2026 15:06:02 +0000",
         "deadline": null
-      },
-      {
-        "id": "62f7046befaff72bd589",
-        "title": "Tender – Supply and Delivery of one Multifunctional Printer for SOS-CV",
-        "url": "https://selibeng.com/tender-multifunctional-printer-sos/",
-        "source": "Selibeng",
-        "published": "Tue, 03 Nov 2026 12:54:50 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-13T09:28:34.148727+00:00",
-    "updatedAt": "2026-12-13T09:28:34.148727+00:00"
+    "lastAttempt": "2026-12-13T20:14:15.882189+00:00",
+    "updatedAt": "2026-12-13T20:14:15.882189+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "f3ba046b3a6f9080594c",
+        "title": "Resident Engineer at SMEC",
+        "url": "https://selibeng.com/resident-engineer-at-smec/",
+        "source": "Selibeng",
+        "published": "Sun, 13 Dec 2026 19:17:06 +0000",
+        "deadline": null
+      },
+      {
+        "id": "123829dc3ff966b1e4dd",
+        "title": "Compliance Officer – Road Construction at SMEC",
+        "url": "https://selibeng.com/compliance-officer-road-construction-at-smec/",
+        "source": "Selibeng",
+        "published": "Sun, 13 Dec 2026 19:15:31 +0000",
+        "deadline": null
+      },
+      {
+        "id": "ee81973e23510c2c7736",
+        "title": "Site Laboratory Manager at SMEC",
+        "url": "https://selibeng.com/site-laboratory-manager-at-smec/",
+        "source": "Selibeng",
+        "published": "Sun, 13 Dec 2026 19:12:57 +0000",
+        "deadline": null
+      },
+      {
+        "id": "9e1173a67792594efe37",
+        "title": "Assistant Resident Engineer at SMEC",
+        "url": "https://selibeng.com/assistant-resident-engineer-at-smec/",
+        "source": "Selibeng",
+        "published": "Sun, 13 Dec 2026 19:11:46 +0000",
+        "deadline": null
+      },
+      {
+        "id": "5645279f9afc85f68628",
+        "title": "Senior Materials Technician at SMEC",
+        "url": "https://selibeng.com/senior-materials-technician-at-smec/",
+        "source": "Selibeng",
+        "published": "Sun, 13 Dec 2026 19:10:27 +0000",
+        "deadline": null
+      },
+      {
+        "id": "202fe532a5c5909f96e6",
+        "title": "Independent Short-Term Assignment – Surveillance Landscape Analysis, Lesotho",
+        "url": "https://selibeng.com/independent-short-term-assignment-surveillance-landscape-analysis-lesotho/",
+        "source": "Selibeng",
+        "published": "Sun, 13 Dec 2026 10:59:00 +0000",
+        "deadline": null
+      },
       {
         "id": "a394e273d28f840546e0",
         "title": "Operations Officer at Mews Transport",
@@ -685,58 +733,10 @@
         "source": "Selibeng",
         "published": "Tue, 08 Dec 2026 17:37:39 +0000",
         "deadline": null
-      },
-      {
-        "id": "4170a2a2bb4d24c864e5",
-        "title": "IT Instructor at IT-Center",
-        "url": "https://selibeng.com/it-instructor-at-it-center/",
-        "source": "Selibeng",
-        "published": "Tue, 08 Dec 2026 13:16:44 +0000",
-        "deadline": null
-      },
-      {
-        "id": "cc4696e8dc87f96b41e4",
-        "title": "Driver at Lesotho Funeral Services",
-        "url": "https://selibeng.com/driver-at-lesotho-funeral-services/",
-        "source": "Selibeng",
-        "published": "Tue, 08 Dec 2026 12:53:59 +0000",
-        "deadline": null
-      },
-      {
-        "id": "d717267a994bb3b7db82",
-        "title": "Teller at Lesotho Funeral Services",
-        "url": "https://selibeng.com/teller-at-lesotho-funeral-services/",
-        "source": "Selibeng",
-        "published": "Tue, 08 Dec 2026 12:52:38 +0000",
-        "deadline": null
-      },
-      {
-        "id": "b1a8a08857fd59657786",
-        "title": "IT Officer at BCMCFL – Lesotho",
-        "url": "https://selibeng.com/it-officer-at-bcmcfl/",
-        "source": "Selibeng",
-        "published": "Tue, 08 Dec 2026 11:44:43 +0000",
-        "deadline": null
-      },
-      {
-        "id": "822d854db322723e3e5e",
-        "title": "Senior Procurement Officer at  BCMCFL – Lesotho",
-        "url": "https://selibeng.com/senior-procurement-officer-at-bcmcfl-2/",
-        "source": "Selibeng",
-        "published": "Tue, 08 Dec 2026 11:21:36 +0000",
-        "deadline": null
-      },
-      {
-        "id": "f3833954df8ff3cf52bd",
-        "title": "Security Guards at Escort Security Services",
-        "url": "https://selibeng.com/security-guards-at-escort-security-services/",
-        "source": "Selibeng",
-        "published": "Tue, 08 Dec 2026 09:52:24 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-12T20:58:23.711290+00:00",
-    "updatedAt": "2026-12-12T20:58:23.711290+00:00",
+    "lastAttempt": "2026-12-13T20:14:15.882189+00:00",
+    "updatedAt": "2026-12-13T20:14:15.882189+00:00",
     "status": "ok"
   }
 }
