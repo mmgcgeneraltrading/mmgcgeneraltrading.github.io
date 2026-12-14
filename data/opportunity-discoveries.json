@@ -2,7 +2,7 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-13T20:14:15.882189+00:00",
+    "lastAttempt": "2026-12-14T23:10:49.456498+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
@@ -369,11 +369,35 @@
         "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-14T09:52:45.078842+00:00",
-    "updatedAt": "2026-12-14T09:52:45.078842+00:00"
+    "lastAttempt": "2026-12-14T23:10:49.456498+00:00",
+    "updatedAt": "2026-12-14T23:10:49.456498+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "df39ef51aa0b131dc5ad",
+        "title": "Compliance Officer at Platinum Credit",
+        "url": "https://selibeng.com/compliance-officer-at-platinum-credit/",
+        "source": "Selibeng",
+        "published": "Mon, 14 Dec 2026 18:21:51 +0000",
+        "deadline": null
+      },
+      {
+        "id": "c84b92e67a7f09bcfa39",
+        "title": "VAF and Home Loans Manager at Nedbank Lesotho",
+        "url": "https://selibeng.com/vaf-and-home-loans-manager-at-nedbank-lesotho/",
+        "source": "Selibeng",
+        "published": "Mon, 14 Dec 2026 13:28:13 +0000",
+        "deadline": null
+      },
+      {
+        "id": "a0ed8d9f425e9bfd010f",
+        "title": "Contract Engineer (FIDIC Specialist) at Lima-Thaha Joint Venture",
+        "url": "https://selibeng.com/contract-engineer-fidic-specialist-at-lima-thaha-joint-venture/",
+        "source": "Selibeng",
+        "published": "Mon, 14 Dec 2026 12:53:04 +0000",
+        "deadline": null
+      },
       {
         "id": "f3ba046b3a6f9080594c",
         "title": "Resident Engineer at SMEC",
@@ -709,34 +733,10 @@
         "source": "Selibeng",
         "published": "Tue, 08 Dec 2026 18:28:04 +0000",
         "deadline": null
-      },
-      {
-        "id": "e361aa1ef8593138c286",
-        "title": "Chef at Midnight Sun",
-        "url": "https://selibeng.com/chef-at-midnight-sun-2/",
-        "source": "Selibeng",
-        "published": "Tue, 08 Dec 2026 17:44:52 +0000",
-        "deadline": null
-      },
-      {
-        "id": "3f64dc57e5c3ae958377",
-        "title": "Groundsman (Landscaping) at Khutsong Lodge",
-        "url": "https://selibeng.com/groundsman-landscaping-at-khutsong-lodge/",
-        "source": "Selibeng",
-        "published": "Tue, 08 Dec 2026 17:38:11 +0000",
-        "deadline": null
-      },
-      {
-        "id": "9ec08ef5fb484fa7d940",
-        "title": "Plumber at Khutsong Lodge",
-        "url": "https://selibeng.com/plumber-at-khutsong-lodge/",
-        "source": "Selibeng",
-        "published": "Tue, 08 Dec 2026 17:37:39 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-13T20:14:15.882189+00:00",
-    "updatedAt": "2026-12-13T20:14:15.882189+00:00",
+    "lastAttempt": "2026-12-14T23:10:49.456498+00:00",
+    "updatedAt": "2026-12-14T23:10:49.456498+00:00",
     "status": "ok"
   }
 }
