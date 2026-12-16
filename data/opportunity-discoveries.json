@@ -2,7 +2,7 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-14T23:10:49.456498+00:00",
+    "lastAttempt": "2026-12-16T01:27:50.029705+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
@@ -369,11 +369,75 @@
         "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-15T15:56:15.349453+00:00",
-    "updatedAt": "2026-12-15T15:56:15.349453+00:00"
+    "lastAttempt": "2026-12-16T01:27:50.029705+00:00",
+    "updatedAt": "2026-12-16T01:27:50.029705+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "ce2e31eb4bba3c69f5b8",
+        "title": "Principal at Itjareng Vocational Training Centre (IVTC)",
+        "url": "https://selibeng.com/principal-at-itjareng-vocational-training-centre-ivtc/",
+        "source": "Selibeng",
+        "published": "Tue, 15 Dec 2026 18:22:59 +0000",
+        "deadline": null
+      },
+      {
+        "id": "0175c40ce4214af118e0",
+        "title": "Bus Driver at NUL",
+        "url": "https://selibeng.com/bus-driver-at-nul/",
+        "source": "Selibeng",
+        "published": "Tue, 15 Dec 2026 13:06:04 +0000",
+        "deadline": null
+      },
+      {
+        "id": "d053f7f90eb98b3b4e09",
+        "title": "Kitchen Assistant at Kaylar’s Restaurant",
+        "url": "https://selibeng.com/kitchen-assistant-at-kaylars-restaurant/",
+        "source": "Selibeng",
+        "published": "Tue, 15 Dec 2026 12:56:36 +0000",
+        "deadline": null
+      },
+      {
+        "id": "9216f0c8b49caa622ece",
+        "title": "Consultant – Monitoring and Evaluation (M&E) Specialist",
+        "url": "https://selibeng.com/consultant-monitoring-and-evaluation-me-specialist/",
+        "source": "Selibeng",
+        "published": "Tue, 15 Dec 2026 08:30:52 +0000",
+        "deadline": null
+      },
+      {
+        "id": "bbc6a0c4e11de832fb8a",
+        "title": "National Specialist in Quality Assurance Policy at FAO",
+        "url": "https://selibeng.com/national-specialist-in-quality-assurance-policy-at-fao/",
+        "source": "Selibeng",
+        "published": "Tue, 15 Dec 2026 08:26:50 +0000",
+        "deadline": null
+      },
+      {
+        "id": "4f2115a3b61056b79666",
+        "title": "Barber at Who’s Next Barbershop",
+        "url": "https://selibeng.com/barber-at-whos-next-barbershop/",
+        "source": "Selibeng",
+        "published": "Tue, 15 Dec 2026 08:15:51 +0000",
+        "deadline": null
+      },
+      {
+        "id": "b1fab4b5da059d068e56",
+        "title": "Teaching Positions at Oradiant Academy",
+        "url": "https://selibeng.com/teaching-positions-at-oradiant-academy/",
+        "source": "Selibeng",
+        "published": "Tue, 15 Dec 2026 08:03:15 +0000",
+        "deadline": null
+      },
+      {
+        "id": "08a69aca97dbc78d9f5e",
+        "title": "Tutoring Interns at UPT Sup & Ext Classes",
+        "url": "https://selibeng.com/tutoring-interns-at-upt-sup-ext-classes/",
+        "source": "Selibeng",
+        "published": "Tue, 15 Dec 2026 04:58:38 +0000",
+        "deadline": null
+      },
       {
         "id": "df39ef51aa0b131dc5ad",
         "title": "Compliance Officer at Platinum Credit",
@@ -669,74 +733,10 @@
         "source": "Selibeng",
         "published": "Thu, 10 Dec 2026 09:20:09 +0000",
         "deadline": null
-      },
-      {
-        "id": "e11682b9ab6d9b6de222",
-        "title": "Contract Engineer at Lima-Thaha JV",
-        "url": "https://selibeng.com/contract-engineer-at-lima-thaha-jv/",
-        "source": "Selibeng",
-        "published": "Thu, 10 Dec 2026 07:04:06 +0000",
-        "deadline": null
-      },
-      {
-        "id": "1f1216926a8eeba56d94",
-        "title": "Sewing Operators at Urban Ink Apparel & Design",
-        "url": "https://selibeng.com/sewing-operators-at-urban-ink-apparel-design/",
-        "source": "Selibeng",
-        "published": "Thu, 10 Dec 2026 07:03:15 +0000",
-        "deadline": null
-      },
-      {
-        "id": "66499208843adfd89035",
-        "title": "Statistician (Temporary) x17 at The Judiciary",
-        "url": "https://selibeng.com/statistician-temporary-x17-at-the-judiciary/",
-        "source": "Selibeng",
-        "published": "Wed, 09 Dec 2026 19:13:22 +0000",
-        "deadline": null
-      },
-      {
-        "id": "9a0e83f85a746c0a8b4c",
-        "title": "Registrars Clerk (Temporary) x28 at The Judiciary",
-        "url": "https://selibeng.com/registrars-clerk-temporary-x28-at-the-judiciary/",
-        "source": "Selibeng",
-        "published": "Wed, 09 Dec 2026 19:12:43 +0000",
-        "deadline": null
-      },
-      {
-        "id": "cb3899cb5a865d3f9f73",
-        "title": "Finance and Administration Manager at Youth Home Lesotho (YHL)",
-        "url": "https://selibeng.com/finance-and-administration-manager-at-youth-home-lesotho-yhl-2/",
-        "source": "Selibeng",
-        "published": "Wed, 09 Dec 2026 14:16:51 +0000",
-        "deadline": null
-      },
-      {
-        "id": "089854fbbcac8e30a7fc",
-        "title": "Salespeople at Smart Choice",
-        "url": "https://selibeng.com/salespeople-at-smart-choice/",
-        "source": "Selibeng",
-        "published": "Wed, 09 Dec 2026 07:10:23 +0000",
-        "deadline": null
-      },
-      {
-        "id": "deff063cb49a454ddadb",
-        "title": "Cashier at Mabodiba Herbal & Cosmetics",
-        "url": "https://selibeng.com/cashier-at-mabodiba-herbal-cosmetics/",
-        "source": "Selibeng",
-        "published": "Tue, 08 Dec 2026 18:38:09 +0000",
-        "deadline": null
-      },
-      {
-        "id": "8fc9d8343d318624d466",
-        "title": "Sales Assistant at Eden Foods",
-        "url": "https://selibeng.com/sales-assistant-at-eden-foods/",
-        "source": "Selibeng",
-        "published": "Tue, 08 Dec 2026 18:28:04 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-14T23:10:49.456498+00:00",
-    "updatedAt": "2026-12-14T23:10:49.456498+00:00",
+    "lastAttempt": "2026-12-16T01:27:50.029705+00:00",
+    "updatedAt": "2026-12-16T01:27:50.029705+00:00",
     "status": "ok"
   }
 }
