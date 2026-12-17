@@ -2,7 +2,7 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-16T16:14:39.794783+00:00",
+    "lastAttempt": "2026-12-17T11:51:41.056793+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
@@ -369,11 +369,59 @@
         "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-17T02:04:32.167945+00:00",
-    "updatedAt": "2026-12-17T02:04:32.167945+00:00"
+    "lastAttempt": "2026-12-17T11:51:41.056793+00:00",
+    "updatedAt": "2026-12-17T11:51:41.056793+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "1354c3466a35fe138a30",
+        "title": "Teaching Positions at Maputsoe Anwary Junior School",
+        "url": "https://selibeng.com/teaching-positions-at-maputsoe-anwary-junior-school/",
+        "source": "Selibeng",
+        "published": "Thu, 17 Dec 2026 10:20:46 +0000",
+        "deadline": null
+      },
+      {
+        "id": "7a34116b8d07ebf6afc7",
+        "title": "Photographer at The Beauty Haven",
+        "url": "https://selibeng.com/photographer-at-the-beauty-haven/",
+        "source": "Selibeng",
+        "published": "Thu, 17 Dec 2026 10:07:51 +0000",
+        "deadline": null
+      },
+      {
+        "id": "2636394aabb0d9789adc",
+        "title": "Education Positions at Mamello Special Needs Centre",
+        "url": "https://selibeng.com/education-positions-at-mamello-special-needs-centre/",
+        "source": "Selibeng",
+        "published": "Thu, 17 Dec 2026 04:44:36 +0000",
+        "deadline": null
+      },
+      {
+        "id": "4c6abdaa34d186c65268",
+        "title": "ICT Lecturer/Trainer at African Computer Learning Centre (ACLC)",
+        "url": "https://selibeng.com/ict-lecturer-trainer-at-african-computer-learning-centre-aclc-2/",
+        "source": "Selibeng",
+        "published": "Thu, 17 Dec 2026 04:31:02 +0000",
+        "deadline": null
+      },
+      {
+        "id": "693d075d70149cd484a4",
+        "title": "Driver at Greenlake Guesthouse",
+        "url": "https://selibeng.com/driver-at-greenlake-guesthouse/",
+        "source": "Selibeng",
+        "published": "Thu, 17 Dec 2026 04:29:50 +0000",
+        "deadline": null
+      },
+      {
+        "id": "eefbd9080d669e8af70b",
+        "title": "Scooter Driver at Vizag Deliveries",
+        "url": "https://selibeng.com/scooter-driver-at-vizag-deliveries/",
+        "source": "Selibeng",
+        "published": "Thu, 17 Dec 2026 04:28:56 +0000",
+        "deadline": null
+      },
       {
         "id": "ebf23ad4db886a1075db",
         "title": "Compliance Officer at Avani",
@@ -685,58 +733,10 @@
         "source": "Selibeng",
         "published": "Fri, 11 Dec 2026 09:37:13 +0000",
         "deadline": null
-      },
-      {
-        "id": "7185b5086676b6907393",
-        "title": "Monitoring and Evaluation (M&E) Coordinator at Partners In Health",
-        "url": "https://selibeng.com/monitoring-and-evaluation-me-coordinator-at-partners-in-health/",
-        "source": "Selibeng",
-        "published": "Fri, 11 Dec 2026 09:37:03 +0000",
-        "deadline": null
-      },
-      {
-        "id": "55e105bc706ba06dda7f",
-        "title": "Social Worker at Partners In Health",
-        "url": "https://selibeng.com/social-worker-at-partners-in-health/",
-        "source": "Selibeng",
-        "published": "Fri, 11 Dec 2026 07:56:28 +0000",
-        "deadline": null
-      },
-      {
-        "id": "e0c9cc60e1ca57ae3447",
-        "title": "Safeguarding Specialist at Partners In Health",
-        "url": "https://selibeng.com/safeguarding-specialist-at-partners-in-health/",
-        "source": "Selibeng",
-        "published": "Fri, 11 Dec 2026 07:55:51 +0000",
-        "deadline": null
-      },
-      {
-        "id": "284dfa83611806c99032",
-        "title": "People and Culture Officer at Letshego Lesotho",
-        "url": "https://selibeng.com/people-and-culture-officer-at-letshego-lesotho-2/",
-        "source": "Selibeng",
-        "published": "Fri, 11 Dec 2026 05:50:38 +0000",
-        "deadline": null
-      },
-      {
-        "id": "b526c96f898a1c7d06be",
-        "title": "Janitorial Positions at Osmus Cleaning and Supplies",
-        "url": "https://selibeng.com/janitorial-positions-at-osmus-cleaning-and-supplies/",
-        "source": "Selibeng",
-        "published": "Fri, 11 Dec 2026 05:49:36 +0000",
-        "deadline": null
-      },
-      {
-        "id": "87fa3c86cb7beb67d8a3",
-        "title": "Team Leader – North at TransAfrica Life Lesotho",
-        "url": "https://selibeng.com/team-leader-north-at-transafrica-life-lesotho/",
-        "source": "Selibeng",
-        "published": "Thu, 10 Dec 2026 19:16:02 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-16T16:14:39.794783+00:00",
-    "updatedAt": "2026-12-16T16:14:39.794783+00:00",
+    "lastAttempt": "2026-12-17T11:51:41.056793+00:00",
+    "updatedAt": "2026-12-17T11:51:41.056793+00:00",
     "status": "ok"
   }
 }
