@@ -9,6 +9,14 @@
     "status": "ok",
     "items": [
       {
+        "id": "8440ca1bb0c05bd2c579",
+        "title": "Tender: Supply, Installation and Configuration of Wi-Fi Equipment",
+        "url": "https://selibeng.com/tender-supply-installation-and-configuration-of-wi-fi-equipment/",
+        "source": "Selibeng",
+        "published": "Fri, 18 Dec 2026 07:05:58 +0000",
+        "deadline": null
+      },
+      {
         "id": "feb45a4e41f18ef0eed0",
         "title": "EOI – Provision of Security Services",
         "url": "https://selibeng.com/eoi-provision-of-security-services/",
@@ -359,18 +367,10 @@
         "source": "Selibeng",
         "published": "Sat, 14 Nov 2026 17:59:08 +0000",
         "deadline": null
-      },
-      {
-        "id": "8e87cdc476892ef391ec",
-        "title": "Invitation for Bids: Supply and Delivery of Vehicles",
-        "url": "https://selibeng.com/invitation-for-bids-supply-and-delivery-of-vehicles/",
-        "source": "Selibeng",
-        "published": "Sat, 14 Nov 2026 08:52:56 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-18T01:15:30.228687+00:00",
-    "updatedAt": "2026-12-18T01:15:30.228687+00:00"
+    "lastAttempt": "2026-12-18T07:50:24.395210+00:00",
+    "updatedAt": "2026-12-18T07:50:24.395210+00:00"
   },
   "local_jobs": {
     "items": [
