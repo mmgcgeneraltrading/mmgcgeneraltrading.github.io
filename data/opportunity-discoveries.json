@@ -2,7 +2,7 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-17T11:51:41.056793+00:00",
+    "lastAttempt": "2026-12-18T11:32:35.696951+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
@@ -369,11 +369,75 @@
         "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-18T07:50:24.395210+00:00",
-    "updatedAt": "2026-12-18T07:50:24.395210+00:00"
+    "lastAttempt": "2026-12-18T11:32:35.696951+00:00",
+    "updatedAt": "2026-12-18T11:32:35.696951+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "6551a78e7cf54600144d",
+        "title": "Academy Goalkeeper Coach at Lesotho Football Academy",
+        "url": "https://selibeng.com/academy-goalkeeper-coach-at-lesotho-football-academy/",
+        "source": "Selibeng",
+        "published": "Fri, 18 Dec 2026 10:13:14 +0000",
+        "deadline": null
+      },
+      {
+        "id": "ec6fd221755a237e01b6",
+        "title": "Academy Safeguarding and Welfare Officer at Lesotho Football Academy",
+        "url": "https://selibeng.com/academy-safeguarding-and-welfare-officer-at-lesotho-football-academy/",
+        "source": "Selibeng",
+        "published": "Fri, 18 Dec 2026 10:05:24 +0000",
+        "deadline": null
+      },
+      {
+        "id": "3ecf4102b741b55a235c",
+        "title": "Driver at Sentebale",
+        "url": "https://selibeng.com/driver-at-sentebale/",
+        "source": "Selibeng",
+        "published": "Fri, 18 Dec 2026 08:56:53 +0000",
+        "deadline": null
+      },
+      {
+        "id": "08fa063ddca48392a289",
+        "title": "National Geographic Information Systems (GIS) Coordinator at the Ministry of Health",
+        "url": "https://selibeng.com/national-geographic-information-systems-gis-coordinator-at-the-ministry-of-health/",
+        "source": "Selibeng",
+        "published": "Fri, 18 Dec 2026 08:26:21 +0000",
+        "deadline": null
+      },
+      {
+        "id": "ac074dc1da6acbe9f2c2",
+        "title": "National Health Systems Strengthening (HSS) Coordinator at the Ministry of Health",
+        "url": "https://selibeng.com/national-health-systems-strengthening-hss-coordinator-at-the-ministry-of-health/",
+        "source": "Selibeng",
+        "published": "Fri, 18 Dec 2026 08:26:08 +0000",
+        "deadline": null
+      },
+      {
+        "id": "c9cfb1724aa5ead742c3",
+        "title": "Academy Administrator at Lesotho Football Academy",
+        "url": "https://selibeng.com/academy-administrator-at-lesotho-football-academy/",
+        "source": "Selibeng",
+        "published": "Fri, 18 Dec 2026 08:17:28 +0000",
+        "deadline": null
+      },
+      {
+        "id": "6c25729f72c6f0cac05e",
+        "title": "Teachers at First Fruit Junior School",
+        "url": "https://selibeng.com/teachers-at-first-fruit-junior-school/",
+        "source": "Selibeng",
+        "published": "Fri, 18 Dec 2026 06:57:17 +0000",
+        "deadline": null
+      },
+      {
+        "id": "2cbad8b4b56faac887cb",
+        "title": "Casino Training School: Trainee Dealers (10)",
+        "url": "https://selibeng.com/casino-training-school-trainee-dealers-10/",
+        "source": "Selibeng",
+        "published": "Thu, 17 Dec 2026 13:12:51 +0000",
+        "deadline": null
+      },
       {
         "id": "1354c3466a35fe138a30",
         "title": "Teaching Positions at Maputsoe Anwary Junior School",
@@ -669,74 +733,10 @@
         "source": "Selibeng",
         "published": "Fri, 11 Dec 2026 18:43:40 +0000",
         "deadline": null
-      },
-      {
-        "id": "d2216368dcc9d3632d11",
-        "title": "Graduate Trainee – Digital Platforms Analyst at Standard Lesotho Bank",
-        "url": "https://selibeng.com/graduate-trainee-digital-platforms-analyst-at-standard-lesotho-bank/",
-        "source": "Selibeng",
-        "published": "Fri, 11 Dec 2026 18:41:54 +0000",
-        "deadline": null
-      },
-      {
-        "id": "a5329db499c9d36e4cd3",
-        "title": "Cooks at Pitsi Takeaway",
-        "url": "https://selibeng.com/cooks-at-pitsi-takeaway/",
-        "source": "Selibeng",
-        "published": "Fri, 11 Dec 2026 14:05:06 +0000",
-        "deadline": null
-      },
-      {
-        "id": "9706666ef797559aee1b",
-        "title": "Chief Financial Officer at Thusong Financial Services",
-        "url": "https://selibeng.com/chief-financial-officer-at-thusong-financial-services/",
-        "source": "Selibeng",
-        "published": "Fri, 11 Dec 2026 13:12:00 +0000",
-        "deadline": null
-      },
-      {
-        "id": "112fc08a05469af71a2b",
-        "title": "Community & Linkage-to-Care Nurse at Partners In Health",
-        "url": "https://selibeng.com/community-linkage-to-care-nurse-at-partners-in-health/",
-        "source": "Selibeng",
-        "published": "Fri, 11 Dec 2026 12:41:00 +0000",
-        "deadline": null
-      },
-      {
-        "id": "92b8ffd92b9ae9f46b6c",
-        "title": "IT Officer x2 at Partners In Health",
-        "url": "https://selibeng.com/it-officer-x2-at-partners-in-health/",
-        "source": "Selibeng",
-        "published": "Fri, 11 Dec 2026 10:37:51 +0000",
-        "deadline": null
-      },
-      {
-        "id": "df3aaef9900e267977f5",
-        "title": "Administrative Officer at Partners In Health",
-        "url": "https://selibeng.com/administrative-officer-at-partners-in-health/",
-        "source": "Selibeng",
-        "published": "Fri, 11 Dec 2026 10:37:42 +0000",
-        "deadline": null
-      },
-      {
-        "id": "f2a6fbf154b4de448140",
-        "title": "Medical Officer at Partners In Health",
-        "url": "https://selibeng.com/medical-officer-at-partners-in-health-2/",
-        "source": "Selibeng",
-        "published": "Fri, 11 Dec 2026 09:38:09 +0000",
-        "deadline": null
-      },
-      {
-        "id": "459071d502fb6cf3a187",
-        "title": "IT Technician at Partners In Health",
-        "url": "https://selibeng.com/it-technician-at-partners-in-health/",
-        "source": "Selibeng",
-        "published": "Fri, 11 Dec 2026 09:37:13 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-17T11:51:41.056793+00:00",
-    "updatedAt": "2026-12-17T11:51:41.056793+00:00",
+    "lastAttempt": "2026-12-18T11:32:35.696951+00:00",
+    "updatedAt": "2026-12-18T11:32:35.696951+00:00",
     "status": "ok"
   }
 }
