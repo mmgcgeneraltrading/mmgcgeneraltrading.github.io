@@ -2,12 +2,28 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-18T11:32:35.696951+00:00",
+    "lastAttempt": "2026-12-19T10:56:37.926759+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
     "status": "ok",
     "items": [
+      {
+        "id": "79004df9d87fcacd8561",
+        "title": "Tender: Supply and Delivery of School Furniture for 45 Primary Schools",
+        "url": "https://selibeng.com/tender-supply-and-delivery-of-school-furniture-for-45-primary-schools-2/",
+        "source": "Selibeng",
+        "published": "Sat, 19 Dec 2026 10:29:00 +0000",
+        "deadline": null
+      },
+      {
+        "id": "d9e1e7ef41671ae27ba4",
+        "title": "Tender: Supply and Delivery of Forklift",
+        "url": "https://selibeng.com/tender-supply-and-delivery-of-forklift/",
+        "source": "Selibeng",
+        "published": "Sat, 19 Dec 2026 09:20:34 +0000",
+        "deadline": null
+      },
       {
         "id": "8440ca1bb0c05bd2c579",
         "title": "Tender: Supply, Installation and Configuration of Wi-Fi Equipment",
@@ -351,29 +367,61 @@
         "source": "Selibeng",
         "published": "Tue, 17 Nov 2026 09:38:30 +0000",
         "deadline": null
-      },
-      {
-        "id": "4bdf9908170e406b3bcd",
-        "title": "Tender: Supply and Delivery of Office and Dining Furniture",
-        "url": "https://selibeng.com/tender-supply-and-delivery-of-office-and-dining-furniture/",
-        "source": "Selibeng",
-        "published": "Mon, 16 Nov 2026 18:08:24 +0000",
-        "deadline": null
-      },
-      {
-        "id": "3d2a374be72a80a0904f",
-        "title": "Invitation for Bids: Provision of Medical Aid Services",
-        "url": "https://selibeng.com/invitation-for-bids-provision-of-medical-aid-services/",
-        "source": "Selibeng",
-        "published": "Sat, 14 Nov 2026 17:59:08 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-19T07:31:53.320778+00:00",
-    "updatedAt": "2026-12-19T07:31:53.320778+00:00"
+    "lastAttempt": "2026-12-19T10:56:37.926759+00:00",
+    "updatedAt": "2026-12-19T10:56:37.926759+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "bc471b3e34aceb5ce3e5",
+        "title": "System Portal Manager at Property Market",
+        "url": "https://selibeng.com/system-portal-manager-at-property-market/",
+        "source": "Selibeng",
+        "published": "Sat, 19 Dec 2026 08:06:01 +0000",
+        "deadline": null
+      },
+      {
+        "id": "f1a785feadf1acf2a8cf",
+        "title": "Primary Teacher at Machache School of Science and Technology",
+        "url": "https://selibeng.com/primary-teacher-at-machache-school-of-science-and-technology/",
+        "source": "Selibeng",
+        "published": "Sat, 19 Dec 2026 05:57:01 +0000",
+        "deadline": null
+      },
+      {
+        "id": "5586ae9ac0dae33fc873",
+        "title": "Pre-School Teacher at Machache School of Science and Technology",
+        "url": "https://selibeng.com/pre-school-teacher-at-machache-school-of-science-and-technology/",
+        "source": "Selibeng",
+        "published": "Sat, 19 Dec 2026 05:56:20 +0000",
+        "deadline": null
+      },
+      {
+        "id": "9936a08837d8d4782495",
+        "title": "Production & Operations Coordinator at Blue Print Inc.",
+        "url": "https://selibeng.com/production-operations-coordinator-at-blue-print-inc/",
+        "source": "Selibeng",
+        "published": "Sat, 19 Dec 2026 05:48:00 +0000",
+        "deadline": null
+      },
+      {
+        "id": "9f3b88027f8d8e9594e9",
+        "title": "Hairdressers x3 at The Beauty Haven",
+        "url": "https://selibeng.com/hairdressers-x3-at-the-beauty-haven/",
+        "source": "Selibeng",
+        "published": "Sat, 19 Dec 2026 05:45:45 +0000",
+        "deadline": null
+      },
+      {
+        "id": "8c4fde51b699845c8d50",
+        "title": "Mandarin Teacher at Deeper Life High School",
+        "url": "https://selibeng.com/mandarin-teacher-at-deeper-life-high-school/",
+        "source": "Selibeng",
+        "published": "Sat, 19 Dec 2026 05:39:15 +0000",
+        "deadline": null
+      },
       {
         "id": "6551a78e7cf54600144d",
         "title": "Academy Goalkeeper Coach at Lesotho Football Academy",
@@ -685,58 +733,10 @@
         "source": "Selibeng",
         "published": "Sat, 12 Dec 2026 09:42:39 +0000",
         "deadline": null
-      },
-      {
-        "id": "0d26b6041e90f0f5dcda",
-        "title": "Deputy Administration Manager at KKM JV",
-        "url": "https://selibeng.com/deputy-administration-manager-at-kkm-jv/",
-        "source": "Selibeng",
-        "published": "Sat, 12 Dec 2026 09:41:55 +0000",
-        "deadline": null
-      },
-      {
-        "id": "387fd8c084cfba0286cd",
-        "title": "Graduate Trainee – Legal & Governance at Standard Lesotho Bank",
-        "url": "https://selibeng.com/graduate-trainee-legal-governance-at-standard-lesotho-bank/",
-        "source": "Selibeng",
-        "published": "Fri, 11 Dec 2026 18:49:48 +0000",
-        "deadline": null
-      },
-      {
-        "id": "e9b2baf734ace5d9ed17",
-        "title": "Graduate Trainee – Internal Audit at Standard Lesotho Bank",
-        "url": "https://selibeng.com/graduate-trainee-internal-audit-at-standard-lesotho-bank/",
-        "source": "Selibeng",
-        "published": "Fri, 11 Dec 2026 18:48:11 +0000",
-        "deadline": null
-      },
-      {
-        "id": "8bc24e08a4e402c642b8",
-        "title": "Graduate Trainee – Agricultural Economics/Finance at Standard Lesotho Bank",
-        "url": "https://selibeng.com/graduate-trainee-agricultural-economics-finance-at-standard-lesotho-bank/",
-        "source": "Selibeng",
-        "published": "Fri, 11 Dec 2026 18:46:14 +0000",
-        "deadline": null
-      },
-      {
-        "id": "9914c11ddb6dc690d467",
-        "title": "Graduate Trainee – Payments Data Analytics at Standard Lesotho Bank",
-        "url": "https://selibeng.com/graduate-trainee-payments-data-analytics-at-standard-lesotho-bank/",
-        "source": "Selibeng",
-        "published": "Fri, 11 Dec 2026 18:44:51 +0000",
-        "deadline": null
-      },
-      {
-        "id": "81849c569addae9bf5e0",
-        "title": "Graduate Trainee | Economics: Africa China Banking at Standard Lesotho Bank",
-        "url": "https://selibeng.com/graduate-trainee-economics-africa-china-banking-at-standard-lesotho-bank/",
-        "source": "Selibeng",
-        "published": "Fri, 11 Dec 2026 18:43:40 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-18T11:32:35.696951+00:00",
-    "updatedAt": "2026-12-18T11:32:35.696951+00:00",
+    "lastAttempt": "2026-12-19T10:56:37.926759+00:00",
+    "updatedAt": "2026-12-19T10:56:37.926759+00:00",
     "status": "ok"
   }
 }
