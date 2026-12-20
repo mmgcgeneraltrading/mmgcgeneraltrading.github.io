@@ -2,7 +2,7 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-19T10:56:37.926759+00:00",
+    "lastAttempt": "2026-12-20T11:02:23.911587+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
@@ -369,11 +369,19 @@
         "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-20T07:41:12.965921+00:00",
-    "updatedAt": "2026-12-20T07:41:12.965921+00:00"
+    "lastAttempt": "2026-12-20T11:02:23.911587+00:00",
+    "updatedAt": "2026-12-20T11:02:23.911587+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "d6767340bcc7c8632296",
+        "title": "Sales Consultant at Doxa n Kabod",
+        "url": "https://selibeng.com/sales-consultant-at-doxa-n-kabod/",
+        "source": "Selibeng",
+        "published": "Sat, 19 Dec 2026 19:35:04 +0000",
+        "deadline": null
+      },
       {
         "id": "bc471b3e34aceb5ce3e5",
         "title": "System Portal Manager at Property Market",
@@ -725,18 +733,10 @@
         "source": "Selibeng",
         "published": "Sat, 12 Dec 2026 09:43:28 +0000",
         "deadline": null
-      },
-      {
-        "id": "ba7e3fa7c5400cf29f62",
-        "title": "Materials and Equipment Manager at KKM JV",
-        "url": "https://selibeng.com/materials-and-equipment-manager-at-kkm-jv/",
-        "source": "Selibeng",
-        "published": "Sat, 12 Dec 2026 09:42:39 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-19T10:56:37.926759+00:00",
-    "updatedAt": "2026-12-19T10:56:37.926759+00:00",
+    "lastAttempt": "2026-12-20T11:02:23.911587+00:00",
+    "updatedAt": "2026-12-20T11:02:23.911587+00:00",
     "status": "ok"
   }
 }
