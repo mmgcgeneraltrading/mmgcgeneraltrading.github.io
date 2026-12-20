@@ -9,6 +9,14 @@
     "status": "ok",
     "items": [
       {
+        "id": "fc5855ab0efaf2a5bfe2",
+        "title": "Tender: Supply And Delivery Of Science Chemicals And Equipment",
+        "url": "https://selibeng.com/tender-supply-and-delivery-of-science-chemicals-and-equipment/",
+        "source": "Selibeng",
+        "published": "Sat, 19 Dec 2026 11:37:00 +0000",
+        "deadline": null
+      },
+      {
         "id": "79004df9d87fcacd8561",
         "title": "Tender: Supply and Delivery of School Furniture for 45 Primary Schools",
         "url": "https://selibeng.com/tender-supply-and-delivery-of-school-furniture-for-45-primary-schools-2/",
@@ -359,18 +367,10 @@
         "source": "Selibeng",
         "published": "Wed, 18 Nov 2026 04:40:29 +0000",
         "deadline": null
-      },
-      {
-        "id": "a72cc6ef5c9f3c05ed07",
-        "title": "Tender – Supply of Motor Vehicle",
-        "url": "https://selibeng.com/tender-supply-of-motor-vehicle/",
-        "source": "Selibeng",
-        "published": "Tue, 17 Nov 2026 09:38:30 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-19T10:56:37.926759+00:00",
-    "updatedAt": "2026-12-19T10:56:37.926759+00:00"
+    "lastAttempt": "2026-12-20T00:31:37.400025+00:00",
+    "updatedAt": "2026-12-20T00:31:37.400025+00:00"
   },
   "local_jobs": {
     "items": [
