@@ -2,7 +2,7 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-20T11:02:23.911587+00:00",
+    "lastAttempt": "2026-12-21T13:26:01.785904+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
@@ -369,11 +369,35 @@
         "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-21T08:30:06.549764+00:00",
-    "updatedAt": "2026-12-21T08:30:06.549764+00:00"
+    "lastAttempt": "2026-12-21T13:26:01.785904+00:00",
+    "updatedAt": "2026-12-21T13:26:01.785904+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "86ab442ff321d5b18208",
+        "title": "Hair Stylist at Tender Touch Hair Clinic",
+        "url": "https://selibeng.com/hair-stylist-at-tender-touch-hair-clinic/",
+        "source": "Selibeng",
+        "published": "Mon, 21 Dec 2026 06:50:51 +0000",
+        "deadline": null
+      },
+      {
+        "id": "53d6a619f6a85c1de9e7",
+        "title": "Beauty Positions at Gracious Luxe Studio",
+        "url": "https://selibeng.com/beauty-positions-at-gracious-luxe-studio/",
+        "source": "Selibeng",
+        "published": "Mon, 21 Dec 2026 06:49:47 +0000",
+        "deadline": null
+      },
+      {
+        "id": "eb940678cddff73e6d18",
+        "title": "Security Officers at Ironfort Security",
+        "url": "https://selibeng.com/security-officers-at-ironfort-security-2/",
+        "source": "Selibeng",
+        "published": "Mon, 21 Dec 2026 06:47:40 +0000",
+        "deadline": null
+      },
       {
         "id": "d6767340bcc7c8632296",
         "title": "Sales Consultant at Doxa n Kabod",
@@ -709,34 +733,10 @@
         "source": "Selibeng",
         "published": "Sun, 13 Dec 2026 19:10:27 +0000",
         "deadline": null
-      },
-      {
-        "id": "202fe532a5c5909f96e6",
-        "title": "Independent Short-Term Assignment – Surveillance Landscape Analysis, Lesotho",
-        "url": "https://selibeng.com/independent-short-term-assignment-surveillance-landscape-analysis-lesotho/",
-        "source": "Selibeng",
-        "published": "Sun, 13 Dec 2026 10:59:00 +0000",
-        "deadline": null
-      },
-      {
-        "id": "a394e273d28f840546e0",
-        "title": "Operations Officer at Mews Transport",
-        "url": "https://selibeng.com/operations-officer-at-mews-transport/",
-        "source": "Selibeng",
-        "published": "Sat, 12 Dec 2026 20:30:11 +0000",
-        "deadline": null
-      },
-      {
-        "id": "fb9675a834a210c4a529",
-        "title": "Procurement and Supply Chain Officer at KKM JV",
-        "url": "https://selibeng.com/procurement-and-supply-chain-officer-at-kkm-jv/",
-        "source": "Selibeng",
-        "published": "Sat, 12 Dec 2026 09:43:28 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-20T11:02:23.911587+00:00",
-    "updatedAt": "2026-12-20T11:02:23.911587+00:00",
+    "lastAttempt": "2026-12-21T13:26:01.785904+00:00",
+    "updatedAt": "2026-12-21T13:26:01.785904+00:00",
     "status": "ok"
   }
 }
