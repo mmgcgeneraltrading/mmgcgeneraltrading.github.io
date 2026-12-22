@@ -9,6 +9,14 @@
     "status": "ok",
     "items": [
       {
+        "id": "76dbee26f8ab608c690d",
+        "title": "Tender for the Provision of Security Services at SPGRC",
+        "url": "https://selibeng.com/tender-for-the-provision-of-security-services-at-spgrc/",
+        "source": "Selibeng",
+        "published": "Mon, 21 Dec 2026 14:25:10 +0000",
+        "deadline": null
+      },
+      {
         "id": "fc5855ab0efaf2a5bfe2",
         "title": "Tender: Supply And Delivery Of Science Chemicals And Equipment",
         "url": "https://selibeng.com/tender-supply-and-delivery-of-science-chemicals-and-equipment/",
@@ -359,18 +367,10 @@
         "source": "Selibeng",
         "published": "Wed, 18 Nov 2026 10:12:59 +0000",
         "deadline": null
-      },
-      {
-        "id": "91c28d882fb8e003edd1",
-        "title": "Consultancy to Assess and Implement TiSSTAT for Trade in Services Pertaining to IT of 2 Member States in SADC",
-        "url": "https://selibeng.com/consultancy-to-assess-and-implement-tisstat-for-trade-in-services-pertaining-to-it-of-2-member-states-in-sadc/",
-        "source": "Selibeng",
-        "published": "Wed, 18 Nov 2026 04:40:29 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-21T13:26:01.785904+00:00",
-    "updatedAt": "2026-12-21T13:26:01.785904+00:00"
+    "lastAttempt": "2026-12-22T03:04:11.392174+00:00",
+    "updatedAt": "2026-12-22T03:04:11.392174+00:00"
   },
   "local_jobs": {
     "items": [
