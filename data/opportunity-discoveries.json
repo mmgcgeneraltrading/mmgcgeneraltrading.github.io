@@ -2,12 +2,28 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-21T13:26:01.785904+00:00",
+    "lastAttempt": "2026-12-22T12:54:41.741319+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
     "status": "ok",
     "items": [
+      {
+        "id": "9f39206eb70d85e3ce5f",
+        "title": "Tender: Auditor – GEWE Project",
+        "url": "https://selibeng.com/tender-auditor-gewe-project/",
+        "source": "Selibeng",
+        "published": "Tue, 22 Dec 2026 06:46:20 +0000",
+        "deadline": null
+      },
+      {
+        "id": "c500afc47945cbd83ab1",
+        "title": "Call For Applications: Civic Monitoring Coordination Sub-Grant (2027-2030), Lesotho",
+        "url": "https://selibeng.com/call-for-applications-civic-monitoring-coordination-sub-grant-2027-2030-lesotho/",
+        "source": "Selibeng",
+        "published": "Tue, 22 Dec 2026 04:23:01 +0000",
+        "deadline": null
+      },
       {
         "id": "76dbee26f8ab608c690d",
         "title": "Tender for the Provision of Security Services at SPGRC",
@@ -351,29 +367,109 @@
         "source": "Selibeng",
         "published": "Fri, 20 Nov 2026 18:34:33 +0000",
         "deadline": null
-      },
-      {
-        "id": "359c76945e68ec2865ba",
-        "title": "EOI: Provision of Ad Hoc Governance Consultancy Services",
-        "url": "https://selibeng.com/eoi-provision-of-ad-hoc-governance-consultancy-services/",
-        "source": "Selibeng",
-        "published": "Thu, 19 Nov 2026 06:16:00 +0000",
-        "deadline": null
-      },
-      {
-        "id": "95869d80cf1a7faff502",
-        "title": "Consultancy to Assess and Implement TISSTAT for Trade in Services Data Pertaining to Statistical Data for 2 Member States in SADC",
-        "url": "https://selibeng.com/consultancy-to-assess-and-implement-tisstat-for-trade-in-services-data-pertaining-to-statistical-data-for-2-member-states-in-sadc/",
-        "source": "Selibeng",
-        "published": "Wed, 18 Nov 2026 10:12:59 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-22T03:04:11.392174+00:00",
-    "updatedAt": "2026-12-22T03:04:11.392174+00:00"
+    "lastAttempt": "2026-12-22T12:54:41.741319+00:00",
+    "updatedAt": "2026-12-22T12:54:41.741319+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "ac0999ec4a8156a2436d",
+        "title": "Relationship Manager – Public Sector at FNB Lesotho",
+        "url": "https://selibeng.com/relationship-manager-public-sector-at-fnb-lesotho/",
+        "source": "Selibeng",
+        "published": "Tue, 22 Dec 2026 09:55:52 +0000",
+        "deadline": null
+      },
+      {
+        "id": "c359cd4e990819275324",
+        "title": "Team Leader – North at TransAfrica Life Lesotho",
+        "url": "https://selibeng.com/team-leader-north-at-transafrica-life-lesotho-2/",
+        "source": "Selibeng",
+        "published": "Tue, 22 Dec 2026 07:44:49 +0000",
+        "deadline": null
+      },
+      {
+        "id": "e97f72d1359fe25c3ab5",
+        "title": "Cleaners x5 at N&N Victory Cleaning Services",
+        "url": "https://selibeng.com/cleaners-x5-at-nn-victory-cleaning-services/",
+        "source": "Selibeng",
+        "published": "Tue, 22 Dec 2026 06:44:04 +0000",
+        "deadline": null
+      },
+      {
+        "id": "28a93ce2b084e1c509a3",
+        "title": "Primary Class Teacher at Morija English Medium School",
+        "url": "https://selibeng.com/primary-class-teacher-at-morija-english-medium-school/",
+        "source": "Selibeng",
+        "published": "Tue, 22 Dec 2026 04:54:34 +0000",
+        "deadline": null
+      },
+      {
+        "id": "5370a58712da99631c03",
+        "title": "Coach at Lesotho Football Academy",
+        "url": "https://selibeng.com/coach-at-lesotho-football-academy/",
+        "source": "Selibeng",
+        "published": "Mon, 21 Dec 2026 14:24:22 +0000",
+        "deadline": null
+      },
+      {
+        "id": "ac45cf7e297d79aa4e7e",
+        "title": "Academy Physiotherapist / Academy Medic at Lesotho Football Academy",
+        "url": "https://selibeng.com/academy-physiotherapist-academy-medic-at-lesotho-football-academy/",
+        "source": "Selibeng",
+        "published": "Mon, 21 Dec 2026 14:20:34 +0000",
+        "deadline": null
+      },
+      {
+        "id": "a70680c80ffcb3220fac",
+        "title": "Drone Pilots x6 at Plant One Tree",
+        "url": "https://selibeng.com/drone-pilots-x6-at-plant-one-tree/",
+        "source": "Selibeng",
+        "published": "Mon, 21 Dec 2026 14:13:32 +0000",
+        "deadline": null
+      },
+      {
+        "id": "6266c10f63d66d7985bd",
+        "title": "Accountant General at Finance and Development Planning",
+        "url": "https://selibeng.com/accountant-general-at-finance-and-development-planning/",
+        "source": "Selibeng",
+        "published": "Mon, 21 Dec 2026 14:02:47 +0000",
+        "deadline": null
+      },
+      {
+        "id": "0def561b34fd63ab9b44",
+        "title": "Manager: Assets & Liabilities Management & Regulatory Reporting at Lesotho PostBank,",
+        "url": "https://selibeng.com/manager-assets-liabilities-management-regulatory-reporting-at-lesotho-postbank/",
+        "source": "Selibeng",
+        "published": "Mon, 21 Dec 2026 14:00:50 +0000",
+        "deadline": null
+      },
+      {
+        "id": "7debbf536cc1229702d8",
+        "title": "Branch Manager – Hlotse at Lesotho PostBank",
+        "url": "https://selibeng.com/branch-manager-hlotse-at-lesotho-postbank/",
+        "source": "Selibeng",
+        "published": "Mon, 21 Dec 2026 13:59:38 +0000",
+        "deadline": null
+      },
+      {
+        "id": "7ee94d6dd07dc913e792",
+        "title": "Receptionist at Lesotho PostBank",
+        "url": "https://selibeng.com/receptionist-at-lesotho-postbank/",
+        "source": "Selibeng",
+        "published": "Mon, 21 Dec 2026 13:58:37 +0000",
+        "deadline": null
+      },
+      {
+        "id": "f821a349e4c09b5f82d0",
+        "title": "Primary School Teacher at Evergreen Junior School",
+        "url": "https://selibeng.com/primary-school-teacher-at-evergreen-junior-school/",
+        "source": "Selibeng",
+        "published": "Mon, 21 Dec 2026 13:43:51 +0000",
+        "deadline": null
+      },
       {
         "id": "86ab442ff321d5b18208",
         "title": "Hair Stylist at Tender Touch Hair Clinic",
@@ -637,106 +733,10 @@
         "source": "Selibeng",
         "published": "Tue, 15 Dec 2026 08:30:52 +0000",
         "deadline": null
-      },
-      {
-        "id": "bbc6a0c4e11de832fb8a",
-        "title": "National Specialist in Quality Assurance Policy at FAO",
-        "url": "https://selibeng.com/national-specialist-in-quality-assurance-policy-at-fao/",
-        "source": "Selibeng",
-        "published": "Tue, 15 Dec 2026 08:26:50 +0000",
-        "deadline": null
-      },
-      {
-        "id": "4f2115a3b61056b79666",
-        "title": "Barber at Who’s Next Barbershop",
-        "url": "https://selibeng.com/barber-at-whos-next-barbershop/",
-        "source": "Selibeng",
-        "published": "Tue, 15 Dec 2026 08:15:51 +0000",
-        "deadline": null
-      },
-      {
-        "id": "b1fab4b5da059d068e56",
-        "title": "Teaching Positions at Oradiant Academy",
-        "url": "https://selibeng.com/teaching-positions-at-oradiant-academy/",
-        "source": "Selibeng",
-        "published": "Tue, 15 Dec 2026 08:03:15 +0000",
-        "deadline": null
-      },
-      {
-        "id": "08a69aca97dbc78d9f5e",
-        "title": "Tutoring Interns at UPT Sup & Ext Classes",
-        "url": "https://selibeng.com/tutoring-interns-at-upt-sup-ext-classes/",
-        "source": "Selibeng",
-        "published": "Tue, 15 Dec 2026 04:58:38 +0000",
-        "deadline": null
-      },
-      {
-        "id": "df39ef51aa0b131dc5ad",
-        "title": "Compliance Officer at Platinum Credit",
-        "url": "https://selibeng.com/compliance-officer-at-platinum-credit/",
-        "source": "Selibeng",
-        "published": "Mon, 14 Dec 2026 18:21:51 +0000",
-        "deadline": null
-      },
-      {
-        "id": "c84b92e67a7f09bcfa39",
-        "title": "VAF and Home Loans Manager at Nedbank Lesotho",
-        "url": "https://selibeng.com/vaf-and-home-loans-manager-at-nedbank-lesotho/",
-        "source": "Selibeng",
-        "published": "Mon, 14 Dec 2026 13:28:13 +0000",
-        "deadline": null
-      },
-      {
-        "id": "a0ed8d9f425e9bfd010f",
-        "title": "Contract Engineer (FIDIC Specialist) at Lima-Thaha Joint Venture",
-        "url": "https://selibeng.com/contract-engineer-fidic-specialist-at-lima-thaha-joint-venture/",
-        "source": "Selibeng",
-        "published": "Mon, 14 Dec 2026 12:53:04 +0000",
-        "deadline": null
-      },
-      {
-        "id": "f3ba046b3a6f9080594c",
-        "title": "Resident Engineer at SMEC",
-        "url": "https://selibeng.com/resident-engineer-at-smec/",
-        "source": "Selibeng",
-        "published": "Sun, 13 Dec 2026 19:17:06 +0000",
-        "deadline": null
-      },
-      {
-        "id": "123829dc3ff966b1e4dd",
-        "title": "Compliance Officer – Road Construction at SMEC",
-        "url": "https://selibeng.com/compliance-officer-road-construction-at-smec/",
-        "source": "Selibeng",
-        "published": "Sun, 13 Dec 2026 19:15:31 +0000",
-        "deadline": null
-      },
-      {
-        "id": "ee81973e23510c2c7736",
-        "title": "Site Laboratory Manager at SMEC",
-        "url": "https://selibeng.com/site-laboratory-manager-at-smec/",
-        "source": "Selibeng",
-        "published": "Sun, 13 Dec 2026 19:12:57 +0000",
-        "deadline": null
-      },
-      {
-        "id": "9e1173a67792594efe37",
-        "title": "Assistant Resident Engineer at SMEC",
-        "url": "https://selibeng.com/assistant-resident-engineer-at-smec/",
-        "source": "Selibeng",
-        "published": "Sun, 13 Dec 2026 19:11:46 +0000",
-        "deadline": null
-      },
-      {
-        "id": "5645279f9afc85f68628",
-        "title": "Senior Materials Technician at SMEC",
-        "url": "https://selibeng.com/senior-materials-technician-at-smec/",
-        "source": "Selibeng",
-        "published": "Sun, 13 Dec 2026 19:10:27 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-21T13:26:01.785904+00:00",
-    "updatedAt": "2026-12-21T13:26:01.785904+00:00",
+    "lastAttempt": "2026-12-22T12:54:41.741319+00:00",
+    "updatedAt": "2026-12-22T12:54:41.741319+00:00",
     "status": "ok"
   }
 }
