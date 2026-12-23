@@ -2,7 +2,7 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-22T12:54:41.741319+00:00",
+    "lastAttempt": "2026-12-23T12:35:51.571333+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
@@ -369,11 +369,59 @@
         "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-23T08:39:15.720707+00:00",
-    "updatedAt": "2026-12-23T08:39:15.720707+00:00"
+    "lastAttempt": "2026-12-23T12:35:51.571333+00:00",
+    "updatedAt": "2026-12-23T12:35:51.571333+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "213de448da562773b410",
+        "title": "Officer – Marketing and Communications (Photography and Videography) at Botho University",
+        "url": "https://selibeng.com/officer-marketing-and-communications-photography-and-videography-at-botho-university/",
+        "source": "Selibeng",
+        "published": "Wed, 23 Dec 2026 09:41:29 +0000",
+        "deadline": null
+      },
+      {
+        "id": "d21baf669c03a6b8059b",
+        "title": "Faculty of Business and Accounting Lecturers x2 at Botho University",
+        "url": "https://selibeng.com/faculty-of-business-and-accounting-lecturers-x2-at-botho-university/",
+        "source": "Selibeng",
+        "published": "Wed, 23 Dec 2026 09:37:27 +0000",
+        "deadline": null
+      },
+      {
+        "id": "abff6063556b551bb9a5",
+        "title": "Vice Secretary for OWSD – Lesotho National Chapter",
+        "url": "https://selibeng.com/vice-secretary-for-owsd-lesotho-national-chapter/",
+        "source": "Selibeng",
+        "published": "Tue, 22 Dec 2026 20:05:35 +0000",
+        "deadline": null
+      },
+      {
+        "id": "3633f8687319189115c1",
+        "title": "Office Administrator at Boloka Building Materials",
+        "url": "https://selibeng.com/office-administrator-at-boloka-building-materials-2/",
+        "source": "Selibeng",
+        "published": "Tue, 22 Dec 2026 17:01:45 +0000",
+        "deadline": null
+      },
+      {
+        "id": "0e63ef62de7e45de9f28",
+        "title": "Science Teachers x2 at Sacred Heart High School",
+        "url": "https://selibeng.com/science-teachers-x2-at-sacred-heart-high-school/",
+        "source": "Selibeng",
+        "published": "Tue, 22 Dec 2026 14:36:03 +0000",
+        "deadline": null
+      },
+      {
+        "id": "0926474d2e39af90c340",
+        "title": "Executive Director at LPPA",
+        "url": "https://selibeng.com/executive-director-at-lppa-2/",
+        "source": "Selibeng",
+        "published": "Tue, 22 Dec 2026 13:46:54 +0000",
+        "deadline": null
+      },
       {
         "id": "ac0999ec4a8156a2436d",
         "title": "Relationship Manager – Public Sector at FNB Lesotho",
@@ -685,58 +733,10 @@
         "source": "Selibeng",
         "published": "Wed, 16 Dec 2026 10:09:08 +0000",
         "deadline": null
-      },
-      {
-        "id": "3de959620391e40a1793",
-        "title": "Senior Project Management Specialist (Foreign Assistance Financial Analyst and Awards Management) at U.S. Embassy in Lesotho",
-        "url": "https://selibeng.com/senior-project-management-specialist-foreign-assistance-financial-analyst-and-awards-management-at-u-s-embassy-in-lesotho/",
-        "source": "Selibeng",
-        "published": "Wed, 16 Dec 2026 07:30:25 +0000",
-        "deadline": null
-      },
-      {
-        "id": "14beb14e4891abc77dab",
-        "title": "Sales and Marketing Agents x3 at LB Micro Finance",
-        "url": "https://selibeng.com/sales-and-marketing-agents-x3-at-lb-micro-finance/",
-        "source": "Selibeng",
-        "published": "Wed, 16 Dec 2026 07:26:40 +0000",
-        "deadline": null
-      },
-      {
-        "id": "ce2e31eb4bba3c69f5b8",
-        "title": "Principal at Itjareng Vocational Training Centre (IVTC)",
-        "url": "https://selibeng.com/principal-at-itjareng-vocational-training-centre-ivtc/",
-        "source": "Selibeng",
-        "published": "Tue, 15 Dec 2026 18:22:59 +0000",
-        "deadline": null
-      },
-      {
-        "id": "0175c40ce4214af118e0",
-        "title": "Bus Driver at NUL",
-        "url": "https://selibeng.com/bus-driver-at-nul/",
-        "source": "Selibeng",
-        "published": "Tue, 15 Dec 2026 13:06:04 +0000",
-        "deadline": null
-      },
-      {
-        "id": "d053f7f90eb98b3b4e09",
-        "title": "Kitchen Assistant at Kaylar’s Restaurant",
-        "url": "https://selibeng.com/kitchen-assistant-at-kaylars-restaurant/",
-        "source": "Selibeng",
-        "published": "Tue, 15 Dec 2026 12:56:36 +0000",
-        "deadline": null
-      },
-      {
-        "id": "9216f0c8b49caa622ece",
-        "title": "Consultant – Monitoring and Evaluation (M&E) Specialist",
-        "url": "https://selibeng.com/consultant-monitoring-and-evaluation-me-specialist/",
-        "source": "Selibeng",
-        "published": "Tue, 15 Dec 2026 08:30:52 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-22T12:54:41.741319+00:00",
-    "updatedAt": "2026-12-22T12:54:41.741319+00:00",
+    "lastAttempt": "2026-12-23T12:35:51.571333+00:00",
+    "updatedAt": "2026-12-23T12:35:51.571333+00:00",
     "status": "ok"
   }
 }
