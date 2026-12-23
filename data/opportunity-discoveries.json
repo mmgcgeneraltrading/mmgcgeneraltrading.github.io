@@ -9,6 +9,22 @@
     "status": "ok",
     "items": [
       {
+        "id": "4efae521fd7b233da426",
+        "title": "Consultancy: E-Waste Management, Secure Device Sanitation, E-Waste Collection, Recycling, Transportation and Final Disposal",
+        "url": "https://selibeng.com/consultancy-e-waste-management-secure-device-sanitation-e-waste-collection-recycling-transportation-and-final-disposal/",
+        "source": "Selibeng",
+        "published": "Tue, 22 Dec 2026 18:26:25 +0000",
+        "deadline": null
+      },
+      {
+        "id": "3546c0cae18ec0185457",
+        "title": "Tender: Supply and Delivery of ICT Equipment",
+        "url": "https://selibeng.com/tender-supply-and-delivery-of-ict-equipment-2/",
+        "source": "Selibeng",
+        "published": "Tue, 22 Dec 2026 18:11:06 +0000",
+        "deadline": null
+      },
+      {
         "id": "9f39206eb70d85e3ce5f",
         "title": "Tender: Auditor – GEWE Project",
         "url": "https://selibeng.com/tender-auditor-gewe-project/",
@@ -351,26 +367,10 @@
         "source": "Selibeng",
         "published": "Sat, 21 Nov 2026 18:25:05 +0000",
         "deadline": null
-      },
-      {
-        "id": "4a8a22385b857bf150af",
-        "title": "REOI: Provision of Recruitment Services",
-        "url": "https://selibeng.com/reoi-provision-of-recruitment-services/",
-        "source": "Selibeng",
-        "published": "Sat, 21 Nov 2026 06:32:00 +0000",
-        "deadline": null
-      },
-      {
-        "id": "8677e4f9f34331f3eef8",
-        "title": "Tender – Design, Supply, Installation and Maintenance of a Toll System",
-        "url": "https://selibeng.com/tender-design-supply-installation-and-maintenance-of-a-toll-system/",
-        "source": "Selibeng",
-        "published": "Fri, 20 Nov 2026 18:34:33 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-22T12:54:41.741319+00:00",
-    "updatedAt": "2026-12-22T12:54:41.741319+00:00"
+    "lastAttempt": "2026-12-23T01:58:28.592875+00:00",
+    "updatedAt": "2026-12-23T01:58:28.592875+00:00"
   },
   "local_jobs": {
     "items": [
