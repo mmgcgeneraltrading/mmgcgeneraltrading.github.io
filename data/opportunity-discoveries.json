@@ -2,12 +2,20 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-23T12:35:51.571333+00:00",
+    "lastAttempt": "2026-12-24T12:43:52.537646+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
     "status": "ok",
     "items": [
+      {
+        "id": "144454f78eb958ec7a60",
+        "title": "Tender – Provision of Security Services",
+        "url": "https://selibeng.com/tender-provision-of-security-services-3/",
+        "source": "Selibeng",
+        "published": "Thu, 24 Dec 2026 06:59:33 +0000",
+        "deadline": null
+      },
       {
         "id": "4efae521fd7b233da426",
         "title": "Consultancy: E-Waste Management, Secure Device Sanitation, E-Waste Collection, Recycling, Transportation and Final Disposal",
@@ -359,21 +367,29 @@
         "source": "Selibeng",
         "published": "Sat, 21 Nov 2026 19:15:53 +0000",
         "deadline": null
-      },
-      {
-        "id": "e1ca4fa07a6d86c08500",
-        "title": "Tender – Removal of Security / Diamond Mesh Fence and Trees, and Replacement with All-Steel Hot-Dipped Galvanized Commercial Palisade Fencing to Cover 302 Metres",
-        "url": "https://selibeng.com/tender-removal-of-security-diamond-mesh-fence-and-trees-and-replacement-with-all-steel-hot-dipped-galvanized-commercial-palisade-fencing-to-cover-302-metres/",
-        "source": "Selibeng",
-        "published": "Sat, 21 Nov 2026 18:25:05 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-24T02:17:14.494888+00:00",
-    "updatedAt": "2026-12-24T02:17:14.494888+00:00"
+    "lastAttempt": "2026-12-24T12:43:52.537646+00:00",
+    "updatedAt": "2026-12-24T12:43:52.537646+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "c57e674a3a71b69b376e",
+        "title": "Temporary Staff at Refiloe Guest House",
+        "url": "https://selibeng.com/temporary-staff-at-refiloe-guest-house/",
+        "source": "Selibeng",
+        "published": "Thu, 24 Dec 2026 06:58:39 +0000",
+        "deadline": null
+      },
+      {
+        "id": "c7323cccb055fcf86a04",
+        "title": "Nail Technicians and Hairdressers at The Owners Corner Salon",
+        "url": "https://selibeng.com/nail-technicians-and-hairdressers-at-the-owners-corner-salon/",
+        "source": "Selibeng",
+        "published": "Wed, 23 Dec 2026 15:22:15 +0000",
+        "deadline": null
+      },
       {
         "id": "213de448da562773b410",
         "title": "Officer – Marketing and Communications (Photography and Videography) at Botho University",
@@ -717,26 +733,10 @@
         "source": "Selibeng",
         "published": "Wed, 16 Dec 2026 15:42:23 +0000",
         "deadline": null
-      },
-      {
-        "id": "0a1b4a7c963525416e47",
-        "title": "Health and Safety Manager at SUN JV",
-        "url": "https://selibeng.com/health-and-safety-manager-at-sun-jv-2/",
-        "source": "Selibeng",
-        "published": "Wed, 16 Dec 2026 15:38:10 +0000",
-        "deadline": null
-      },
-      {
-        "id": "cde5f50b60535c64802b",
-        "title": "IT / Software Graduate – Mafeteng",
-        "url": "https://selibeng.com/it-software-graduate-mafeteng/",
-        "source": "Selibeng",
-        "published": "Wed, 16 Dec 2026 10:09:08 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-23T12:35:51.571333+00:00",
-    "updatedAt": "2026-12-23T12:35:51.571333+00:00",
+    "lastAttempt": "2026-12-24T12:43:52.537646+00:00",
+    "updatedAt": "2026-12-24T12:43:52.537646+00:00",
     "status": "ok"
   }
 }
