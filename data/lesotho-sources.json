@@ -8,7 +8,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:32.683294+00:00",
+      "checkedAt": "2026-12-25T12:31:00.905648+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://centralbank.org.ls/careers/"
@@ -21,7 +21,7 @@
       ],
       "official": true,
       "notes": "Recruitment portal linked from the Bank’s careers page.",
-      "checkedAt": "2026-12-25T02:12:32.683766+00:00",
+      "checkedAt": "2026-12-25T12:31:00.906272+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://centralbankoflesotho.breezy.hr/"
@@ -34,7 +34,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:32.684110+00:00",
+      "checkedAt": "2026-12-25T12:31:00.906778+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://centralbank.org.ls/tenders/"
@@ -47,7 +47,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:32.684392+00:00",
+      "checkedAt": "2026-12-25T12:31:00.907475+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://finance.gov.ls/tenders"
@@ -60,7 +60,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:32.684786+00:00",
+      "checkedAt": "2026-12-25T12:31:00.910370+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://finance.gov.ls/vacancies"
@@ -73,7 +73,7 @@
       ],
       "official": true,
       "notes": "Ministry homepage; look for announcements and procurement notices.",
-      "checkedAt": "2026-12-25T02:12:32.687810+00:00",
+      "checkedAt": "2026-12-25T12:31:00.915355+00:00",
       "status": "unconfirmed",
       "error": "Automated access could not be confirmed; try opening the source directly."
     },
@@ -85,7 +85,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:32.976775+00:00",
+      "checkedAt": "2026-12-25T12:31:01.034924+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://lca.org.ls/vacancies/"
@@ -98,7 +98,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:33.628558+00:00",
+      "checkedAt": "2026-12-25T12:31:02.127287+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://lca.org.ls/tenders/"
@@ -111,7 +111,7 @@
       ],
       "official": true,
       "notes": "Historical advert: application text closed 11 September 2026 at noon. Use the vacancy index for current jobs.",
-      "checkedAt": "2026-12-25T02:12:33.666958+00:00",
+      "checkedAt": "2026-12-25T12:31:02.552648+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://lca.org.ls/vacancy/vacancies-field-enumerators-data-collectors/"
@@ -124,7 +124,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:33.901344+00:00",
+      "checkedAt": "2026-12-25T12:31:02.559567+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://lec.co.ls/tenders/"
@@ -137,7 +137,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:33.901502+00:00",
+      "checkedAt": "2026-12-25T12:31:02.853723+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://lec.co.ls/tender-documents/"
@@ -150,7 +150,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:34.012137+00:00",
+      "checkedAt": "2026-12-25T12:31:02.872964+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://lec.co.ls/careers/"
@@ -165,7 +165,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:34.026299+00:00",
+      "checkedAt": "2026-12-25T12:31:03.030654+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://nac.org.ls/opportunities/"
@@ -178,7 +178,7 @@
       ],
       "official": true,
       "notes": "Archive page links a 2021 PDF. Use the opportunities index for newer notices.",
-      "checkedAt": "2026-12-25T02:12:34.344243+00:00",
+      "checkedAt": "2026-12-25T12:31:03.147870+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://nac.org.ls/opportunities/chief-executive-job-advert/"
@@ -191,7 +191,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:34.348484+00:00",
+      "checkedAt": "2026-12-25T12:31:03.153479+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://rollproject.gov.ls/tenders"
@@ -204,7 +204,7 @@
       ],
       "official": true,
       "notes": "Homepage requires JavaScript; browse its announcements for opportunities.",
-      "checkedAt": "2026-12-25T02:12:35.554950+00:00",
+      "checkedAt": "2026-12-25T12:31:04.705414+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://www.examscouncil.org.ls/"
@@ -217,7 +217,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:36.214999+00:00",
+      "checkedAt": "2026-12-25T12:31:05.396939+00:00",
       "status": "unconfirmed",
       "error": "Automated access could not be confirmed; try opening the source directly."
     },
@@ -231,7 +231,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:36.230962+00:00",
+      "checkedAt": "2026-12-25T12:31:05.432773+00:00",
       "status": "unconfirmed",
       "error": "Automated access could not be confirmed; try opening the source directly."
     },
@@ -243,7 +243,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:36.305281+00:00",
+      "checkedAt": "2026-12-25T12:31:06.216521+00:00",
       "status": "unconfirmed",
       "error": "Automated access could not be confirmed; try opening the source directly."
     },
@@ -255,7 +255,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:36.330655+00:00",
+      "checkedAt": "2026-12-25T12:31:06.332296+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://www.lhda.org.ls/home/careers"
@@ -268,9 +268,10 @@
       ],
       "official": true,
       "notes": "Recruitment portal embedded in LHDA’s careers page.",
-      "checkedAt": "2026-12-25T02:12:36.336296+00:00",
-      "status": "unconfirmed",
-      "error": "Automated access could not be confirmed; try opening the source directly."
+      "checkedAt": "2026-12-25T12:31:06.336897+00:00",
+      "status": "reachable",
+      "httpStatus": 200,
+      "resolvedUrl": "https://lhda.gosmarthr.co.za/recruits/jobprofiles.aspx"
     },
     {
       "name": "LHDA — Current Tenders",
@@ -280,7 +281,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:36.941186+00:00",
+      "checkedAt": "2026-12-25T12:31:06.365831+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://www.lhda.org.ls/procurement/currentTenders"
@@ -293,7 +294,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:36.941884+00:00",
+      "checkedAt": "2026-12-25T12:31:06.681537+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://www.lhda.org.ls/tenderbulletin/"
@@ -306,7 +307,7 @@
       ],
       "official": true,
       "notes": "Path spelling follows the issuer’s own navigation. Confirm closing dates; the bulletin includes older records.",
-      "checkedAt": "2026-12-25T02:12:36.942581+00:00",
+      "checkedAt": "2026-12-25T12:31:06.846892+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://www.lhda.org.ls/tenderbulletin/currentProcurement.aspx"
@@ -319,7 +320,7 @@
       ],
       "official": true,
       "notes": "Path spelling follows the issuer’s own navigation. Confirm closing dates; the bulletin includes older records.",
-      "checkedAt": "2026-12-25T02:12:37.890895+00:00",
+      "checkedAt": "2026-12-25T12:31:08.277330+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://www.lhda.org.ls/tenderbulletin/curentProcurement.aspx"
@@ -332,7 +333,7 @@
       ],
       "official": true,
       "notes": "Path spelling follows the issuer’s own navigation. Confirm closing dates; the bulletin includes older records.",
-      "checkedAt": "2026-12-25T02:12:38.224647+00:00",
+      "checkedAt": "2026-12-25T12:31:08.302724+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://www.lhda.org.ls/tenderbulletin/currentProcurrement.aspx"
@@ -345,7 +346,7 @@
       ],
       "official": true,
       "notes": "Path spelling follows the issuer’s own navigation. Confirm closing dates; the bulletin includes older records.",
-      "checkedAt": "2026-12-25T02:12:38.320901+00:00",
+      "checkedAt": "2026-12-25T12:31:08.305790+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://www.lhda.org.ls/tenderbulletin/curentProcurrement.aspx"
@@ -358,7 +359,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:38.321424+00:00",
+      "checkedAt": "2026-12-25T12:31:08.315629+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://www.mofpmu.org.ls/tenders/"
@@ -371,7 +372,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:39.449811+00:00",
+      "checkedAt": "2026-12-25T12:31:08.319819+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://www.mofpmu.org.ls/vacancies/"
@@ -384,7 +385,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:39.450167+00:00",
+      "checkedAt": "2026-12-25T12:31:09.578887+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://www.roadfund.org.ls/tenders/"
@@ -397,7 +398,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:39.451655+00:00",
+      "checkedAt": "2026-12-25T12:31:09.595683+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://www.roadfund.org.ls/careers/"
@@ -411,7 +412,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:39.693483+00:00",
+      "checkedAt": "2026-12-25T12:31:09.596240+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://www.rsl.org.ls/opportunities-jobs-tenders"
@@ -424,7 +425,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:40.251895+00:00",
+      "checkedAt": "2026-12-25T12:31:11.055697+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://www.wasco.co.ls/category/tenders/"
@@ -437,7 +438,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:40.259209+00:00",
+      "checkedAt": "2026-12-25T12:31:11.057174+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://www.wasco.co.ls/vacancies-2/"
@@ -450,7 +451,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:40.318094+00:00",
+      "checkedAt": "2026-12-25T12:31:11.469319+00:00",
       "status": "access_error",
       "error": "Source returned an HTTP error; try opening it directly.",
       "httpStatus": 500
@@ -463,7 +464,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:41.939462+00:00",
+      "checkedAt": "2026-12-25T12:31:11.503361+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://www.lewa.org.ls/tenders/"
@@ -476,7 +477,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:42.293313+00:00",
+      "checkedAt": "2026-12-25T12:31:13.934706+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://www.lewa.org.ls/vacancies/"
@@ -489,7 +490,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:42.405663+00:00",
+      "checkedAt": "2026-12-25T12:31:14.072121+00:00",
       "status": "access_error",
       "error": "Source returned an HTTP error; try opening it directly.",
       "httpStatus": 404
@@ -502,7 +503,7 @@
       ],
       "official": true,
       "notes": "",
-      "checkedAt": "2026-12-25T02:12:42.490028+00:00",
+      "checkedAt": "2026-12-25T12:31:14.103169+00:00",
       "status": "access_error",
       "error": "Source returned an HTTP error; try opening it directly.",
       "httpStatus": 404
@@ -515,7 +516,7 @@
       ],
       "official": false,
       "notes": "Independent opportunity publisher; confirm each advert with its employer.",
-      "checkedAt": "2026-12-25T02:12:43.452858+00:00",
+      "checkedAt": "2026-12-25T12:31:14.348869+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://selibeng.com/category/opportunities/jobs/"
@@ -528,7 +529,7 @@
       ],
       "official": false,
       "notes": "Independent opportunity publisher; confirm each notice with its issuer.",
-      "checkedAt": "2026-12-25T02:12:44.391381+00:00",
+      "checkedAt": "2026-12-25T12:31:14.516595+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://selibeng.com/category/opportunities/tenders/"
@@ -541,7 +542,7 @@
       ],
       "official": false,
       "notes": "Facebook may require sign-in. Posts are discovery leads, not employer confirmation.",
-      "checkedAt": "2026-12-25T02:12:44.906545+00:00",
+      "checkedAt": "2026-12-25T12:31:15.280804+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://www.facebook.com/Mohiriles"
@@ -556,7 +557,7 @@
       ],
       "official": false,
       "notes": "Facebook may require sign-in. Posts are discovery leads, not issuer confirmation.",
-      "checkedAt": "2026-12-25T02:12:45.198672+00:00",
+      "checkedAt": "2026-12-25T12:31:15.451301+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://www.facebook.com/selibengls"
@@ -571,7 +572,7 @@
       ],
       "official": true,
       "notes": "Opportunity index linked from the DCEO homepage.",
-      "checkedAt": "2026-12-25T02:12:45.280831+00:00",
+      "checkedAt": "2026-12-25T12:31:15.481085+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://www.dceo.org.ls/opportunities/"
@@ -584,7 +585,7 @@
       ],
       "official": true,
       "notes": "Careers page linked from the Institute’s homepage.",
-      "checkedAt": "2026-12-25T02:12:45.340289+00:00",
+      "checkedAt": "2026-12-25T12:31:15.653497+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://lia.org.ls/careers/"
@@ -597,11 +598,11 @@
       ],
       "official": true,
       "notes": "Opportunity index linked from the Institute’s homepage.",
-      "checkedAt": "2026-12-25T02:12:45.462264+00:00",
+      "checkedAt": "2026-12-25T12:31:15.822109+00:00",
       "status": "reachable",
       "httpStatus": 200,
       "resolvedUrl": "https://lia.org.ls/opportunities/"
     }
   ],
-  "checkedAt": "2026-12-25T02:12:56.612062+00:00"
+  "checkedAt": "2026-12-25T12:31:19.186241+00:00"
 }

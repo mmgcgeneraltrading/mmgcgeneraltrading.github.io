@@ -2,7 +2,7 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-24T12:43:52.537646+00:00",
+    "lastAttempt": "2026-12-25T12:30:58.197566+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
@@ -369,11 +369,19 @@
         "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-25T02:12:31.452531+00:00",
-    "updatedAt": "2026-12-25T02:12:31.452531+00:00"
+    "lastAttempt": "2026-12-25T12:30:58.197566+00:00",
+    "updatedAt": "2026-12-25T12:30:58.197566+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "0c12fc9f66a3dbc955d0",
+        "title": "Chef at Trucha",
+        "url": "https://selibeng.com/chef-at-trucha/",
+        "source": "Selibeng",
+        "published": "Thu, 24 Dec 2026 20:51:11 +0000",
+        "deadline": null
+      },
       {
         "id": "c57e674a3a71b69b376e",
         "title": "Temporary Staff at Refiloe Guest House",
@@ -725,18 +733,10 @@
         "source": "Selibeng",
         "published": "Thu, 17 Dec 2026 04:28:56 +0000",
         "deadline": null
-      },
-      {
-        "id": "ebf23ad4db886a1075db",
-        "title": "Compliance Officer at Avani",
-        "url": "https://selibeng.com/compliance-officer-at-avani/",
-        "source": "Selibeng",
-        "published": "Wed, 16 Dec 2026 15:42:23 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-24T12:43:52.537646+00:00",
-    "updatedAt": "2026-12-24T12:43:52.537646+00:00",
+    "lastAttempt": "2026-12-25T12:30:58.197566+00:00",
+    "updatedAt": "2026-12-25T12:30:58.197566+00:00",
     "status": "ok"
   }
 }
