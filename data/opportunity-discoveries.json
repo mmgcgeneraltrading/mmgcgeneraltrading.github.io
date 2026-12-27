@@ -2,7 +2,7 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-26T11:52:07.161590+00:00",
+    "lastAttempt": "2026-12-27T11:58:25.055025+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
@@ -369,11 +369,35 @@
         "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-27T08:20:35.665451+00:00",
-    "updatedAt": "2026-12-27T08:20:35.665451+00:00"
+    "lastAttempt": "2026-12-27T11:58:25.055025+00:00",
+    "updatedAt": "2026-12-27T11:58:25.055025+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "cc3fe812ae88c9954f18",
+        "title": "Primary Teacher at Bright Minds Academy",
+        "url": "https://selibeng.com/primary-teacher-at-bright-minds-academy/",
+        "source": "Selibeng",
+        "published": "Sat, 26 Dec 2026 19:41:48 +0000",
+        "deadline": null
+      },
+      {
+        "id": "09681af8dfc105256422",
+        "title": "Pre-School Teacher at Bright Minds Academy",
+        "url": "https://selibeng.com/pre-school-teacher-at-bright-minds-academy/",
+        "source": "Selibeng",
+        "published": "Sat, 26 Dec 2026 19:41:02 +0000",
+        "deadline": null
+      },
+      {
+        "id": "58751cfcce276b5cd41f",
+        "title": "French Teacher at Confidence Academy",
+        "url": "https://selibeng.com/french-teacher-at-confidence-academy/",
+        "source": "Selibeng",
+        "published": "Sat, 26 Dec 2026 19:37:09 +0000",
+        "deadline": null
+      },
       {
         "id": "6de6b98e202c75ceae87",
         "title": "Teachers x2 at Tholoana Bophelo English Medium School",
@@ -709,34 +733,10 @@
         "source": "Selibeng",
         "published": "Thu, 17 Dec 2026 10:07:51 +0000",
         "deadline": null
-      },
-      {
-        "id": "2636394aabb0d9789adc",
-        "title": "Education Positions at Mamello Special Needs Centre",
-        "url": "https://selibeng.com/education-positions-at-mamello-special-needs-centre/",
-        "source": "Selibeng",
-        "published": "Thu, 17 Dec 2026 04:44:36 +0000",
-        "deadline": null
-      },
-      {
-        "id": "4c6abdaa34d186c65268",
-        "title": "ICT Lecturer/Trainer at African Computer Learning Centre (ACLC)",
-        "url": "https://selibeng.com/ict-lecturer-trainer-at-african-computer-learning-centre-aclc-2/",
-        "source": "Selibeng",
-        "published": "Thu, 17 Dec 2026 04:31:02 +0000",
-        "deadline": null
-      },
-      {
-        "id": "693d075d70149cd484a4",
-        "title": "Driver at Greenlake Guesthouse",
-        "url": "https://selibeng.com/driver-at-greenlake-guesthouse/",
-        "source": "Selibeng",
-        "published": "Thu, 17 Dec 2026 04:29:50 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-26T11:52:07.161590+00:00",
-    "updatedAt": "2026-12-26T11:52:07.161590+00:00",
+    "lastAttempt": "2026-12-27T11:58:25.055025+00:00",
+    "updatedAt": "2026-12-27T11:58:25.055025+00:00",
     "status": "ok"
   }
 }
