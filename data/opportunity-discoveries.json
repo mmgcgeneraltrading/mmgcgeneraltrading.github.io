@@ -2,7 +2,7 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-27T11:58:25.055025+00:00",
+    "lastAttempt": "2026-12-28T14:43:59.485691+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
@@ -369,11 +369,35 @@
         "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-28T09:37:17.408894+00:00",
-    "updatedAt": "2026-12-28T09:37:17.408894+00:00"
+    "lastAttempt": "2026-12-28T14:43:59.485691+00:00",
+    "updatedAt": "2026-12-28T14:43:59.485691+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "90c947555038516e94b5",
+        "title": "Sales & Digital Marketing Consultant at Lawson Furniture",
+        "url": "https://selibeng.com/sales-digital-marketing-consultant-at-lawson-furniture/",
+        "source": "Selibeng",
+        "published": "Mon, 28 Dec 2026 07:42:34 +0000",
+        "deadline": null
+      },
+      {
+        "id": "88efe64fdf472496de9d",
+        "title": "OHS Officer at Lusatech Training Academy",
+        "url": "https://selibeng.com/ohs-officer-at-lusatech-training-academy/",
+        "source": "Selibeng",
+        "published": "Mon, 28 Dec 2026 07:02:47 +0000",
+        "deadline": null
+      },
+      {
+        "id": "a93081334c3c916a88ba",
+        "title": "Receptionist at Lusatech Training Academy",
+        "url": "https://selibeng.com/receptionist-at-lusatech-training-academy/",
+        "source": "Selibeng",
+        "published": "Mon, 28 Dec 2026 07:02:24 +0000",
+        "deadline": null
+      },
       {
         "id": "cc3fe812ae88c9954f18",
         "title": "Primary Teacher at Bright Minds Academy",
@@ -709,34 +733,10 @@
         "source": "Selibeng",
         "published": "Fri, 18 Dec 2026 06:57:17 +0000",
         "deadline": null
-      },
-      {
-        "id": "2cbad8b4b56faac887cb",
-        "title": "Casino Training School: Trainee Dealers (10)",
-        "url": "https://selibeng.com/casino-training-school-trainee-dealers-10/",
-        "source": "Selibeng",
-        "published": "Thu, 17 Dec 2026 13:12:51 +0000",
-        "deadline": null
-      },
-      {
-        "id": "1354c3466a35fe138a30",
-        "title": "Teaching Positions at Maputsoe Anwary Junior School",
-        "url": "https://selibeng.com/teaching-positions-at-maputsoe-anwary-junior-school/",
-        "source": "Selibeng",
-        "published": "Thu, 17 Dec 2026 10:20:46 +0000",
-        "deadline": null
-      },
-      {
-        "id": "7a34116b8d07ebf6afc7",
-        "title": "Photographer at The Beauty Haven",
-        "url": "https://selibeng.com/photographer-at-the-beauty-haven/",
-        "source": "Selibeng",
-        "published": "Thu, 17 Dec 2026 10:07:51 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-27T11:58:25.055025+00:00",
-    "updatedAt": "2026-12-27T11:58:25.055025+00:00",
+    "lastAttempt": "2026-12-28T14:43:59.485691+00:00",
+    "updatedAt": "2026-12-28T14:43:59.485691+00:00",
     "status": "ok"
   }
 }
