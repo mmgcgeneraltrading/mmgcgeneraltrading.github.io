@@ -2,7 +2,7 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-28T14:43:59.485691+00:00",
+    "lastAttempt": "2026-12-29T13:51:32.409227+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
@@ -369,11 +369,35 @@
         "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-29T04:08:26.512598+00:00",
-    "updatedAt": "2026-12-29T04:08:26.512598+00:00"
+    "lastAttempt": "2026-12-29T13:51:32.409227+00:00",
+    "updatedAt": "2026-12-29T13:51:32.409227+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "39630c14eae1aede841f",
+        "title": "Procurement Officer at EGPAF",
+        "url": "https://selibeng.com/procurement-officer-at-egpaf/",
+        "source": "Selibeng",
+        "published": "Tue, 29 Dec 2026 11:19:41 +0000",
+        "deadline": null
+      },
+      {
+        "id": "c90ebf80ddd9a1648034",
+        "title": "Accountant at EGPAF",
+        "url": "https://selibeng.com/accountant-at-egpaf-2/",
+        "source": "Selibeng",
+        "published": "Tue, 29 Dec 2026 11:17:37 +0000",
+        "deadline": null
+      },
+      {
+        "id": "638cb778bcecce9fcce7",
+        "title": "Baker at Try Again Bakery",
+        "url": "https://selibeng.com/baker-at-try-again-bakery/",
+        "source": "Selibeng",
+        "published": "Tue, 29 Dec 2026 11:10:26 +0000",
+        "deadline": null
+      },
       {
         "id": "90c947555038516e94b5",
         "title": "Sales & Digital Marketing Consultant at Lawson Furniture",
@@ -709,34 +733,10 @@
         "source": "Selibeng",
         "published": "Fri, 18 Dec 2026 08:26:21 +0000",
         "deadline": null
-      },
-      {
-        "id": "ac074dc1da6acbe9f2c2",
-        "title": "National Health Systems Strengthening (HSS) Coordinator at the Ministry of Health",
-        "url": "https://selibeng.com/national-health-systems-strengthening-hss-coordinator-at-the-ministry-of-health/",
-        "source": "Selibeng",
-        "published": "Fri, 18 Dec 2026 08:26:08 +0000",
-        "deadline": null
-      },
-      {
-        "id": "c9cfb1724aa5ead742c3",
-        "title": "Academy Administrator at Lesotho Football Academy",
-        "url": "https://selibeng.com/academy-administrator-at-lesotho-football-academy/",
-        "source": "Selibeng",
-        "published": "Fri, 18 Dec 2026 08:17:28 +0000",
-        "deadline": null
-      },
-      {
-        "id": "6c25729f72c6f0cac05e",
-        "title": "Teachers at First Fruit Junior School",
-        "url": "https://selibeng.com/teachers-at-first-fruit-junior-school/",
-        "source": "Selibeng",
-        "published": "Fri, 18 Dec 2026 06:57:17 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-28T14:43:59.485691+00:00",
-    "updatedAt": "2026-12-28T14:43:59.485691+00:00",
+    "lastAttempt": "2026-12-29T13:51:32.409227+00:00",
+    "updatedAt": "2026-12-29T13:51:32.409227+00:00",
     "status": "ok"
   }
 }
