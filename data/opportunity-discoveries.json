@@ -2,7 +2,7 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-29T13:51:32.409227+00:00",
+    "lastAttempt": "2026-12-30T13:03:03.760819+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
@@ -369,11 +369,43 @@
         "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-30T02:28:56.764921+00:00",
-    "updatedAt": "2026-12-30T02:28:56.764921+00:00"
+    "lastAttempt": "2026-12-30T13:03:03.760819+00:00",
+    "updatedAt": "2026-12-30T13:03:03.760819+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "8075131145a1c09ac7f2",
+        "title": "Shop Assistant x2 – Pharmacy",
+        "url": "https://selibeng.com/shop-assistant-x2-pharmacy/",
+        "source": "Selibeng",
+        "published": "Wed, 30 Dec 2026 10:49:44 +0000",
+        "deadline": null
+      },
+      {
+        "id": "9888e52abc1d327c7e39",
+        "title": "Group Exercise Instructors at Lehakoe Gym",
+        "url": "https://selibeng.com/group-exercise-instructors-at-lehakoe-gym/",
+        "source": "Selibeng",
+        "published": "Wed, 30 Dec 2026 10:49:04 +0000",
+        "deadline": null
+      },
+      {
+        "id": "eac410e5b47cef232501",
+        "title": "Receptionist at Gifts & Beauty Lashes",
+        "url": "https://selibeng.com/receptionist-at-gifts-beauty-lashes/",
+        "source": "Selibeng",
+        "published": "Wed, 30 Dec 2026 07:00:09 +0000",
+        "deadline": null
+      },
+      {
+        "id": "aca3951ce50b8149170a",
+        "title": "Teachers at Excel High Academy",
+        "url": "https://selibeng.com/teachers-at-excel-high-academy/",
+        "source": "Selibeng",
+        "published": "Wed, 30 Dec 2026 06:06:10 +0000",
+        "deadline": null
+      },
       {
         "id": "39630c14eae1aede841f",
         "title": "Procurement Officer at EGPAF",
@@ -701,42 +733,10 @@
         "source": "Selibeng",
         "published": "Sat, 19 Dec 2026 05:39:15 +0000",
         "deadline": null
-      },
-      {
-        "id": "6551a78e7cf54600144d",
-        "title": "Academy Goalkeeper Coach at Lesotho Football Academy",
-        "url": "https://selibeng.com/academy-goalkeeper-coach-at-lesotho-football-academy/",
-        "source": "Selibeng",
-        "published": "Fri, 18 Dec 2026 10:13:14 +0000",
-        "deadline": null
-      },
-      {
-        "id": "ec6fd221755a237e01b6",
-        "title": "Academy Safeguarding and Welfare Officer at Lesotho Football Academy",
-        "url": "https://selibeng.com/academy-safeguarding-and-welfare-officer-at-lesotho-football-academy/",
-        "source": "Selibeng",
-        "published": "Fri, 18 Dec 2026 10:05:24 +0000",
-        "deadline": null
-      },
-      {
-        "id": "3ecf4102b741b55a235c",
-        "title": "Driver at Sentebale",
-        "url": "https://selibeng.com/driver-at-sentebale/",
-        "source": "Selibeng",
-        "published": "Fri, 18 Dec 2026 08:56:53 +0000",
-        "deadline": null
-      },
-      {
-        "id": "08fa063ddca48392a289",
-        "title": "National Geographic Information Systems (GIS) Coordinator at the Ministry of Health",
-        "url": "https://selibeng.com/national-geographic-information-systems-gis-coordinator-at-the-ministry-of-health/",
-        "source": "Selibeng",
-        "published": "Fri, 18 Dec 2026 08:26:21 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-29T13:51:32.409227+00:00",
-    "updatedAt": "2026-12-29T13:51:32.409227+00:00",
+    "lastAttempt": "2026-12-30T13:03:03.760819+00:00",
+    "updatedAt": "2026-12-30T13:03:03.760819+00:00",
     "status": "ok"
   }
 }
