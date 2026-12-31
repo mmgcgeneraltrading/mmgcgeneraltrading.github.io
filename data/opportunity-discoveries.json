@@ -2,7 +2,7 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-30T13:03:03.760819+00:00",
+    "lastAttempt": "2026-12-31T13:23:38.423741+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
@@ -369,11 +369,83 @@
         "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-31T02:14:12.701005+00:00",
-    "updatedAt": "2026-12-31T02:14:12.701005+00:00"
+    "lastAttempt": "2026-12-31T13:23:38.423741+00:00",
+    "updatedAt": "2026-12-31T13:23:38.423741+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "4770fae63e56239e445f",
+        "title": "Stock Controller at Pylon Enterprises – Boela",
+        "url": "https://selibeng.com/stock-controller-at-pylon-enterprises-boela/",
+        "source": "Selibeng",
+        "published": "Thu, 31 Dec 2026 10:33:41 +0000",
+        "deadline": null
+      },
+      {
+        "id": "ddb74efba504dadb93a4",
+        "title": "Cashier at Pylon Enterprises – Boela",
+        "url": "https://selibeng.com/cashier-at-pylon-enterprises-boela/",
+        "source": "Selibeng",
+        "published": "Thu, 31 Dec 2026 10:28:38 +0000",
+        "deadline": null
+      },
+      {
+        "id": "ac0bb4b0b012c0f59f04",
+        "title": "Shelf Packer at Pylon Enterprises – Boela",
+        "url": "https://selibeng.com/shelf-packer-at-pylon-enterprises-boela/",
+        "source": "Selibeng",
+        "published": "Thu, 31 Dec 2026 10:28:32 +0000",
+        "deadline": null
+      },
+      {
+        "id": "42fccaaae9a883f101b5",
+        "title": "Customer Consultant at Pylon Enterprises – Boela",
+        "url": "https://selibeng.com/customer-consultant-at-pylon-enterprises-boela/",
+        "source": "Selibeng",
+        "published": "Thu, 31 Dec 2026 10:27:03 +0000",
+        "deadline": null
+      },
+      {
+        "id": "e481d8de20387430fe5f",
+        "title": "Assistant Videography & Photography at Central Bank of Lesotho",
+        "url": "https://selibeng.com/assistant-videography-photography-at-central-bank-of-lesotho/",
+        "source": "Selibeng",
+        "published": "Thu, 31 Dec 2026 08:43:29 +0000",
+        "deadline": null
+      },
+      {
+        "id": "b3efd21e275009a282e0",
+        "title": "Sales Agent x2 at Top City General Dealer",
+        "url": "https://selibeng.com/sales-agent-at-top-city-general-dealer/",
+        "source": "Selibeng",
+        "published": "Thu, 31 Dec 2026 05:53:05 +0000",
+        "deadline": null
+      },
+      {
+        "id": "7f56ed6779ccdad690d0",
+        "title": "Shelf Packer at Top City General Dealer",
+        "url": "https://selibeng.com/shelf-packer-at-top-city-general-dealer/",
+        "source": "Selibeng",
+        "published": "Thu, 31 Dec 2026 05:52:46 +0000",
+        "deadline": null
+      },
+      {
+        "id": "04c79f843106ba252489",
+        "title": "Finance and Administration Officer at The Revolution Lesotho",
+        "url": "https://selibeng.com/finance-and-administration-officer-at-the-revolution-lesotho/",
+        "source": "Selibeng",
+        "published": "Thu, 31 Dec 2026 05:49:03 +0000",
+        "deadline": null
+      },
+      {
+        "id": "564edbf8519d0baa1264",
+        "title": "Chef at Moonshine Lounge",
+        "url": "https://selibeng.com/chef-at-moonshine-lounge/",
+        "source": "Selibeng",
+        "published": "Wed, 30 Dec 2026 13:22:19 +0000",
+        "deadline": null
+      },
       {
         "id": "8075131145a1c09ac7f2",
         "title": "Shop Assistant x2 – Pharmacy",
@@ -661,82 +733,10 @@
         "source": "Selibeng",
         "published": "Mon, 21 Dec 2026 06:50:51 +0000",
         "deadline": null
-      },
-      {
-        "id": "53d6a619f6a85c1de9e7",
-        "title": "Beauty Positions at Gracious Luxe Studio",
-        "url": "https://selibeng.com/beauty-positions-at-gracious-luxe-studio/",
-        "source": "Selibeng",
-        "published": "Mon, 21 Dec 2026 06:49:47 +0000",
-        "deadline": null
-      },
-      {
-        "id": "eb940678cddff73e6d18",
-        "title": "Security Officers at Ironfort Security",
-        "url": "https://selibeng.com/security-officers-at-ironfort-security-2/",
-        "source": "Selibeng",
-        "published": "Mon, 21 Dec 2026 06:47:40 +0000",
-        "deadline": null
-      },
-      {
-        "id": "d6767340bcc7c8632296",
-        "title": "Sales Consultant at Doxa n Kabod",
-        "url": "https://selibeng.com/sales-consultant-at-doxa-n-kabod/",
-        "source": "Selibeng",
-        "published": "Sat, 19 Dec 2026 19:35:04 +0000",
-        "deadline": null
-      },
-      {
-        "id": "bc471b3e34aceb5ce3e5",
-        "title": "System Portal Manager at Property Market",
-        "url": "https://selibeng.com/system-portal-manager-at-property-market/",
-        "source": "Selibeng",
-        "published": "Sat, 19 Dec 2026 08:06:01 +0000",
-        "deadline": null
-      },
-      {
-        "id": "f1a785feadf1acf2a8cf",
-        "title": "Primary Teacher at Machache School of Science and Technology",
-        "url": "https://selibeng.com/primary-teacher-at-machache-school-of-science-and-technology/",
-        "source": "Selibeng",
-        "published": "Sat, 19 Dec 2026 05:57:01 +0000",
-        "deadline": null
-      },
-      {
-        "id": "5586ae9ac0dae33fc873",
-        "title": "Pre-School Teacher at Machache School of Science and Technology",
-        "url": "https://selibeng.com/pre-school-teacher-at-machache-school-of-science-and-technology/",
-        "source": "Selibeng",
-        "published": "Sat, 19 Dec 2026 05:56:20 +0000",
-        "deadline": null
-      },
-      {
-        "id": "9936a08837d8d4782495",
-        "title": "Production & Operations Coordinator at Blue Print Inc.",
-        "url": "https://selibeng.com/production-operations-coordinator-at-blue-print-inc/",
-        "source": "Selibeng",
-        "published": "Sat, 19 Dec 2026 05:48:00 +0000",
-        "deadline": null
-      },
-      {
-        "id": "9f3b88027f8d8e9594e9",
-        "title": "Hairdressers x3 at The Beauty Haven",
-        "url": "https://selibeng.com/hairdressers-x3-at-the-beauty-haven/",
-        "source": "Selibeng",
-        "published": "Sat, 19 Dec 2026 05:45:45 +0000",
-        "deadline": null
-      },
-      {
-        "id": "8c4fde51b699845c8d50",
-        "title": "Mandarin Teacher at Deeper Life High School",
-        "url": "https://selibeng.com/mandarin-teacher-at-deeper-life-high-school/",
-        "source": "Selibeng",
-        "published": "Sat, 19 Dec 2026 05:39:15 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-30T13:03:03.760819+00:00",
-    "updatedAt": "2026-12-30T13:03:03.760819+00:00",
+    "lastAttempt": "2026-12-31T13:23:38.423741+00:00",
+    "updatedAt": "2026-12-31T13:23:38.423741+00:00",
     "status": "ok"
   }
 }
