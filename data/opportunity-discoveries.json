@@ -2,7 +2,7 @@
   "jobs": {
     "status": "error",
     "items": [],
-    "lastAttempt": "2026-12-31T13:23:38.423741+00:00",
+    "lastAttempt": "2027-01-01T13:53:12.668240+00:00",
     "error": "Refresh failed; previous results retained. Check source access and API configuration."
   },
   "tenders": {
@@ -369,11 +369,67 @@
         "deadline": null
       }
     ],
-    "lastAttempt": "2027-01-01T02:29:49.513579+00:00",
-    "updatedAt": "2027-01-01T02:29:49.513579+00:00"
+    "lastAttempt": "2027-01-01T13:53:12.668240+00:00",
+    "updatedAt": "2027-01-01T13:53:12.668240+00:00"
   },
   "local_jobs": {
     "items": [
+      {
+        "id": "80b1e3a10e8e9b008466",
+        "title": "Office Assistant – Mafeteng at Quick Financial Bailout",
+        "url": "https://selibeng.com/office-assistant-mafeteng-at-quick-financial-bailout/",
+        "source": "Selibeng",
+        "published": "Thu, 31 Dec 2026 19:25:10 +0000",
+        "deadline": null
+      },
+      {
+        "id": "90a680ca57e901db75d6",
+        "title": "Accountant at Quick Financial Bailout",
+        "url": "https://selibeng.com/accountant-at-quick-financial-bailout/",
+        "source": "Selibeng",
+        "published": "Thu, 31 Dec 2026 19:22:50 +0000",
+        "deadline": null
+      },
+      {
+        "id": "1b19489f2b1e8ecdb461",
+        "title": "Governance Manager at Liberty Life Lesotho",
+        "url": "https://selibeng.com/governance-manager-at-liberty-life-lesotho/",
+        "source": "Selibeng",
+        "published": "Thu, 31 Dec 2026 14:34:00 +0000",
+        "deadline": null
+      },
+      {
+        "id": "2fbea44fbb5395b1a49e",
+        "title": "Office Assistant – Mohale’s Hoek at Quick Financial Bailout",
+        "url": "https://selibeng.com/office-assistant-at-quick-financial-bailout/",
+        "source": "Selibeng",
+        "published": "Thu, 31 Dec 2026 14:29:00 +0000",
+        "deadline": null
+      },
+      {
+        "id": "7732c2055e494360d971",
+        "title": "Primary Teacher with Sign Language at Shooting Stars Academy",
+        "url": "https://selibeng.com/primary-teacher-with-sign-language-at-shooting-stars-academy/",
+        "source": "Selibeng",
+        "published": "Thu, 31 Dec 2026 14:03:05 +0000",
+        "deadline": null
+      },
+      {
+        "id": "6f0cd7aeb67ef7543c81",
+        "title": "Administrator at MG Commodities",
+        "url": "https://selibeng.com/administrator-at-mg-commodities/",
+        "source": "Selibeng",
+        "published": "Thu, 31 Dec 2026 13:57:39 +0000",
+        "deadline": null
+      },
+      {
+        "id": "61b260a58ebf67219ba4",
+        "title": "Drivers x2 at Thaka Transport Services",
+        "url": "https://selibeng.com/drivers-x2-at-thaka-transport-services/",
+        "source": "Selibeng",
+        "published": "Thu, 31 Dec 2026 13:36:19 +0000",
+        "deadline": null
+      },
       {
         "id": "4770fae63e56239e445f",
         "title": "Stock Controller at Pylon Enterprises – Boela",
@@ -677,66 +733,10 @@
         "source": "Selibeng",
         "published": "Mon, 21 Dec 2026 14:20:34 +0000",
         "deadline": null
-      },
-      {
-        "id": "a70680c80ffcb3220fac",
-        "title": "Drone Pilots x6 at Plant One Tree",
-        "url": "https://selibeng.com/drone-pilots-x6-at-plant-one-tree/",
-        "source": "Selibeng",
-        "published": "Mon, 21 Dec 2026 14:13:32 +0000",
-        "deadline": null
-      },
-      {
-        "id": "6266c10f63d66d7985bd",
-        "title": "Accountant General at Finance and Development Planning",
-        "url": "https://selibeng.com/accountant-general-at-finance-and-development-planning/",
-        "source": "Selibeng",
-        "published": "Mon, 21 Dec 2026 14:02:47 +0000",
-        "deadline": null
-      },
-      {
-        "id": "0def561b34fd63ab9b44",
-        "title": "Manager: Assets & Liabilities Management & Regulatory Reporting at Lesotho PostBank,",
-        "url": "https://selibeng.com/manager-assets-liabilities-management-regulatory-reporting-at-lesotho-postbank/",
-        "source": "Selibeng",
-        "published": "Mon, 21 Dec 2026 14:00:50 +0000",
-        "deadline": null
-      },
-      {
-        "id": "7debbf536cc1229702d8",
-        "title": "Branch Manager – Hlotse at Lesotho PostBank",
-        "url": "https://selibeng.com/branch-manager-hlotse-at-lesotho-postbank/",
-        "source": "Selibeng",
-        "published": "Mon, 21 Dec 2026 13:59:38 +0000",
-        "deadline": null
-      },
-      {
-        "id": "7ee94d6dd07dc913e792",
-        "title": "Receptionist at Lesotho PostBank",
-        "url": "https://selibeng.com/receptionist-at-lesotho-postbank/",
-        "source": "Selibeng",
-        "published": "Mon, 21 Dec 2026 13:58:37 +0000",
-        "deadline": null
-      },
-      {
-        "id": "f821a349e4c09b5f82d0",
-        "title": "Primary School Teacher at Evergreen Junior School",
-        "url": "https://selibeng.com/primary-school-teacher-at-evergreen-junior-school/",
-        "source": "Selibeng",
-        "published": "Mon, 21 Dec 2026 13:43:51 +0000",
-        "deadline": null
-      },
-      {
-        "id": "86ab442ff321d5b18208",
-        "title": "Hair Stylist at Tender Touch Hair Clinic",
-        "url": "https://selibeng.com/hair-stylist-at-tender-touch-hair-clinic/",
-        "source": "Selibeng",
-        "published": "Mon, 21 Dec 2026 06:50:51 +0000",
-        "deadline": null
       }
     ],
-    "lastAttempt": "2026-12-31T13:23:38.423741+00:00",
-    "updatedAt": "2026-12-31T13:23:38.423741+00:00",
+    "lastAttempt": "2027-01-01T13:53:12.668240+00:00",
+    "updatedAt": "2027-01-01T13:53:12.668240+00:00",
     "status": "ok"
   }
 }
